@@ -1,0 +1,33 @@
+name: Daily LibCal Booking
+
+on:
+  schedule:
+    # runs daily at 07:00 UTC (edit cron to your desired time)
+    - cron: '0 7 * * *'
+  workflow_dispatch: {} # allows manual run from Actions UI
+
+jobs:
+  run-playwright:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install dependencies
+        run: |
+          npm ci || npm install
+          npx playwright install-deps
+          npx playwright install
+
+      - name: Run booking script
+        env:
+          LIBCAL_USER: ${{ secrets.LIBCAL_USER }}
+          LIBCAL_PASS: ${{ secrets.LIBCAL_PASS }}
+          # add other secrets (e.g. name, email) as needed
+        run: |
+          node ./scripts/book_libcal.js
