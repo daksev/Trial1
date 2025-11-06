@@ -2,13 +2,14 @@ name: Daily LibCal Booking
 
 on:
   schedule:
-    # runs daily at 07:00 UTC (edit cron to your desired time)
+    # runs daily at 07:00 UTC — change cron if you want a different time
     - cron: '0 7 * * *'
-  workflow_dispatch: {} # allows manual run from Actions UI
+  workflow_dispatch: {} # lets you run manually from GitHub UI
 
 jobs:
   run-playwright:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -26,8 +27,13 @@ jobs:
 
       - name: Run booking script
         env:
+          ROOM_URL: ${{ secrets.ROOM_URL }}
           LIBCAL_USER: ${{ secrets.LIBCAL_USER }}
           LIBCAL_PASS: ${{ secrets.LIBCAL_PASS }}
-          # add other secrets (e.g. name, email) as needed
+          LIBCAL_NAME: ${{ secrets.LIBCAL_NAME }}
+          LIBCAL_EMAIL: ${{ secrets.LIBCAL_EMAIL }}
+          DESIRED_DATE_OFFSET_DAYS: ${{ secrets.DESIRED_DATE_OFFSET_DAYS }} # e.g., "2" for Today+2
+          DESIRED_START_TIME: ${{ secrets.DESIRED_START_TIME }} # e.g., "14:00"
+          DESIRED_END_TIME: ${{ secrets.DESIRED_END_TIME }} # e.g., "16:00"
         run: |
           node ./scripts/book_libcal.js
