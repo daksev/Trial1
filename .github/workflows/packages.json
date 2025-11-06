@@ -1,0 +1,12 @@
+{
+  "name": "ul-libcal-booker",
+  "version": "1.0.0",
+  "description": "Auto book UL LibCal room (Playwright)",
+  "main": "scripts/book_libcal.js",
+  "scripts": {
+    "start": "node scripts/book_libcal.js"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0"
+  }
+}
