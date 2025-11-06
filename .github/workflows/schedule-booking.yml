@@ -2,9 +2,8 @@ name: Daily LibCal Booking
 
 on:
   schedule:
-    # runs daily at 07:00 UTC — change cron if you want a different time
     - cron: '0 7 * * *'
-  workflow_dispatch: {} # lets you run manually from GitHub UI
+  workflow_dispatch: {}
 
 jobs:
   run-playwright:
@@ -14,6 +13,16 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: List repo files (debug)
+        run: |
+          echo "PWD: $(pwd)"
+          echo "Working directory contents:"
+          ls -la
+          echo "Root files:"
+          ls -la .
+          echo "scripts folder:"
+          ls -la scripts || true
+
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
@@ -21,7 +30,7 @@ jobs:
 
       - name: Install dependencies
         run: |
-          npm ci || npm install
+          npm install
           npx playwright install-deps
           npx playwright install
 
@@ -32,8 +41,8 @@ jobs:
           LIBCAL_PASS: ${{ secrets.LIBCAL_PASS }}
           LIBCAL_NAME: ${{ secrets.LIBCAL_NAME }}
           LIBCAL_EMAIL: ${{ secrets.LIBCAL_EMAIL }}
-          DESIRED_DATE_OFFSET_DAYS: ${{ secrets.DESIRED_DATE_OFFSET_DAYS }} # e.g., "2" for Today+2
-          DESIRED_START_TIME: ${{ secrets.DESIRED_START_TIME }} # e.g., "14:00"
-          DESIRED_END_TIME: ${{ secrets.DESIRED_END_TIME }} # e.g., "16:00"
+          DESIRED_DATE_OFFSET_DAYS: ${{ secrets.DESIRED_DATE_OFFSET_DAYS }}
+          DESIRED_START_TIME: ${{ secrets.DESIRED_START_TIME }}
+          DESIRED_END_TIME: ${{ secrets.DESIRED_END_TIME }}
         run: |
           node ./scripts/book_libcal.js
