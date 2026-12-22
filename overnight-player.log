@@ -1,0 +1,1211 @@
+Pool controller started. PID 21268 - Esc stops play.
+19:10:19 Game 1 of calibration session
+19:10:19 Physics {'version': 7, 'usable': 129, 'validation': 0, 'rounds': 20, 'pc': {'shots': 90, 'mean': 50.32596549474953, 'block': {'n': 10, 'mean': 20.974279408356058, 'within': 0, 'passed': False}, 'done': False}}
+C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\AndroidEngine\scrcpy-server-v3.3.4: 1 file pushed, 0 skipped. 139.7 MB/s (90980 bytes in 0.001s)
+19:10:20 Waiting for Pool · Esc stops the player
+19:10:31 ([962, 1810], 'solid', 14, [0.0, 0.0], {'target': [814, 1734], 'aim': [858, 1752], 'pocket': 2, 'base': 235, 'cost': 0.988, 'key': 'straight-short', 'offset': 0, 'pull': 235, 'prior': -0.44697305062874243, 'physics': {'version': 7, 'rolling': 3, 'nominal': [870, 1725], 'hits': 36, 'pots': 32, 'scratches': 0, 'fouls': 0, 'position': 0.364, 'trials': 36}})
+19:10:32 Released shot 1 pull 235
+19:10:35 Shot outcome 1 motion True
+19:10:35 Physics {'version': 7, 'usable': 130, 'validation': 1, 'rounds': 20, 'pc': {'shots': 91, 'mean': 49.90931357278388, 'block': {'n': 11, 'mean': 20.19576678903966, 'within': 0, 'passed': False}, 'done': False}}
+19:10:36 ([894, 1641], 'solid', 13, [0.0, 0.0], {'target': [269, 1349], 'aim': [269, 1349], 'pocket': None, 'base': 235, 'cost': 6.574872570420804, 'key': 'contact', 'offset': -35, 'pull': 200, 'prior': -6.3997653520576145, 'physics': {'version': 7, 'rolling': 3, 'nominal': [450, 1465], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.329, 'trials': 36}})
+19:10:37 Released shot 2 pull 200
+19:10:42 Shot outcome 0 motion True
+19:10:42 Physics {'version': 7, 'usable': 131, 'validation': 2, 'rounds': 20, 'pc': {'shots': 92, 'mean': 49.81932639950875, 'block': {'n': 12, 'mean': 21.981994025908993, 'within': 0, 'passed': False}, 'done': False}}
+19:11:06 ([533, 757], 'solid', 11, [0.0, 0.0], {'target': [410, 766], 'aim': [454, 783], 'pocket': 0, 'base': 180, 'cost': 0.935, 'key': 'cut-short', 'offset': -35, 'pull': 145, 'prior': -0.5813525502965632, 'physics': {'version': 7, 'rolling': 3, 'nominal': [321, 1130], 'hits': 36, 'pots': 16, 'scratches': 0, 'fouls': 0, 'position': 0.033, 'trials': 36}})
+19:11:07 Released shot 3 pull 145
+19:11:11 Shot outcome 0 motion True
+19:11:11 Physics {'version': 7, 'usable': 132, 'validation': 3, 'rounds': 20, 'pc': {'shots': 93, 'mean': 49.36647320694571, 'block': {'n': 13, 'mean': 20.88368521554261, 'within': 1, 'passed': False}, 'done': False}}
+19:11:29 ([847, 1136], 'solid', 11, [0.0, 0.0], {'target': [579, 812], 'aim': [624, 827], 'pocket': 0, 'base': 243, 'cost': 1.367, 'key': 'cut-short', 'offset': -35, 'pull': 208, 'prior': -1.0504788181311222, 'physics': {'version': 7, 'rolling': 3, 'nominal': [698, 957], 'hits': 36, 'pots': 32, 'scratches': 0, 'fouls': 0, 'position': 0.283, 'trials': 36}})
+19:11:30 Released shot 4 pull 208
+19:11:34 Shot outcome 0 motion True
+19:11:34 Physics {'version': 7, 'usable': 133, 'validation': 4, 'rounds': 20, 'pc': {'shots': 94, 'mean': 49.0548782103528, 'block': {'n': 14, 'mean': 20.826032237804643, 'within': 1, 'passed': False}, 'done': False}}
+19:12:00 ([631, 1493], 'solid', 9, [0.0, 0.0], {'target': [995, 956], 'aim': [988, 1002], 'pocket': 1, 'base': 251, 'cost': 1.224, 'key': 'straight-long', 'offset': 35, 'pull': 286, 'prior': -1.0024967118261858, 'physics': {'version': 7, 'rolling': 3, 'nominal': [758, 1031], 'hits': 36, 'pots': 20, 'scratches': 0, 'fouls': 0, 'position': 0.25, 'trials': 36}})
+19:12:01 Unconfirmed aim or contact. Trying another line.
+19:12:01 ([631, 1493], 'solid', 9, [0.0, 0.0], {'target': [642, 1279], 'aim': [616, 1318], 'pocket': 1, 'base': 273, 'cost': 1.693, 'key': 'cut-long', 'offset': 0, 'pull': 273, 'prior': -1.340933708848683, 'physics': {'version': 7, 'rolling': 3, 'nominal': [414, 1341], 'hits': 36, 'pots': 13, 'scratches': 0, 'fouls': 0, 'position': 0.204, 'trials': 36}})
+19:12:03 Released shot 5 pull 273
+19:12:06 Shot outcome 0 motion True
+19:12:06 Physics {'version': 7, 'usable': 134, 'validation': 5, 'rounds': 20, 'pc': {'shots': 95, 'mean': 48.77593963177231, 'block': {'n': 15, 'mean': 20.94134430496479, 'within': 1, 'passed': False}, 'done': False}}
+19:12:32 ([308, 1688], 'solid', 8, [0.0, 0.0], {'target': [267, 2229], 'aim': [295, 2192], 'pocket': 4, 'base': 211, 'cost': 1.078, 'key': 'cut-short', 'offset': 35, 'pull': 246, 'prior': -0.6483506153407371, 'physics': {'version': 7, 'rolling': 3, 'nominal': [481, 2131], 'hits': 36, 'pots': 36, 'scratches': 0, 'fouls': 0, 'position': 0.397, 'trials': 36}})
+19:12:33 Unconfirmed aim or contact. Trying another line.
+19:12:33 ([308, 1688], 'solid', 8, [0.0, 0.0], {'target': [871, 827], 'aim': [834, 856], 'pocket': 1, 'base': 289, 'cost': 1.361, 'key': 'straight-long', 'offset': 0, 'pull': 289, 'prior': -0.987396477389384, 'physics': {'version': 7, 'rolling': 3, 'nominal': [740, 740], 'hits': 36, 'pots': 35, 'scratches': 0, 'fouls': 0, 'position': 0.476, 'trials': 36}})
+19:12:35 Released shot 6 pull 289
+19:12:38 Shot outcome 0 motion True
+19:12:40 Physics {'version': 7, 'usable': 135, 'validation': 0, 'rounds': 21, 'pc': {'shots': 96, 'mean': 48.6660534502632, 'block': {'n': 16, 'mean': 22.02168942383555, 'within': 1, 'passed': False}, 'done': False}}
+19:12:41 ([745, 773], 'solid', 7, [0.0, 0.0], {'aim': [266, 1185], 'target': [273, 1189], 'pocket': None, 'offset': 0, 'base': 355, 'pull': 355, 'key': 'kick', 'cost': 7, 'prior': -7, 'physics': {'version': 7, 'rolling': 3, 'nominal': [268, 1112], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.148, 'trials': 36}})
+19:12:41 Unconfirmed aim or contact. Trying another line.
+19:12:42 ([745, 773], 'solid', 7, [0.0, 0.0], {'aim': [996, 784], 'target': [355, 804], 'pocket': None, 'offset': 0, 'base': 355, 'pull': 355, 'key': 'kick', 'cost': 7, 'prior': -7, 'physics': {'version': 7, 'rolling': 3, 'nominal': [517, 1432], 'hits': 0, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.246, 'trials': 36}})
+19:12:43 Released shot 7 pull 355
+19:12:48 Shot outcome 0 motion True
+19:12:48 Physics {'version': 7, 'usable': 136, 'validation': 1, 'rounds': 21, 'pc': {'shots': 97, 'mean': 49.96330406455004, 'block': {'n': 17, 'mean': 30.99096434220327, 'within': 1, 'passed': False}, 'done': False}}
+19:13:30 Game 2 of calibration session
+19:13:30 Physics {'version': 7, 'usable': 136, 'validation': 1, 'rounds': 21, 'pc': {'shots': 97, 'mean': 49.96330406455004, 'block': {'n': 17, 'mean': 30.99096434220327, 'within': 1, 'passed': False}, 'done': False}}
+C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\AndroidEngine\scrcpy-server-v3.3.4: 1 file pushed, 0 skipped. 143.2 MB/s (90980 bytes in 0.001s)
+19:13:31 Waiting for Pool · Esc stops the player
+19:13:31 ([626, 1904], 'open', 17, [0, 0], {'target': [630, 1103], 'aim': [630, 1103], 'pocket': None, 'base': 535, 'cost': 0, 'key': 'break', 'offset': 0, 'pull': 535, 'prior': 0.24849210036721187, 'physics': {'version': 7, 'rolling': 3, 'nominal': [676, 1202], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': 0, 'trials': 36}})
+19:13:33 Released shot 1 pull 535
+19:13:38 Shot outcome None motion True
+19:13:38 Physics {'version': 7, 'usable': 136, 'validation': 1, 'rounds': 21, 'pc': {'shots': 97, 'mean': 49.96330406455004, 'block': {'n': 17, 'mean': 30.99096434220327, 'within': 1, 'passed': False}, 'done': False}}
+19:13:56 ([913, 1645], 'open', 17, [0, 0], {'target': [392, 1492], 'aim': [439, 1492], 'pocket': 2, 'base': 224, 'cost': 0.84, 'key': 'straight-short', 'offset': 0, 'pull': 224, 'prior': -0.276236206520382, 'physics': {'version': 7, 'rolling': 3, 'nominal': [445, 1386], 'hits': 36, 'pots': 36, 'scratches': 0, 'fouls': 0, 'position': 0.499, 'trials': 36}})
+19:13:58 Released shot 2 pull 224
+19:14:01 Shot outcome None motion True
+19:14:01 Physics {'version': 7, 'usable': 136, 'validation': 1, 'rounds': 21, 'pc': {'shots': 97, 'mean': 49.96330406455004, 'block': {'n': 17, 'mean': 30.99096434220327, 'within': 1, 'passed': False}, 'done': False}}
+19:14:02 ([430, 1289], 'solid', 16, [0.0, 0.0], {'target': [648, 1173], 'aim': [618, 1209], 'pocket': 1, 'base': 251, 'cost': 1.32, 'key': 'straight-short', 'offset': -35, 'pull': 216, 'prior': -0.9147663209707524, 'physics': {'version': 7, 'rolling': 3, 'nominal': [881, 1417], 'hits': 36, 'pots': 35, 'scratches': 0, 'fouls': 0, 'position': -0.009, 'trials': 36}})
+19:14:04 Released shot 3 pull 216
+19:14:07 Shot outcome 0 motion True
+19:14:08 Physics {'version': 7, 'usable': 137, 'validation': 2, 'rounds': 21, 'pc': {'shots': 98, 'mean': 49.74190837143818, 'block': {'n': 18, 'mean': 30.839606664280186, 'within': 1, 'passed': False}, 'done': False}}
+19:14:39 Moving guide off hidden cue
+19:14:40 ([863, 1052], 'solid', 15, [0.0, 0.0], {'target': [826, 931], 'aim': [826, 931], 'pocket': None, 'base': 235, 'cost': 6.105442190585911, 'key': 'contact', 'offset': 35, 'pull': 270, 'prior': -5.930831807433817, 'physics': {'version': 7, 'rolling': 3, 'nominal': [839, 974], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.272, 'trials': 36}})
+19:14:41 Unconfirmed aim or contact. Trying another line.
+19:14:41 ([863, 1052], 'solid', 15, [0.0, 0.0], {'aim': [890, 739], 'target': [909, 1063], 'pocket': None, 'offset': 0, 'base': 355, 'pull': 355, 'key': 'kick', 'cost': 7, 'prior': -7, 'physics': {'version': 7, 'rolling': 3, 'nominal': [907, 1017], 'hits': 24, 'pots': 13, 'scratches': 0, 'fouls': 0, 'position': 0.095, 'trials': 36}})
+19:14:43 Released shot 4 pull 355
+19:14:47 Shot outcome 0 motion True
+19:14:48 Physics {'version': 7, 'usable': 138, 'validation': 3, 'rounds': 21, 'pc': {'shots': 99, 'mean': 51.2635749562767, 'block': {'n': 19, 'mean': 39.76314843302606, 'within': 1, 'passed': False}, 'done': False}}
+19:15:25 ([631, 1492], 'solid', 15, [0.0, 0.0], {'target': [826, 931], 'aim': [795, 966], 'pocket': 1, 'base': 250, 'cost': 1.179, 'key': 'straight-long', 'offset': 0, 'pull': 250, 'prior': -0.8149171219279879, 'physics': {'version': 7, 'rolling': 3, 'nominal': [617, 812], 'hits': 36, 'pots': 35, 'scratches': 0, 'fouls': 0, 'position': 0.281, 'trials': 36}})
+19:15:26 Released shot 5 pull 250
+19:15:29 Shot outcome 0 motion True
+19:15:32 Physics {'version': 7, 'usable': 139, 'validation': 4, 'rounds': 21, 'pc': {'shots': 100, 'mean': 51.45443540428716, 'block': {'n': 20, 'mean': 41.29247199924093, 'within': 1, 'passed': False}, 'done': False, 'decision': {'n': 20, 'active': 41.29247199924093, 'candidate': 41.29247199924093, 'potGain': 0, 'tracked': 20, 'loss': 4491.428068985808, 'trialLoss': 4491.428068985808, 'promote': False}}}
+19:15:33 ([561, 784], 'solid', 14, [0.0, 0.0], {'aim': [535, 2245], 'target': [529, 1772], 'pocket': None, 'offset': 0, 'base': 355, 'pull': 355, 'key': 'kick', 'cost': 7, 'prior': -7, 'physics': {'version': 7, 'rolling': 3, 'nominal': [736, 1791], 'hits': 36, 'pots': 12, 'scratches': 0, 'fouls': 0, 'position': -0.1, 'trials': 36}})
+19:15:34 Unconfirmed aim or contact. Trying another line.
+19:15:34 ([561, 784], 'solid', 14, [0.0, 0.0], {'aim': [266, 850], 'target': [629, 905], 'pocket': None, 'offset': 0, 'base': 355, 'pull': 355, 'key': 'kick', 'cost': 7, 'prior': -7, 'physics': {'version': 7, 'rolling': 3, 'nominal': [584, 901], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.252, 'trials': 36}})
+19:15:36 Released shot 6 pull 355
+19:15:40 Shot outcome 0 motion True
+19:15:41 Physics {'version': 7, 'usable': 140, 'validation': 5, 'rounds': 21, 'pc': {'shots': 101, 'mean': 51.588650712267324, 'block': {'n': 1, 'mean': 65.01018151028337, 'within': 0, 'passed': False}, 'done': False}}
+19:16:12 ([631, 1494], 'solid', 14, [0.0, 0.0], {'target': [528, 1770], 'aim': [552, 1729], 'pocket': 4, 'base': 245, 'cost': 1.078, 'key': 'straight-short', 'offset': 0, 'pull': 245, 'prior': -0.5132165273662277, 'physics': {'version': 7, 'rolling': 3, 'nominal': [613, 1758], 'hits': 36, 'pots': 20, 'scratches': 0, 'fouls': 0, 'position': 0.24, 'trials': 36}})
+19:16:14 Released shot 7 pull 245
+19:16:17 Shot outcome None motion True
+19:16:17 Physics {'version': 7, 'usable': 140, 'validation': 5, 'rounds': 21, 'pc': {'shots': 101, 'mean': 51.588650712267324, 'block': {'n': 1, 'mean': 65.01018151028337, 'within': 0, 'passed': False}, 'done': False}}
+19:16:18 ([653, 1787], 'solid', 13, [0.0, 0.0], {'target': [965, 922], 'aim': [951, 967], 'pocket': 1, 'base': 277, 'cost': 1.145, 'key': 'straight-long', 'offset': 0, 'pull': 277, 'prior': -0.7997616474213797, 'physics': {'version': 7, 'rolling': 3, 'nominal': [954, 968], 'hits': 36, 'pots': 20, 'scratches': 0, 'fouls': 0, 'position': 0.037, 'trials': 36}})
+19:16:19 Released shot 8 pull 277
+19:16:23 Shot outcome 0 motion True
+19:16:25 Physics {'version': 7, 'usable': 141, 'validation': 0, 'rounds': 22, 'pc': {'shots': 102, 'mean': 51.15585433188153, 'block': {'n': 2, 'mean': 36.226800711599914, 'within': 1, 'passed': False}, 'done': False}}
+19:16:45 Game 3 of calibration session
+19:16:46 Physics {'version': 7, 'usable': 141, 'validation': 0, 'rounds': 22, 'pc': {'shots': 102, 'mean': 51.15585433188153, 'block': {'n': 2, 'mean': 36.226800711599914, 'within': 1, 'passed': False}, 'done': False}}
+C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\AndroidEngine\scrcpy-server-v3.3.4: 1 file pushed, 0 skipped. 152.4 MB/s (90980 bytes in 0.001s)
+19:16:46 Waiting for Pool · Esc stops the player
+19:16:47 ([625, 1904], 'open', 17, [0, 0], {'target': [630, 1103], 'aim': [630, 1103], 'pocket': None, 'base': 535, 'cost': 0, 'key': 'break', 'offset': 0, 'pull': 535, 'prior': 0.25198295715226393, 'physics': {'version': 7, 'rolling': 3, 'nominal': [653, 1205], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': 0, 'trials': 36}})
+19:16:48 Released shot 1 pull 535
+19:16:53 Shot outcome None motion True
+19:16:53 Physics {'version': 7, 'usable': 141, 'validation': 0, 'rounds': 22, 'pc': {'shots': 102, 'mean': 51.15585433188153, 'block': {'n': 2, 'mean': 36.226800711599914, 'within': 1, 'passed': False}, 'done': False}}
+19:17:13 ([766, 1920], 'open', 17, [0, 0], {'target': [282, 1340], 'aim': [286, 1387], 'pocket': 0, 'base': 329, 'cost': 2.078, 'key': 'cut-long', 'offset': 35, 'pull': 364, 'prior': -1.8555069931011259, 'physics': {'version': 7, 'rolling': 3, 'nominal': [827, 1420], 'hits': 36, 'pots': 11, 'scratches': 0, 'fouls': 0, 'position': 0.153, 'trials': 36}})
+19:17:15 Released shot 2 pull 364
+19:17:19 Shot outcome None motion True
+19:17:19 Physics {'version': 7, 'usable': 141, 'validation': 0, 'rounds': 22, 'pc': {'shots': 102, 'mean': 51.15585433188153, 'block': {'n': 2, 'mean': 36.226800711599914, 'within': 1, 'passed': False}, 'done': False}}
+19:17:21 ([911, 1399], 'solid', 16, [0.0, 0.0], {'target': [931, 1064], 'aim': [931, 1064], 'pocket': None, 'base': 235, 'cost': 6.279663736575831, 'key': 'contact', 'offset': 35, 'pull': 270, 'prior': -6.093135618794366, 'physics': {'version': 7, 'rolling': 3, 'nominal': [928, 1111], 'hits': 14, 'pots': 0, 'scratches': 0, 'fouls': 22, 'position': -0.094, 'trials': 36}})
+19:17:22 Released shot 3 pull 270
+19:17:27 Shot outcome 0 motion True
+19:17:27 Physics {'version': 7, 'usable': 142, 'validation': 1, 'rounds': 22, 'pc': {'shots': 103, 'mean': 54.61320307026409, 'block': {'n': 3, 'mean': 159.90545860282847, 'within': 1, 'passed': False}, 'done': False}}
+19:18:12 ([787, 2073], 'solid', 14, [0.0, 0.0], {'target': [624, 1069], 'aim': [589, 1101], 'pocket': 1, 'base': 398, 'cost': 2.996, 'key': 'cut-long', 'offset': 35, 'pull': 433, 'prior': -2.7698725879020434, 'physics': {'version': 7, 'rolling': 3, 'nominal': [425, 1040], 'hits': 32, 'pots': 11, 'scratches': 0, 'fouls': 4, 'position': -0.097, 'trials': 36}})
+19:18:14 Released shot 4 pull 433
+19:18:19 Shot outcome 0 motion True
+19:18:19 Physics {'version': 7, 'usable': 143, 'validation': 2, 'rounds': 22, 'pc': {'shots': 104, 'mean': 55.057538510814695, 'block': {'n': 4, 'mean': 145.13511617400317, 'within': 1, 'passed': False}, 'done': False}}
+19:18:30 Game 4 of calibration session
+19:18:30 Physics {'version': 7, 'usable': 143, 'validation': 2, 'rounds': 22, 'pc': {'shots': 104, 'mean': 55.057538510814695, 'block': {'n': 4, 'mean': 145.13511617400317, 'within': 1, 'passed': False}, 'done': False}}
+C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\AndroidEngine\scrcpy-server-v3.3.4: 1 file pushed, 0 skipped. 130.3 MB/s (90980 bytes in 0.001s)
+19:18:31 Waiting for Pool · Esc stops the player
+19:18:31 ([625, 1905], 'open', 17, [0, 0], {'target': [630, 1103], 'aim': [630, 1103], 'pocket': None, 'base': 535, 'cost': 0, 'key': 'break', 'offset': 0, 'pull': 535, 'prior': 0.24500582103624172, 'physics': {'version': 7, 'rolling': 3, 'nominal': [675, 1203], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': 0, 'trials': 36}})
+19:18:33 Released shot 1 pull 535
+19:18:38 Shot outcome None motion True
+19:18:38 Physics {'version': 7, 'usable': 143, 'validation': 2, 'rounds': 22, 'pc': {'shots': 104, 'mean': 55.057538510814695, 'block': {'n': 4, 'mean': 145.13511617400317, 'within': 1, 'passed': False}, 'done': False}}
+19:19:05 ([468, 1470], 'stripe', 16, [0.828, 0.0], {'target': [731, 983], 'aim': [697, 1015], 'pocket': 1, 'base': 257, 'cost': 1.197, 'key': 'straight-long', 'offset': 0, 'pull': 257, 'prior': -0.8588436978825067, 'physics': {'version': 7, 'rolling': 3, 'nominal': [688, 995], 'hits': 36, 'pots': 30, 'scratches': 0, 'fouls': 0, 'position': 0.124, 'trials': 36}})
+19:19:06 Released shot 2 pull 257
+19:19:09 Shot outcome 0 motion True
+19:19:09 Physics {'version': 7, 'usable': 144, 'validation': 3, 'rounds': 22, 'pc': {'shots': 105, 'mean': 54.694967905069426, 'block': {'n': 5, 'mean': 119.50561792071483, 'within': 1, 'passed': False}, 'done': False}}
+19:19:11 ([716, 954], 'stripe', 15, [0.833, 0.0], {'target': [598, 740], 'aim': [645, 746], 'pocket': 0, 'base': 274, 'cost': 2.235, 'key': 'cut-short', 'offset': 35, 'pull': 309, 'prior': -1.7990530358569807, 'physics': {'version': 7, 'rolling': 3, 'nominal': [673, 1409], 'hits': 36, 'pots': 8, 'scratches': 0, 'fouls': 1, 'position': -0.149, 'trials': 36}})
+19:19:13 Released shot 3 pull 309
+19:19:18 Shot outcome 1 motion True
+19:19:18 Physics {'version': 7, 'usable': 145, 'validation': 4, 'rounds': 22, 'pc': {'shots': 106, 'mean': 54.674950907466624, 'block': {'n': 6, 'mean': 108.35020929379118, 'within': 1, 'passed': False}, 'done': False}}
+19:19:20 Moving guide off hidden cue
+19:19:21 Moving guide off hidden cue
+19:19:23 ([809, 1459], 'stripe', 14, [0.836, 0.0], {'target': [585, 1066], 'aim': [618, 1100], 'pocket': 0, 'base': 256, 'cost': 1.172, 'key': 'straight-long', 'offset': -35, 'pull': 221, 'prior': -0.8935758214634485, 'physics': {'version': 7, 'rolling': 3, 'nominal': [692, 1034], 'hits': 36, 'pots': 34, 'scratches': 0, 'fouls': 0, 'position': 0.59, 'trials': 36}})
+19:19:24 Released shot 4 pull 221
+19:19:27 Shot outcome 0 motion True
+19:19:27 Physics {'version': 7, 'usable': 146, 'validation': 5, 'rounds': 22, 'pc': {'shots': 107, 'mean': 54.33116592774347, 'block': {'n': 7, 'mean': 95.42731626283373, 'within': 1, 'passed': False}, 'done': False}}
+19:19:29 ([746, 969], 'stripe', 13, [0.853, 0.0], {'target': [525, 1832], 'aim': [551, 1793], 'pocket': 4, 'base': 316, 'cost': 1.685, 'key': 'straight-long', 'offset': 0, 'pull': 316, 'prior': -1.3396748445269977, 'physics': {'version': 7, 'rolling': 3, 'nominal': [718, 1896], 'hits': 36, 'pots': 17, 'scratches': 0, 'fouls': 0, 'position': 0.004, 'trials': 36}})
+19:19:30 Unconfirmed aim or contact. Trying another line.
+19:19:30 ([746, 969], 'stripe', 13, [0.853, 0.0], {'target': [452, 1247], 'aim': [485, 1213], 'pocket': 2, 'base': 226, 'cost': 0.794, 'key': 'straight-short', 'offset': 0, 'pull': 226, 'prior': -0.23984008302485732, 'physics': {'version': 7, 'rolling': 3, 'nominal': [482, 1210], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.343, 'trials': 36}})
+19:19:31 Released shot 5 pull 226
+19:19:34 Shot outcome 1 motion True
+19:19:37 Physics {'version': 7, 'usable': 147, 'validation': 0, 'rounds': 23, 'pc': {'shots': 108, 'mean': 53.90901649698509, 'block': {'n': 8, 'mean': 84.59128015570934, 'within': 2, 'passed': False}, 'done': False}}
+19:19:37 ([453, 1194], 'stripe', 12, [0.838, 0.0], {'target': [659, 2116], 'aim': [659, 2116], 'pocket': None, 'base': 235, 'cost': 6.787277305373117, 'key': 'contact', 'offset': 35, 'pull': 270, 'prior': -6.629911401837647, 'physics': {'version': 7, 'rolling': 3, 'nominal': [649, 2071], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.294, 'trials': 36}})
+19:19:39 Released shot 6 pull 270
+19:19:44 Shot outcome 0 motion True
+19:19:44 Physics {'version': 7, 'usable': 148, 'validation': 1, 'rounds': 23, 'pc': {'shots': 109, 'mean': 53.5429396601495, 'block': {'n': 9, 'mean': 76.74854250306454, 'within': 2, 'passed': False}, 'done': False}}
+Pool controller stopped.
+Pool controller started. PID 29360 - Esc stops play.
+20:29:23 Pool Quick Play join
+20:29:32 Game 1 of calibration session
+20:29:32 Physics {'version': 7, 'usable': 148, 'validation': 1, 'rounds': 23, 'pc': {'shots': 109, 'mean': 53.5429396601495, 'block': {'n': 9, 'mean': 76.74854250306454, 'within': 2, 'passed': False}, 'done': False}}
+C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\AndroidEngine\scrcpy-server-v3.3.4: 1 file pushed, 0 skipped. 174.8 MB/s (90980 bytes in 0.000s)
+20:29:33 Waiting for Pool · Esc stops the player
+20:29:34 ([625, 1905], 'open', 17, [0, 0], {'target': [630, 1103], 'aim': [630, 1103], 'pocket': None, 'base': 535, 'cost': 0, 'key': 'break', 'offset': 0, 'pull': 535, 'prior': 0.24725255411369915, 'physics': {'version': 7, 'rolling': 3, 'nominal': [655, 1202], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': 0, 'trials': 36}})
+20:29:35 Released shot 1 pull 535
+20:29:40 Shot outcome None motion True
+20:29:40 Physics {'version': 7, 'usable': 148, 'validation': 1, 'rounds': 23, 'pc': {'shots': 109, 'mean': 53.5429396601495, 'block': {'n': 9, 'mean': 76.74854250306454, 'within': 2, 'passed': False}, 'done': False}}
+20:30:27 ([493, 1040], 'solid', 16, [0.004, 0.0], {'target': [995, 1892], 'aim': [990, 1845], 'pocket': 5, 'base': 311, 'cost': 1.689, 'key': 'straight-long', 'offset': 35, 'pull': 346, 'prior': -1.4668317066479073, 'physics': {'version': 7, 'rolling': 3, 'nominal': [750, 1826], 'hits': 36, 'pots': 20, 'scratches': 0, 'fouls': 0, 'position': 0.116, 'trials': 36}})
+20:30:28 ([493, 1040], 'solid', 16, [0.004, 0.0], {'target': [995, 1892], 'aim': [990, 1845], 'pocket': 5, 'base': 311, 'cost': 1.689, 'key': 'straight-long', 'offset': 35, 'pull': 346, 'prior': -1.4816897651430858, 'physics': {'version': 7, 'rolling': 3, 'nominal': [750, 1826], 'hits': 36, 'pots': 20, 'scratches': 0, 'fouls': 0, 'position': 0.116, 'trials': 36}})
+20:30:29 ([493, 1040], 'solid', 16, [0.004, 0.0], {'target': [722, 1905], 'aim': [692, 1869], 'pocket': 5, 'base': 313, 'cost': 1.733, 'key': 'straight-long', 'offset': 0, 'pull': 313, 'prior': -1.3885407484818055, 'physics': {'version': 7, 'rolling': 3, 'nominal': [458, 2054], 'hits': 36, 'pots': 19, 'scratches': 0, 'fouls': 0, 'position': -0.055, 'trials': 36}})
+20:30:30 Released shot 2 pull 313
+20:30:35 Shot outcome 0 motion True
+20:30:35 Physics {'version': 7, 'usable': 149, 'validation': 2, 'rounds': 23, 'pc': {'shots': 110, 'mean': 53.2683831776542, 'block': {'n': 10, 'mean': 71.4078609113247, 'within': 2, 'passed': False}, 'done': False}}
+20:31:15 ([845, 1092], 'solid', 14, [0.0, 0.0], {'target': [995, 1116], 'aim': [995, 1116], 'pocket': None, 'base': 235, 'cost': 6.126589889011722, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -5.951972538517641, 'physics': {'version': 7, 'rolling': 3, 'nominal': [483, 958], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.177, 'trials': 36}})
+20:31:15 Unconfirmed aim or contact. Trying another line.
+20:31:16 ([845, 1092], 'solid', 14, [0.0, 0.0], {'target': [367, 1067], 'aim': [367, 1067], 'pocket': None, 'base': 235, 'cost': 6.398877766016385, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -6.238800818164534, 'physics': {'version': 7, 'rolling': 3, 'nominal': [792, 1227], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.296, 'trials': 36}})
+20:31:17 Released shot 3 pull 235
+20:31:22 Shot outcome 0 motion True
+20:31:22 Physics {'version': 7, 'usable': 150, 'validation': 3, 'rounds': 23, 'pc': {'shots': 111, 'mean': 53.82594778743875, 'block': {'n': 11, 'mean': 75.38515127063512, 'within': 2, 'passed': False}, 'done': False}}
+20:32:33 Game 2 of calibration session
+20:32:33 Physics {'version': 7, 'usable': 150, 'validation': 3, 'rounds': 23, 'pc': {'shots': 111, 'mean': 53.82594778743875, 'block': {'n': 11, 'mean': 75.38515127063512, 'within': 2, 'passed': False}, 'done': False}}
+C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\AndroidEngine\scrcpy-server-v3.3.4: 1 file pushed, 0 skipped. 133.9 MB/s (90980 bytes in 0.001s)
+20:32:34 Waiting for Pool · Esc stops the player
+20:32:43 ([349, 1063], 'open', 17, [0, 0], {'target': [268, 948], 'aim': [276, 994], 'pocket': 0, 'base': 191, 'cost': 0.987, 'key': 'cut-short', 'offset': 35, 'pull': 226, 'prior': -0.523622884651052, 'physics': {'version': 7, 'rolling': 3, 'nominal': [712, 1037], 'hits': 36, 'pots': 28, 'scratches': 0, 'fouls': 0, 'position': 0.381, 'trials': 36}})
+20:32:45 ([349, 1063], 'open', 17, [0, 0], {'target': [268, 948], 'aim': [276, 994], 'pocket': 0, 'base': 191, 'cost': 0.987, 'key': 'cut-short', 'offset': 35, 'pull': 226, 'prior': -0.5319189839531515, 'physics': {'version': 7, 'rolling': 3, 'nominal': [712, 1037], 'hits': 36, 'pots': 28, 'scratches': 0, 'fouls': 0, 'position': 0.381, 'trials': 36}})
+20:32:46 ([349, 1063], 'open', 17, [0, 0], {'target': [573, 1253], 'aim': [554, 1210], 'pocket': 5, 'base': 333, 'cost': 2.091, 'key': 'straight-long', 'offset': 35, 'pull': 368, 'prior': -1.8603376487950076, 'physics': {'version': 7, 'rolling': 3, 'nominal': [760, 1117], 'hits': 36, 'pots': 25, 'scratches': 0, 'fouls': 0, 'position': 0.332, 'trials': 36}})
+20:32:47 Released shot 1 pull 368
+20:32:52 Shot outcome None motion True
+20:32:52 Physics {'version': 7, 'usable': 150, 'validation': 3, 'rounds': 23, 'pc': {'shots': 111, 'mean': 53.82594778743875, 'block': {'n': 11, 'mean': 75.38515127063512, 'within': 2, 'passed': False}, 'done': False}}
+20:33:24 ([555, 1893], 'stripe', 15, [0.832, 0.0], {'target': [347, 2109], 'aim': [374, 2070], 'pocket': 4, 'base': 197, 'cost': 0.568, 'key': 'straight-short', 'offset': 35, 'pull': 232, 'prior': -0.0479301700398356, 'physics': {'version': 7, 'rolling': 3, 'nominal': [333, 2036], 'hits': 36, 'pots': 36, 'scratches': 0, 'fouls': 0, 'position': 0.518, 'trials': 36}})
+20:33:25 Unconfirmed aim or contact. Trying another line.
+20:33:26 ([555, 1893], 'stripe', 15, [0.832, 0.0], {'target': [433, 1749], 'aim': [464, 1785], 'pocket': 2, 'base': 198, 'cost': 0.58, 'key': 'straight-short', 'offset': 0, 'pull': 198, 'prior': -0.007101111614706304, 'physics': {'version': 7, 'rolling': 3, 'nominal': [463, 1784], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.024, 'trials': 36}})
+20:33:27 Released shot 2 pull 198
+20:33:31 Shot outcome 0 motion True
+20:33:31 Physics {'version': 7, 'usable': 151, 'validation': 4, 'rounds': 23, 'pc': {'shots': 112, 'mean': 53.494635096487855, 'block': {'n': 12, 'mean': 70.4962991981604, 'within': 2, 'passed': False}, 'done': False}}
+20:34:11 ([634, 916], 'stripe', 12, [0.817, 0.0], {'target': [473, 1360], 'aim': [485, 1315], 'pocket': 4, 'base': 311, 'cost': 1.675, 'key': 'straight-long', 'offset': 0, 'pull': 311, 'prior': -1.3363633050484802, 'physics': {'version': 7, 'rolling': 3, 'nominal': [465, 1307], 'hits': 36, 'pots': 17, 'scratches': 0, 'fouls': 0, 'position': 0.085, 'trials': 36}})
+20:34:12 Released shot 3 pull 311
+20:34:17 Shot outcome 0 motion True
+20:34:17 Physics {'version': 7, 'usable': 152, 'validation': 5, 'rounds': 23, 'pc': {'shots': 113, 'mean': 53.077541419380324, 'block': {'n': 13, 'mean': 65.56297230471242, 'within': 3, 'passed': False}, 'done': False}}
+20:34:34 ([822, 1293], 'stripe', 13, [0.824, 0.0], {'target': [570, 895], 'aim': [611, 919], 'pocket': 0, 'base': 249, 'cost': 1.306, 'key': 'straight-short', 'offset': 0, 'pull': 249, 'prior': -0.7624144488464414, 'physics': {'version': 7, 'rolling': 3, 'nominal': [756, 863], 'hits': 36, 'pots': 26, 'scratches': 0, 'fouls': 0, 'position': 0.206, 'trials': 36}})
+20:34:35 Released shot 4 pull 249
+20:34:38 Shot outcome 0 motion True
+20:34:41 Physics {'version': 7, 'usable': 153, 'validation': 0, 'rounds': 24, 'pc': {'shots': 114, 'mean': 53.1052043693826, 'block': {'n': 14, 'mean': 64.89641126292153, 'within': 3, 'passed': False}, 'done': False}}
+20:34:42 ([768, 898], 'stripe', 12, [0.838, 0.0], {'target': [912, 1592], 'aim': [904, 1546], 'pocket': 5, 'base': 308, 'cost': 1.555, 'key': 'straight-long', 'offset': 35, 'pull': 343, 'prior': -1.3441658679377628, 'physics': {'version': 7, 'rolling': 3, 'nominal': [907, 1545], 'hits': 36, 'pots': 19, 'scratches': 0, 'fouls': 0, 'position': 0.145, 'trials': 36}})
+20:34:43 Released shot 5 pull 343
+20:34:48 Shot outcome 0 motion True
+20:34:49 Physics {'version': 7, 'usable': 154, 'validation': 1, 'rounds': 24, 'pc': {'shots': 115, 'mean': 52.758186056152034, 'block': {'n': 15, 'mean': 61.449857068584635, 'within': 3, 'passed': False}, 'done': False}}
+20:35:37 ([631, 1493], 'stripe', 8, [0.846, 0], {'target': [532, 1432], 'aim': [578, 1423], 'pocket': 2, 'base': 240, 'cost': 2.006, 'key': 'cut-short', 'offset': 35, 'pull': 275, 'prior': -1.547701366138474, 'physics': {'version': 7, 'rolling': 3, 'nominal': [324, 1360], 'hits': 36, 'pots': 34, 'scratches': 0, 'fouls': 0, 'position': 0.243, 'trials': 36}})
+20:35:38 Released shot 6 pull 275
+20:35:43 Shot outcome 1 motion True
+20:35:43 Physics {'version': 7, 'usable': 155, 'validation': 2, 'rounds': 24, 'pc': {'shots': 116, 'mean': 52.811788560027004, 'block': {'n': 16, 'mean': 61.29524578340107, 'within': 3, 'passed': False}, 'done': False}}
+20:35:44 ([351, 1183], 'stripe', 7, [0.865, 0], {'target': [964, 1754], 'aim': [958, 1707], 'pocket': 5, 'base': 327, 'cost': 2.144, 'key': 'cut-long', 'offset': -35, 'pull': 292, 'prior': -1.924154380762562, 'physics': {'version': 7, 'rolling': 3, 'nominal': [564, 1669], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.245, 'trials': 36}})
+20:35:46 Released shot 7 pull 292
+20:35:51 Shot outcome 0 motion True
+20:35:51 Physics {'version': 7, 'usable': 156, 'validation': 3, 'rounds': 24, 'pc': {'shots': 117, 'mean': 52.66657429599583, 'block': {'n': 17, 'mean': 59.79680307075278, 'within': 3, 'passed': False}, 'done': False}}
+20:36:17 Pool Quick Play join
+20:36:22 Pool Quick Play confirm
+20:36:30 Game 3 of calibration session
+20:36:30 Physics {'version': 7, 'usable': 156, 'validation': 3, 'rounds': 24, 'pc': {'shots': 117, 'mean': 52.66657429599583, 'block': {'n': 17, 'mean': 59.79680307075278, 'within': 3, 'passed': False}, 'done': False}}
+C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\AndroidEngine\scrcpy-server-v3.3.4: 1 file pushed, 0 skipped. 116.0 MB/s (90980 bytes in 0.001s)
+20:36:31 Waiting for Pool · Esc stops the player
+20:36:31 ([625, 1905], 'open', 17, [0, 0], {'target': [630, 1103], 'aim': [630, 1103], 'pocket': None, 'base': 535, 'cost': 0, 'key': 'break', 'offset': 0, 'pull': 535, 'prior': 0.26640354058910043, 'physics': {'version': 7, 'rolling': 3, 'nominal': [667, 1206], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': 0, 'trials': 36}})
+20:36:33 Released shot 1 pull 535
+20:36:38 Shot outcome None motion True
+20:36:38 Physics {'version': 7, 'usable': 156, 'validation': 3, 'rounds': 24, 'pc': {'shots': 117, 'mean': 52.66657429599583, 'block': {'n': 17, 'mean': 59.79680307075278, 'within': 3, 'passed': False}, 'done': False}}
+20:37:15 ([730, 855], 'stripe', 16, [0.824, 0.0], {'target': [523, 831], 'aim': [566, 850], 'pocket': 0, 'base': 203, 'cost': 0.798, 'key': 'straight-short', 'offset': 0, 'pull': 203, 'prior': -0.26192029612973544, 'physics': {'version': 7, 'rolling': 3, 'nominal': [492, 867], 'hits': 29, 'pots': 25, 'scratches': 0, 'fouls': 0, 'position': 0.471, 'trials': 36}})
+20:37:16 Unconfirmed aim or contact. Trying another line.
+20:37:17 ([730, 855], 'stripe', 16, [0.824, 0.0], {'target': [814, 1180], 'aim': [805, 1134], 'pocket': 5, 'base': 315, 'cost': 1.761, 'key': 'straight-long', 'offset': 0, 'pull': 315, 'prior': -1.4344213361265215, 'physics': {'version': 7, 'rolling': 3, 'nominal': [815, 1129], 'hits': 36, 'pots': 25, 'scratches': 0, 'fouls': 0, 'position': 0.146, 'trials': 36}})
+20:37:18 Released shot 2 pull 315
+20:37:23 Shot outcome 0 motion True
+20:37:24 Physics {'version': 7, 'usable': 157, 'validation': 4, 'rounds': 24, 'pc': {'shots': 118, 'mean': 52.28445784528003, 'block': {'n': 18, 'mean': 56.89569362857382, 'within': 4, 'passed': False}, 'done': False}}
+20:38:11 Pool Quick Play join
+20:38:16 Pool Quick Play confirm
+20:38:24 Game 4 of calibration session
+20:38:24 Physics {'version': 7, 'usable': 157, 'validation': 4, 'rounds': 24, 'pc': {'shots': 118, 'mean': 52.28445784528003, 'block': {'n': 18, 'mean': 56.89569362857382, 'within': 4, 'passed': False}, 'done': False}}
+C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\AndroidEngine\scrcpy-server-v3.3.4: 1 file pushed, 0 skipped. 62.6 MB/s (90980 bytes in 0.001s)
+20:38:25 Waiting for Pool · Esc stops the player
+20:38:35 ([625, 1905], 'open', 17, [0, 0], {'target': [630, 1103], 'aim': [630, 1103], 'pocket': None, 'base': 535, 'cost': 0, 'key': 'break', 'offset': 0, 'pull': 535, 'prior': 0.25492016743988033, 'physics': {'version': 7, 'rolling': 3, 'nominal': [599, 1195], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': 0, 'trials': 36}})
+20:38:36 Released shot 1 pull 535
+20:38:42 Shot outcome None motion True
+20:38:42 Physics {'version': 7, 'usable': 157, 'validation': 4, 'rounds': 24, 'pc': {'shots': 118, 'mean': 52.28445784528003, 'block': {'n': 18, 'mean': 56.89569362857382, 'within': 4, 'passed': False}, 'done': False}}
+20:40:32 ([404, 1642], 'stripe', 11, [0.824, 0.0], {'target': [878, 1058], 'aim': [859, 1101], 'pocket': 1, 'base': 278, 'cost': 1.306, 'key': 'straight-long', 'offset': 0, 'pull': 278, 'prior': -0.9862847511614826, 'physics': {'version': 7, 'rolling': 3, 'nominal': [959, 1151], 'hits': 36, 'pots': 19, 'scratches': 0, 'fouls': 0, 'position': 0.155, 'trials': 36}})
+20:40:33 Released shot 2 pull 278
+20:40:38 Shot outcome 0 motion True
+20:40:39 Physics {'version': 7, 'usable': 158, 'validation': 5, 'rounds': 24, 'pc': {'shots': 119, 'mean': 51.90888324399219, 'block': {'n': 19, 'mean': 54.30071397928187, 'within': 5, 'passed': False}, 'done': False}}
+20:41:18 ([906, 867], 'stripe', 10, [0.817, 0], {'target': [612, 1077], 'aim': [645, 1043], 'pocket': 2, 'base': 251, 'cost': 1.118, 'key': 'straight-long', 'offset': 0, 'pull': 251, 'prior': -0.8110808091772235, 'physics': {'version': 7, 'rolling': 3, 'nominal': [623, 991], 'hits': 36, 'pots': 13, 'scratches': 0, 'fouls': 0, 'position': 0.148, 'trials': 36}})
+20:41:19 Released shot 3 pull 251
+20:41:24 Shot outcome 0 motion True
+20:41:32 Physics {'version': 8, 'usable': 159, 'validation': 0, 'rounds': 25, 'pc': {'shots': 120, 'mean': 51.519008423300754, 'block': {'n': 20, 'mean': 51.841873518368764, 'within': 6, 'passed': False}, 'done': False, 'decision': {'n': 20, 'active': 51.841873518368764, 'candidate': 52.7080360477441, 'potGain': 0, 'tracked': 20, 'loss': 4384.113857998153, 'trialLoss': 3950.2290707928823, 'promote': True}}}
+20:41:39 ([650, 899], 'stripe', 10, [0.821, 0], {'target': [548, 1284], 'aim': [562, 1239], 'pocket': 4, 'base': 313, 'cost': 1.721, 'key': 'straight-long', 'offset': 0, 'pull': 313, 'prior': -1.4150368379330491, 'physics': {'version': 8, 'rolling': 4, 'nominal': [568, 1240], 'hits': 36, 'pots': 18, 'scratches': 0, 'fouls': 0, 'position': 0.304, 'trials': 36}})
+20:41:40 Released shot 4 pull 313
+20:41:45 Shot outcome 0 motion True
+20:41:45 Physics {'version': 8, 'usable': 160, 'validation': 1, 'rounds': 25, 'pc': {'shots': 121, 'mean': 51.13331413881067, 'block': {'n': 1, 'mean': 4.84999999999996, 'within': 1, 'passed': False}, 'done': False}}
+20:42:14 Pool Quick Play join
+20:42:19 Pool Quick Play confirm
+20:42:27 Game 5 of calibration session
+20:42:27 Physics {'version': 8, 'usable': 160, 'validation': 1, 'rounds': 25, 'pc': {'shots': 121, 'mean': 51.13331413881067, 'block': {'n': 1, 'mean': 4.84999999999996, 'within': 1, 'passed': False}, 'done': False}}
+C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\AndroidEngine\scrcpy-server-v3.3.4: 1 file pushed, 0 skipped. 150.1 MB/s (90980 bytes in 0.001s)
+20:42:28 Waiting for Pool · Esc stops the player
+20:42:31 ([308, 1311], 'open', 17, [0, 0], {'target': [798, 1781], 'aim': [778, 1738], 'pocket': 5, 'base': 292, 'cost': 1.54, 'key': 'straight-long', 'offset': 0, 'pull': 292, 'prior': -1.2445606494572379, 'physics': {'version': 8, 'rolling': 4, 'nominal': [996, 1632], 'hits': 36, 'pots': 19, 'scratches': 0, 'fouls': 0, 'position': 0.083, 'trials': 36}})
+20:42:33 Released shot 1 pull 292
+20:42:36 Shot outcome None motion True
+20:42:36 Physics {'version': 8, 'usable': 160, 'validation': 1, 'rounds': 25, 'pc': {'shots': 121, 'mean': 51.13331413881067, 'block': {'n': 1, 'mean': 4.84999999999996, 'within': 1, 'passed': False}, 'done': False}}
+20:42:38 ([925, 1621], 'stripe', 16, [0.838, 0.0], {'target': [753, 924], 'aim': [796, 943], 'pocket': 0, 'base': 352, 'cost': 2.597, 'key': 'cut-long', 'offset': 0, 'pull': 352, 'prior': -2.2597541353825723, 'physics': {'version': 8, 'rolling': 4, 'nominal': [753, 1201], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.224, 'trials': 36}})
+20:42:39 Unconfirmed aim or contact. Trying another line.
+20:42:39 ([925, 1621], 'stripe', 16, [0.838, 0.0], {'target': [485, 1200], 'aim': [485, 1200], 'pocket': None, 'base': 235, 'cost': 6.5074726319933145, 'key': 'contact', 'offset': 35, 'pull': 270, 'prior': -6.387136076480501, 'physics': {'version': 8, 'rolling': 4, 'nominal': [519, 1232], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': 0.187, 'trials': 36}})
+20:42:41 Released shot 2 pull 270
+20:42:44 Shot outcome 0 motion True
+20:42:44 Physics {'version': 8, 'usable': 161, 'validation': 2, 'rounds': 25, 'pc': {'shots': 122, 'mean': 50.7357428732825, 'block': {'n': 2, 'mean': 3.7398098721868793, 'within': 2, 'passed': False}, 'done': False}}
+20:43:25 ([631, 1492], 'stripe', 12, [0.825, 0.0], {'target': [354, 2146], 'aim': [386, 2112], 'pocket': 4, 'base': 246, 'cost': 1.069, 'key': 'straight-long', 'offset': -35, 'pull': 211, 'prior': -0.8446077155882347, 'physics': {'version': 8, 'rolling': 4, 'nominal': [473, 2188], 'hits': 36, 'pots': 36, 'scratches': 0, 'fouls': 0, 'position': 0.3, 'trials': 36}})
+20:43:26 Released shot 3 pull 211
+20:43:29 Shot outcome 0 motion True
+20:43:29 Physics {'version': 8, 'usable': 162, 'validation': 3, 'rounds': 25, 'pc': {'shots': 123, 'mean': 50.47376501309477, 'block': {'n': 3, 'mean': 8.664028604855176, 'within': 2, 'passed': False}, 'done': False}}
+20:43:31 ([472, 2186], 'stripe', 11, [0.836, 0.0], {'target': [466, 1202], 'aim': [486, 1244], 'pocket': 0, 'base': 334, 'cost': 1.912, 'key': 'straight-long', 'offset': 0, 'pull': 334, 'prior': -1.6135231630757558, 'physics': {'version': 8, 'rolling': 4, 'nominal': [747, 1131], 'hits': 36, 'pots': 11, 'scratches': 0, 'fouls': 0, 'position': -0.046, 'trials': 36}})
+20:43:32 Released shot 4 pull 334
+20:43:35 Shot outcome 0 motion True
+20:43:36 Physics {'version': 8, 'usable': 163, 'validation': 4, 'rounds': 25, 'pc': {'shots': 124, 'mean': 50.45803993200654, 'block': {'n': 4, 'mean': 18.628985193179993, 'within': 2, 'passed': False}, 'done': False}}
+20:43:38 ([729, 1136], 'stripe', 10, [0.846, 0.0], {'target': [949, 1092], 'aim': [949, 1092], 'pocket': None, 'base': 235, 'cost': 6.186964048831736, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -6.036471048286295, 'physics': {'version': 8, 'rolling': 4, 'nominal': [631, 1235], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.06, 'trials': 36}})
+20:43:39 Released shot 5 pull 235
+20:43:43 Shot outcome 0 motion True
+20:43:43 Physics {'version': 8, 'usable': 164, 'validation': 5, 'rounds': 25, 'pc': {'shots': 125, 'mean': 50.299111028867785, 'block': {'n': 5, 'mean': 21.021573562476384, 'within': 2, 'passed': False}, 'done': False}}
+20:44:14 ([909, 2022], 'stripe', 9, [0.833, 0.0], {'target': [758, 1025], 'aim': [728, 1061], 'pocket': 1, 'base': 345, 'cost': 2.49, 'key': 'cut-long', 'offset': 0, 'pull': 345, 'prior': -2.1545901835787964, 'physics': {'version': 8, 'rolling': 4, 'nominal': [284, 978], 'hits': 36, 'pots': 10, 'scratches': 0, 'fouls': 0, 'position': -0.006, 'trials': 36}})
+20:44:15 Released shot 6 pull 345
+20:44:20 Shot outcome 0 motion True
+20:44:23 Physics {'version': 9, 'usable': 165, 'validation': 0, 'rounds': 26, 'pc': {'shots': 126, 'mean': 50.29305248559234, 'block': {'n': 6, 'mean': 25.773933731424023, 'within': 2, 'passed': False}, 'done': False}}
+20:44:39 ([816, 1079], 'stripe', 8, [0.855, 0.0], {'target': [895, 913], 'aim': [870, 952], 'pocket': 1, 'base': 188, 'cost': 0.511, 'key': 'straight-short', 'offset': 35, 'pull': 223, 'prior': 0.0030271674750149517, 'physics': {'version': 9, 'rolling': 4, 'nominal': [831, 935], 'hits': 36, 'pots': 36, 'scratches': 0, 'fouls': 0, 'position': 0.412, 'trials': 36}})
+20:44:40 Released shot 7 pull 223
+20:44:43 Shot outcome 1 motion True
+20:44:44 Physics {'version': 9, 'usable': 166, 'validation': 1, 'rounds': 26, 'pc': {'shots': 127, 'mean': 50.02271082547389, 'block': {'n': 7, 'mean': 24.37189486272757, 'within': 2, 'passed': False}, 'done': False}}
+20:44:45 ([686, 809], 'stripe', 7, [0.872, 0.0], {'target': [557, 989], 'aim': [569, 943], 'pocket': 4, 'base': 347, 'cost': 2.217, 'key': 'straight-long', 'offset': 35, 'pull': 382, 'prior': -2.043263379844802, 'physics': {'version': 9, 'rolling': 4, 'nominal': [419, 825], 'hits': 36, 'pots': 10, 'scratches': 0, 'fouls': 0, 'position': -0.146, 'trials': 36}})
+20:44:46 Released shot 8 pull 382
+20:44:51 Shot outcome 0 motion True
+20:44:52 Physics {'version': 9, 'usable': 167, 'validation': 2, 'rounds': 26, 'pc': {'shots': 128, 'mean': 50.54471169983056, 'block': {'n': 8, 'mean': 35.930260847777575, 'within': 2, 'passed': False}, 'done': False}}
+20:45:53 Pool Quick Play join
+20:45:58 Pool Quick Play confirm
+20:46:06 Game 6 of calibration session
+20:46:06 Physics {'version': 9, 'usable': 167, 'validation': 2, 'rounds': 26, 'pc': {'shots': 128, 'mean': 50.54471169983056, 'block': {'n': 8, 'mean': 35.930260847777575, 'within': 2, 'passed': False}, 'done': False}}
+C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\AndroidEngine\scrcpy-server-v3.3.4: 1 file pushed, 0 skipped. 151.4 MB/s (90980 bytes in 0.001s)
+20:46:07 Waiting for Pool · Esc stops the player
+20:46:07 ([625, 1904], 'open', 17, [0, 0], {'target': [630, 1103], 'aim': [630, 1103], 'pocket': None, 'base': 535, 'cost': 0, 'key': 'break', 'offset': 0, 'pull': 535, 'prior': 0.26295055141257573, 'physics': {'version': 9, 'rolling': 4, 'nominal': [669, 1204], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': 0, 'trials': 36}})
+20:46:08 Released shot 1 pull 535
+20:46:13 Shot outcome None motion True
+20:46:14 Physics {'version': 9, 'usable': 167, 'validation': 2, 'rounds': 26, 'pc': {'shots': 128, 'mean': 50.54471169983056, 'block': {'n': 8, 'mean': 35.930260847777575, 'within': 2, 'passed': False}, 'done': False}}
+20:47:24 ([447, 1038], 'solid', 15, [0.004, 0.0], {'target': [621, 740], 'aim': [574, 745], 'pocket': 1, 'base': 283, 'cost': 2.221, 'key': 'cut-short', 'offset': 35, 'pull': 318, 'prior': -1.7245582002377757, 'physics': {'version': 9, 'rolling': 4, 'nominal': [565, 2008], 'hits': 17, 'pots': 0, 'scratches': 0, 'fouls': 5, 'position': -0.213, 'trials': 36}})
+20:47:25 Unconfirmed aim or contact. Trying another line.
+20:47:26 ([447, 1038], 'solid', 15, [0.004, 0.0], {'target': [275, 1085], 'aim': [275, 1085], 'pocket': None, 'base': 235, 'cost': 6.148588264079712, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -6.015503984447806, 'physics': {'version': 9, 'rolling': 4, 'nominal': [932, 804], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.229, 'trials': 36}})
+20:47:27 Unconfirmed aim or contact. Trying another line.
+20:47:27 ([447, 1038], 'solid', 15, [0.004, 0.0], {'target': [621, 740], 'aim': [621, 740], 'pocket': None, 'base': 235, 'cost': 6.287566417448986, 'key': 'contact', 'offset': -35, 'pull': 200, 'prior': -6.12344335364353, 'physics': {'version': 9, 'rolling': 4, 'nominal': [477, 952], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.257, 'trials': 36}})
+20:47:28 ([447, 1037], 'solid', 15, [0.004, 0.0], {'target': [719, 1013], 'aim': [719, 1013], 'pocket': None, 'base': 235, 'cost': 6.227547308878346, 'key': 'contact', 'offset': -35, 'pull': 200, 'prior': -6.074477555410629, 'physics': {'version': 9, 'rolling': 4, 'nominal': [666, 1040], 'hits': 18, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.296, 'trials': 36}})
+20:47:29 Released shot 2 pull 200
+20:47:33 Shot outcome 0 motion True
+20:47:33 Physics {'version': 9, 'usable': 168, 'validation': 3, 'rounds': 26, 'pc': {'shots': 129, 'mean': 52.243229945094946, 'block': {'n': 9, 'mean': 61.89951690235077, 'within': 2, 'passed': False}, 'done': False}}
+20:48:12 ([501, 1104], 'solid', 13, [0.0, 0.0], {'target': [689, 741], 'aim': [642, 747], 'pocket': 1, 'base': 276, 'cost': 2.215, 'key': 'cut-short', 'offset': 35, 'pull': 311, 'prior': -1.7168335227049658, 'physics': {'version': 9, 'rolling': 4, 'nominal': [627, 1950], 'hits': 36, 'pots': 7, 'scratches': 0, 'fouls': 7, 'position': -0.124, 'trials': 36}})
+20:48:13 ([501, 1104], 'solid', 13, [0.0, 0.0], {'target': [689, 741], 'aim': [642, 747], 'pocket': 1, 'base': 276, 'cost': 2.215, 'key': 'cut-short', 'offset': 35, 'pull': 311, 'prior': -1.724856031999331, 'physics': {'version': 9, 'rolling': 4, 'nominal': [627, 1950], 'hits': 36, 'pots': 7, 'scratches': 0, 'fouls': 7, 'position': -0.124, 'trials': 36}})
+20:48:14 ([501, 1104], 'solid', 13, [0.0, 0.0], {'target': [456, 995], 'aim': [456, 995], 'pocket': None, 'base': 235, 'cost': 6.098269753456719, 'key': 'contact', 'offset': 35, 'pull': 270, 'prior': -5.9813797074210155, 'physics': {'version': 9, 'rolling': 4, 'nominal': [474, 1038], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.243, 'trials': 36}})
+20:48:15 Unconfirmed aim or contact. Trying another line.
+20:48:15 ([501, 1104], 'solid', 13, [0.0, 0.0], {'target': [279, 1087], 'aim': [279, 1087], 'pocket': None, 'base': 235, 'cost': 6.185541624560217, 'key': 'contact', 'offset': -35, 'pull': 200, 'prior': -6.051642660224667, 'physics': {'version': 9, 'rolling': 4, 'nominal': [509, 1115], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.272, 'trials': 36}})
+20:48:17 Released shot 3 pull 200
+20:48:21 Shot outcome 0 motion True
+20:48:22 Physics {'version': 9, 'usable': 169, 'validation': 4, 'rounds': 26, 'pc': {'shots': 130, 'mean': 53.13986205276295, 'block': {'n': 10, 'mean': 72.59010560630924, 'within': 2, 'passed': False}, 'done': False}}
+20:49:02 ([591, 1362], 'solid', 13, [0.0, 0.0], {'target': [706, 1026], 'aim': [673, 1059], 'pocket': 1, 'base': 244, 'cost': 1.269, 'key': 'straight-short', 'offset': 35, 'pull': 279, 'prior': -0.7261764487296711, 'physics': {'version': 9, 'rolling': 4, 'nominal': [356, 759], 'hits': 36, 'pots': 31, 'scratches': 0, 'fouls': 0, 'position': -0.003, 'trials': 36}})
+20:49:03 Released shot 4 pull 279
+20:49:08 Shot outcome 0 motion True
+20:49:08 Physics {'version': 9, 'usable': 170, 'validation': 5, 'rounds': 26, 'pc': {'shots': 131, 'mean': 52.97910713539962, 'block': {'n': 11, 'mean': 68.90745672193269, 'within': 2, 'passed': False}, 'done': False}}
+20:49:55 ([957, 811], 'solid', 9, [0.0, 0], {'target': [685, 880], 'aim': [729, 897], 'pocket': 0, 'base': 252, 'cost': 1.595, 'key': 'cut-short', 'offset': 35, 'pull': 287, 'prior': -1.0999111817423919, 'physics': {'version': 9, 'rolling': 4, 'nominal': [346, 1722], 'hits': 36, 'pots': 12, 'scratches': 0, 'fouls': 0, 'position': 0.169, 'trials': 36}})
+20:49:57 Released shot 5 pull 287
+20:50:00 Shot outcome 1 motion True
+20:50:03 Physics {'version': 9, 'usable': 171, 'validation': 0, 'rounds': 27, 'pc': {'shots': 132, 'mean': 52.70835355533517, 'block': {'n': 12, 'mean': 64.60180487567935, 'within': 2, 'passed': False}, 'done': False}}
+20:50:04 ([542, 1521], 'solid', 8, [0.0, 0], {'target': [757, 1821], 'aim': [733, 1781], 'pocket': 5, 'base': 246, 'cost': 1.028, 'key': 'straight-long', 'offset': 0, 'pull': 246, 'prior': -0.7323473254838557, 'physics': {'version': 9, 'rolling': 4, 'nominal': [743, 1771], 'hits': 36, 'pots': 28, 'scratches': 0, 'fouls': 0, 'position': 0.473, 'trials': 36}})
+20:50:05 Released shot 6 pull 246
+20:50:08 Shot outcome None motion True
+20:50:08 Physics {'version': 9, 'usable': 171, 'validation': 0, 'rounds': 27, 'pc': {'shots': 132, 'mean': 52.70835355533517, 'block': {'n': 12, 'mean': 64.60180487567935, 'within': 2, 'passed': False}, 'done': False}}
+20:50:09 ([800, 1745], 'solid', 7, [0.0, 0], {'target': [385, 2091], 'aim': [415, 2055], 'pocket': 4, 'base': 232, 'cost': 0.853, 'key': 'straight-short', 'offset': 0, 'pull': 232, 'prior': -0.3205408527752838, 'physics': {'version': 9, 'rolling': 4, 'nominal': [376, 2018], 'hits': 36, 'pots': 35, 'scratches': 0, 'fouls': 0, 'position': 0.396, 'trials': 36}})
+20:50:11 Released shot 7 pull 232
+20:50:13 Shot outcome 1 motion True
+20:50:14 Physics {'version': 9, 'usable': 172, 'validation': 1, 'rounds': 27, 'pc': {'shots': 133, 'mean': 52.729114079978615, 'block': {'n': 13, 'mean': 63.89932014162037, 'within': 2, 'passed': False}, 'done': False}}
+20:50:15 ([321, 1981], 'solid', 6, [0.0, 0], {'target': [520, 1802], 'aim': [479, 1826], 'pocket': 3, 'base': 245, 'cost': 1.101, 'key': 'straight-short', 'offset': 0, 'pull': 245, 'prior': -0.5574251474761085, 'physics': {'version': 9, 'rolling': 4, 'nominal': [421, 1744], 'hits': 36, 'pots': 5, 'scratches': 0, 'fouls': 0, 'position': 0.083, 'trials': 36}})
+20:50:16 Released shot 8 pull 245
+20:50:21 Shot outcome 0 motion True
+20:50:21 Physics {'version': 9, 'usable': 173, 'validation': 2, 'rounds': 27, 'pc': {'shots': 134, 'mean': 52.40031992848963, 'block': {'n': 14, 'mean': 59.95441854439432, 'within': 3, 'passed': False}, 'done': False}}
+20:50:48 ([541, 1262], 'solid', 6, [0.0, 0], {'target': [426, 946], 'aim': [455, 983], 'pocket': 0, 'base': 218, 'cost': 0.889, 'key': 'straight-short', 'offset': 0, 'pull': 218, 'prior': -0.3746660806024502, 'physics': {'version': 9, 'rolling': 4, 'nominal': [594, 886], 'hits': 36, 'pots': 36, 'scratches': 0, 'fouls': 0, 'position': 0.358, 'trials': 36}})
+20:50:49 Released shot 9 pull 218
+20:50:52 Shot outcome 1 motion True
+20:50:53 Physics {'version': 9, 'usable': 174, 'validation': 3, 'rounds': 27, 'pc': {'shots': 135, 'mean': 52.20098631762782, 'block': {'n': 15, 'mean': 57.65680947224444, 'within': 3, 'passed': False}, 'done': False}}
+20:50:54 ([664, 815], 'solid', 5, [0.0, 0], {'target': [433, 1838], 'aim': [453, 1795], 'pocket': 4, 'base': 326, 'cost': 1.668, 'key': 'straight-long', 'offset': 35, 'pull': 361, 'prior': -1.5133097615630071, 'physics': {'version': 9, 'rolling': 4, 'nominal': [526, 1819], 'hits': 36, 'pots': 14, 'scratches': 0, 'fouls': 0, 'position': 0.015, 'trials': 36}})
+20:50:56 Released shot 10 pull 361
+20:50:59 Shot outcome 0 motion True
+20:50:59 Physics {'version': 9, 'usable': 175, 'validation': 4, 'rounds': 27, 'pc': {'shots': 136, 'mean': 52.05869607215986, 'block': {'n': 16, 'mean': 56.10635343860318, 'within': 3, 'passed': False}, 'done': False}}
+20:51:00 ([571, 1849], 'solid', 4, [0.0, 0], {'target': [643, 1454], 'aim': [621, 1496], 'pocket': 1, 'base': 296, 'cost': 1.613, 'key': 'straight-long', 'offset': 0, 'pull': 296, 'prior': -1.3123409932414907, 'physics': {'version': 9, 'rolling': 4, 'nominal': [429, 1409], 'hits': 36, 'pots': 12, 'scratches': 0, 'fouls': 0, 'position': -0.133, 'trials': 36}})
+20:51:02 Released shot 11 pull 296
+20:51:06 Shot outcome 0 motion True
+20:51:07 Physics {'version': 9, 'usable': 176, 'validation': 5, 'rounds': 27, 'pc': {'shots': 137, 'mean': 51.71609182130363, 'block': {'n': 17, 'mean': 53.10726874838279, 'within': 4, 'passed': False}, 'done': False}}
+20:51:40 Pool Quick Play join
+20:51:44 Pool Quick Play confirm
+20:51:54 Game 7 of calibration session
+20:51:55 Physics {'version': 9, 'usable': 176, 'validation': 5, 'rounds': 27, 'pc': {'shots': 137, 'mean': 51.71609182130363, 'block': {'n': 17, 'mean': 53.10726874838279, 'within': 4, 'passed': False}, 'done': False}}
+C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\AndroidEngine\scrcpy-server-v3.3.4: 1 file pushed, 0 skipped. 146.5 MB/s (90980 bytes in 0.001s)
+20:51:56 Waiting for Pool · Esc stops the player
+20:52:52 ([671, 1502], 'stripe', 12, [0.824, 0.0], {'target': [558, 1704], 'aim': [581, 1663], 'pocket': 4, 'base': 244, 'cost': 1.054, 'key': 'straight-long', 'offset': 0, 'pull': 244, 'prior': -0.7643303451297757, 'physics': {'version': 9, 'rolling': 4, 'nominal': [580, 1664], 'hits': 36, 'pots': 30, 'scratches': 0, 'fouls': 0, 'position': 0.316, 'trials': 36}})
+20:52:53 Released shot 1 pull 244
+20:52:58 Shot outcome 0 motion True
+20:53:00 Physics {'version': 9, 'usable': 177, 'validation': 0, 'rounds': 28, 'pc': {'shots': 138, 'mean': 51.36624019981222, 'block': {'n': 18, 'mean': 50.34778537655531, 'within': 5, 'passed': False}, 'done': False}}
+20:53:20 ([631, 1493], 'stripe', 11, [0.824, 0.0], {'target': [501, 1289], 'aim': [521, 1332], 'pocket': 0, 'base': 245, 'cost': 1.083, 'key': 'straight-short', 'offset': 0, 'pull': 245, 'prior': -0.5423892768706919, 'physics': {'version': 9, 'rolling': 4, 'nominal': [478, 1358], 'hits': 36, 'pots': 30, 'scratches': 0, 'fouls': 0, 'position': 0.431, 'trials': 36}})
+20:53:22 Released shot 2 pull 245
+20:53:25 Shot outcome 0 motion True
+20:53:25 Physics {'version': 9, 'usable': 178, 'validation': 1, 'rounds': 28, 'pc': {'shots': 139, 'mean': 51.079855471105546, 'block': {'n': 19, 'mean': 48.30625787829372, 'within': 5, 'passed': False}, 'done': False}}
+20:53:26 ([386, 1388], 'stripe', 10, [0.833, 0.0], {'target': [747, 1369], 'aim': [703, 1351], 'pocket': 3, 'base': 225, 'cost': 1.066, 'key': 'straight-short', 'offset': -35, 'pull': 190, 'prior': -0.713963125689305, 'physics': {'version': 9, 'rolling': 4, 'nominal': [812, 1096], 'hits': 36, 'pots': 28, 'scratches': 0, 'fouls': 0, 'position': 0.544, 'trials': 36}})
+20:53:27 Released shot 3 pull 190
+20:53:30 Shot outcome 0 motion True
+20:53:36 Physics {'version': 9, 'usable': 179, 'validation': 2, 'rounds': 28, 'pc': {'shots': 140, 'mean': 50.804745544644774, 'block': {'n': 20, 'mean': 46.51916827270891, 'within': 5, 'passed': False}, 'done': False, 'decision': {'n': 20, 'active': 46.51916827270891, 'candidate': 46.51916827270891, 'potGain': 0, 'tracked': 20, 'loss': 2124.2740971901308, 'trialLoss': 2124.2740971901308, 'promote': False}}}
+20:53:37 ([866, 1029], 'stripe', 9, [0.841, 0.0], {'target': [552, 970], 'aim': [588, 1000], 'pocket': 0, 'base': 237, 'cost': 1.292, 'key': 'straight-short', 'offset': 35, 'pull': 272, 'prior': -0.801663362423168, 'physics': {'version': 9, 'rolling': 4, 'nominal': [306, 1390], 'hits': 36, 'pots': 25, 'scratches': 0, 'fouls': 0, 'position': 0.214, 'trials': 36}})
+20:53:38 Released shot 4 pull 272
+20:53:43 Shot outcome 0 motion True
+20:53:43 Physics {'version': 9, 'usable': 180, 'validation': 3, 'rounds': 28, 'pc': {'shots': 141, 'mean': 50.47113642585711, 'block': {'n': 1, 'mean': 3.7658597955845288, 'within': 1, 'passed': False}, 'done': False}}
+20:53:59 ([859, 1231], 'stripe', 9, [0.841, 0.0], {'target': [679, 1362], 'aim': [724, 1349], 'pocket': 2, 'base': 228, 'cost': 1.075, 'key': 'straight-short', 'offset': 0, 'pull': 228, 'prior': -0.5515797320923044, 'physics': {'version': 9, 'rolling': 4, 'nominal': [809, 1642], 'hits': 36, 'pots': 25, 'scratches': 0, 'fouls': 0, 'position': 0.168, 'trials': 36}})
+20:54:01 Released shot 5 pull 228
+20:54:03 Shot outcome 1 motion True
+20:54:04 Physics {'version': 9, 'usable': 181, 'validation': 4, 'rounds': 28, 'pc': {'shots': 142, 'mean': 50.40544520025729, 'block': {'n': 2, 'mean': 22.45442109313349, 'within': 1, 'passed': False}, 'done': False}}
+20:54:05 ([819, 1654], 'stripe', 8, [0.859, 0.0], {'target': [683, 917], 'aim': [725, 937], 'pocket': 0, 'base': 344, 'cost': 2.575, 'key': 'cut-long', 'offset': 0, 'pull': 344, 'prior': -2.2641177082546697, 'physics': {'version': 9, 'rolling': 4, 'nominal': [755, 974], 'hits': 36, 'pots': 5, 'scratches': 0, 'fouls': 0, 'position': -0.158, 'trials': 36}})
+20:54:07 Released shot 6 pull 344
+20:54:12 Shot outcome 0 motion True
+20:54:12 Physics {'version': 9, 'usable': 182, 'validation': 5, 'rounds': 28, 'pc': {'shots': 143, 'mean': 50.692928855908804, 'block': {'n': 3, 'mean': 45.47481671489709, 'within': 1, 'passed': False}, 'done': False}}
+20:54:48 Pool Quick Play join
+20:54:53 Pool Quick Play confirm
+20:55:01 Game 8 of calibration session
+20:55:01 Physics {'version': 9, 'usable': 182, 'validation': 5, 'rounds': 28, 'pc': {'shots': 143, 'mean': 50.692928855908804, 'block': {'n': 3, 'mean': 45.47481671489709, 'within': 1, 'passed': False}, 'done': False}}
+C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\AndroidEngine\scrcpy-server-v3.3.4: 1 file pushed, 0 skipped. 152.4 MB/s (90980 bytes in 0.001s)
+20:55:02 Waiting for Pool · Esc stops the player
+20:55:02 ([624, 1906], 'open', 17, [0, 0], {'target': [630, 1103], 'aim': [630, 1103], 'pocket': None, 'base': 535, 'cost': 0, 'key': 'break', 'offset': 0, 'pull': 535, 'prior': 0.2636857246725308, 'physics': {'version': 9, 'rolling': 4, 'nominal': [668, 1201], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': 0, 'trials': 36}})
+20:55:04 Released shot 1 pull 535
+20:55:09 Shot outcome None motion True
+20:55:09 Physics {'version': 9, 'usable': 182, 'validation': 5, 'rounds': 28, 'pc': {'shots': 143, 'mean': 50.692928855908804, 'block': {'n': 3, 'mean': 45.47481671489709, 'within': 1, 'passed': False}, 'done': False}}
+adb.exe: error: device 'eb582795' not found
+Diagnostic log: C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Pool\pool-errors.log
+20:56:08 USB video closed
+Pool stopped: ValueError Command failed: adb. Check the connection and configuration.
+Diagnostic log: C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Pool\pool-errors.log
+Pool controller started. PID 28236 - Esc stops play.
+21:00:17 Game 1 of calibration session
+21:00:18 Physics {'version': 9, 'usable': 182, 'validation': 5, 'rounds': 28, 'pc': {'shots': 143, 'mean': 50.692928855908804, 'block': {'n': 3, 'mean': 45.47481671489709, 'within': 1, 'passed': False}, 'done': False}}
+C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\AndroidEngine\scrcpy-server-v3.3.4: 1 file pushed, 0 skipped. 115.2 MB/s (90980 bytes in 0.001s)
+21:00:19 Waiting for Pool · Esc stops the player
+21:00:19 ([626, 1904], 'open', 17, [0, 0], {'target': [630, 1103], 'aim': [630, 1103], 'pocket': None, 'base': 535, 'cost': 0, 'key': 'break', 'offset': 0, 'pull': 535, 'prior': 0.26194753763538337, 'physics': {'version': 9, 'rolling': 4, 'nominal': [655, 1199], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': 0, 'trials': 36}})
+21:00:21 Released shot 1 pull 535
+21:00:26 Shot outcome None motion True
+21:00:26 Physics {'version': 9, 'usable': 182, 'validation': 5, 'rounds': 28, 'pc': {'shots': 143, 'mean': 50.692928855908804, 'block': {'n': 3, 'mean': 45.47481671489709, 'within': 1, 'passed': False}, 'done': False}}
+21:00:47 ([434, 921], 'open', 17, [0, 0], {'target': [734, 747], 'aim': [688, 755], 'pocket': 1, 'base': 218, 'cost': 0.916, 'key': 'straight-short', 'offset': 0, 'pull': 218, 'prior': -0.38271476824110007, 'physics': {'version': 9, 'rolling': 4, 'nominal': [667, 877], 'hits': 36, 'pots': 13, 'scratches': 0, 'fouls': 0, 'position': 0.165, 'trials': 36}})
+21:00:48 Released shot 2 pull 218
+21:00:51 Shot outcome None motion True
+21:00:51 Physics {'version': 9, 'usable': 182, 'validation': 5, 'rounds': 28, 'pc': {'shots': 143, 'mean': 50.692928855908804, 'block': {'n': 3, 'mean': 45.47481671489709, 'within': 1, 'passed': False}, 'done': False}}
+21:00:53 ([670, 1071], 'stripe', 16, [0.825, 0.0], {'target': [443, 1007], 'aim': [470, 1046], 'pocket': 0, 'base': 234, 'cost': 1.579, 'key': 'cut-short', 'offset': 35, 'pull': 269, 'prior': -1.0739921469190048, 'physics': {'version': 9, 'rolling': 4, 'nominal': [589, 1331], 'hits': 36, 'pots': 28, 'scratches': 0, 'fouls': 0, 'position': 0.369, 'trials': 36}})
+21:00:55 Released shot 3 pull 269
+21:00:58 Shot outcome 1 motion True
+21:01:01 Physics {'version': 9, 'usable': 183, 'validation': 0, 'rounds': 29, 'pc': {'shots': 144, 'mean': 50.48627066340143, 'block': {'n': 4, 'mean': 39.33964981988448, 'within': 1, 'passed': False}, 'done': False}}
+21:01:02 ([594, 1321], 'stripe', 15, [0.836, 0.0], {'target': [286, 890], 'aim': [300, 935], 'pocket': 0, 'base': 226, 'cost': 0.894, 'key': 'straight-short', 'offset': 0, 'pull': 226, 'prior': -0.36620204843449944, 'physics': {'version': 9, 'rolling': 4, 'nominal': [347, 962], 'hits': 36, 'pots': 27, 'scratches': 0, 'fouls': 0, 'position': 0.277, 'trials': 36}})
+21:01:03 Released shot 4 pull 226
+21:01:06 Shot outcome 1 motion True
+21:01:06 Physics {'version': 9, 'usable': 184, 'validation': 1, 'rounds': 29, 'pc': {'shots': 145, 'mean': 50.78992927545777, 'block': {'n': 5, 'mean': 50.3750737382217, 'within': 1, 'passed': False}, 'done': False}}
+21:01:08 ([441, 980], 'stripe', 14, [0.853, 0.0], {'target': [348, 1354], 'aim': [381, 1320], 'pocket': 2, 'base': 210, 'cost': 1.054, 'key': 'straight-short', 'offset': 0, 'pull': 210, 'prior': -0.5188188330191127, 'physics': {'version': 9, 'rolling': 4, 'nominal': [535, 1411], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.355, 'trials': 36}})
+21:01:09 Released shot 5 pull 210
+21:01:14 Shot outcome 0 motion True
+21:01:14 Physics {'version': 9, 'usable': 185, 'validation': 2, 'rounds': 29, 'pc': {'shots': 146, 'mean': 50.50130025634542, 'block': {'n': 6, 'mean': 43.42091019602719, 'within': 2, 'passed': False}, 'done': False}}
+21:01:34 ([361, 1204], 'stripe', 14, [0.833, 0.0], {'target': [335, 1701], 'aim': [299, 1671], 'pocket': 5, 'base': 411, 'cost': 2.909, 'key': 'cut-long', 'offset': 0, 'pull': 411, 'prior': -2.609676106519845, 'physics': {'version': 9, 'rolling': 4, 'nominal': [898, 2159], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.111, 'trials': 36}})
+21:01:36 Released shot 6 pull 411
+21:01:41 Shot outcome 0 motion True
+21:01:41 Physics {'version': 9, 'usable': 186, 'validation': 3, 'rounds': 29, 'pc': {'shots': 147, 'mean': 50.96057237196218, 'block': {'n': 7, 'mean': 54.07710891831034, 'within': 2, 'passed': False}, 'done': False}}
+21:01:59 ([616, 1593], 'stripe', 14, [0.833, 0.0], {'target': [495, 1561], 'aim': [541, 1572], 'pocket': 2, 'base': 184, 'cost': 0.458, 'key': 'straight-short', 'offset': 0, 'pull': 184, 'prior': 0.055560685172857345, 'physics': {'version': 9, 'rolling': 4, 'nominal': [542, 1570], 'hits': 36, 'pots': 36, 'scratches': 0, 'fouls': 0, 'position': 0.532, 'trials': 36}})
+21:02:00 Released shot 7 pull 184
+21:02:06 Shot outcome 1 motion True
+21:02:07 Physics {'version': 9, 'usable': 187, 'validation': 4, 'rounds': 29, 'pc': {'shots': 148, 'mean': 50.64417141797279, 'block': {'n': 8, 'mean': 47.83412420121322, 'within': 3, 'passed': False}, 'done': False}}
+21:02:07 ([531, 1559], 'stripe', 13, [0.872, 0.0], {'target': [760, 1919], 'aim': [732, 1881], 'pocket': 5, 'base': 243, 'cost': 0.973, 'key': 'straight-short', 'offset': 0, 'pull': 243, 'prior': -0.4509424109380964, 'physics': {'version': 9, 'rolling': 4, 'nominal': [723, 1887], 'hits': 36, 'pots': 33, 'scratches': 0, 'fouls': 0, 'position': 0.342, 'trials': 36}})
+21:02:09 Released shot 8 pull 243
+21:02:12 Shot outcome 1 motion True
+21:02:12 Physics {'version': 9, 'usable': 188, 'validation': 5, 'rounds': 29, 'pc': {'shots': 149, 'mean': 50.385923317706855, 'block': {'n': 9, 'mean': 43.87091089867257, 'within': 3, 'passed': False}, 'done': False}}
+21:02:13 ([671, 1936], 'stripe', 12, [0.885, 0.0], {'target': [435, 1393], 'aim': [448, 1438], 'pocket': 0, 'base': 298, 'cost': 1.499, 'key': 'straight-long', 'offset': 0, 'pull': 298, 'prior': -1.2186693524882979, 'physics': {'version': 9, 'rolling': 4, 'nominal': [416, 1453], 'hits': 36, 'pots': 19, 'scratches': 2, 'fouls': 2, 'position': -0.017, 'trials': 36}})
+21:02:14 Released shot 9 pull 298
+21:02:17 Shot outcome 0 motion True
+21:02:19 Physics {'version': 9, 'usable': 189, 'validation': 0, 'rounds': 30, 'pc': {'shots': 150, 'mean': 50.20053514198621, 'block': {'n': 10, 'mean': 41.741589504766345, 'within': 3, 'passed': False}, 'done': False}}
+21:02:20 ([316, 1467], 'stripe', 11, [0.897, 0.0], {'target': [929, 1150], 'aim': [918, 1196], 'pocket': 1, 'base': 317, 'cost': 2.303, 'key': 'cut-long', 'offset': 35, 'pull': 352, 'prior': -2.1308528271898437, 'physics': {'version': 9, 'rolling': 4, 'nominal': [405, 1286], 'hits': 36, 'pots': 13, 'scratches': 0, 'fouls': 0, 'position': -0.171, 'trials': 36}})
+21:02:22 Released shot 10 pull 352
+21:02:26 Shot outcome 0 motion True
+21:02:27 Physics {'version': 9, 'usable': 190, 'validation': 1, 'rounds': 30, 'pc': {'shots': 151, 'mean': 50.238711871795964, 'block': {'n': 11, 'mean': 43.03464694462934, 'within': 3, 'passed': False}, 'done': False}}
+21:02:55 ([382, 1731], 'stripe', 10, [0.872, 0.0], {'target': [545, 2079], 'aim': [502, 2061], 'pocket': 5, 'base': 280, 'cost': 1.907, 'key': 'cut-long', 'offset': 0, 'pull': 280, 'prior': -1.6345182978485329, 'physics': {'version': 9, 'rolling': 4, 'nominal': [325, 1710], 'hits': 36, 'pots': 26, 'scratches': 0, 'fouls': 0, 'position': 0.137, 'trials': 36}})
+21:02:56 Unconfirmed aim or contact. Trying another line.
+21:02:56 ([382, 1731], 'stripe', 10, [0.872, 0.0], {'target': [570, 2186], 'aim': [524, 2176], 'pocket': 5, 'base': 317, 'cost': 2.442, 'key': 'cut-long', 'offset': 35, 'pull': 352, 'prior': -2.2864171755899676, 'physics': {'version': 9, 'rolling': 4, 'nominal': [399, 1084], 'hits': 32, 'pots': 7, 'scratches': 0, 'fouls': 0, 'position': -0.237, 'trials': 36}})
+21:02:57 Unconfirmed aim or contact. Trying another line.
+21:02:57 ([382, 1731], 'stripe', 10, [0.872, 0.0], {'target': [545, 2079], 'aim': [545, 2079], 'pocket': None, 'base': 235, 'cost': 6.320235373505871, 'key': 'contact', 'offset': 35, 'pull': 270, 'prior': -6.20578301704482, 'physics': {'version': 9, 'rolling': 4, 'nominal': [294, 1748], 'hits': 36, 'pots': 10, 'scratches': 0, 'fouls': 0, 'position': -0.125, 'trials': 36}})
+21:02:58 Unconfirmed aim or contact. Trying another line.
+21:02:59 ([382, 1731], 'stripe', 10, [0.872, 0.0], {'aim': [996, 2065], 'target': [570, 2186], 'pocket': None, 'offset': 0, 'base': 355, 'pull': 355, 'key': 'kick', 'cost': 7, 'prior': -7, 'physics': {'version': 9, 'rolling': 4, 'nominal': [614, 2175], 'hits': 33, 'pots': 8, 'scratches': 0, 'fouls': 3, 'position': -0.096, 'trials': 36}})
+21:03:00 Released shot 11 pull 355
+21:03:05 Shot outcome 0 motion True
+21:03:05 Physics {'version': 9, 'usable': 191, 'validation': 2, 'rounds': 30, 'pc': {'shots': 152, 'mean': 50.57412901177347, 'block': {'n': 12, 'mean': 47.88360279494174, 'within': 3, 'passed': False}, 'done': False}}
+21:03:45 ([281, 1579], 'stripe', 8, [0.872, 0.0], {'aim': [799, 739], 'target': [871, 963], 'pocket': None, 'offset': 0, 'base': 355, 'pull': 355, 'key': 'kick', 'cost': 7, 'prior': -7, 'physics': {'version': 9, 'rolling': 4, 'nominal': [860, 917], 'hits': 36, 'pots': 1, 'scratches': 0, 'fouls': 2, 'position': -0.309, 'trials': 36}})
+21:03:46 Released shot 12 pull 355
+21:03:51 Shot outcome 0 motion True
+21:03:52 Physics {'version': 9, 'usable': 192, 'validation': 3, 'rounds': 30, 'pc': {'shots': 153, 'mean': 50.30381669259588, 'block': {'n': 13, 'mean': 44.90919828591553, 'within': 4, 'passed': False}, 'done': False}}
+21:04:22 ([810, 2185], 'stripe', 7, [0.872, 0.0], None)
+21:05:30 ([861, 1434], 'stripe', 6, [0.897, 0.0], {'target': [404, 887], 'aim': [436, 921], 'pocket': 0, 'base': 254, 'cost': 0.982, 'key': 'straight-long', 'offset': 0, 'pull': 254, 'prior': -0.6966025520303255, 'physics': {'version': 9, 'rolling': 4, 'nominal': [441, 918], 'hits': 36, 'pots': 35, 'scratches': 0, 'fouls': 0, 'position': 0.253, 'trials': 36}})
+21:05:31 Released shot 13 pull 254
+21:05:34 Shot outcome 0 motion True
+21:05:34 Physics {'version': 9, 'usable': 193, 'validation': 4, 'rounds': 30, 'pc': {'shots': 154, 'mean': 50.006524999325165, 'block': {'n': 14, 'mean': 42.02431954612914, 'within': 5, 'passed': False}, 'done': False}}
+21:05:35 ([459, 895], 'black', 5, [0, 0.0], {'target': [554, 1736], 'aim': [523, 1701], 'pocket': 5, 'base': 353, 'cost': 2.266, 'key': 'cut-long', 'offset': 0, 'pull': 353, 'prior': -1.9789986301306919, 'physics': {'version': 9, 'rolling': 4, 'nominal': [428, 2037], 'hits': 36, 'pots': 11, 'scratches': 0, 'fouls': 0, 'position': -0.188, 'trials': 36}})
+21:05:36 Released shot 14 pull 353
+21:05:41 Shot outcome 0 motion True
+21:05:42 Physics {'version': 9, 'usable': 194, 'validation': 5, 'rounds': 30, 'pc': {'shots': 155, 'mean': 49.76435425832436, 'block': {'n': 15, 'mean': 40.05403558600061, 'within': 5, 'passed': False}, 'done': False}}
+21:06:11 ([455, 1925], 'black', 4, [0, 0.0], {'target': [949, 2228], 'aim': [909, 2203], 'pocket': 5, 'base': 217, 'cost': 0.642, 'key': 'straight-short', 'offset': 0, 'pull': 217, 'prior': -0.10251177953785619, 'physics': {'version': 9, 'rolling': 4, 'nominal': [910, 2203], 'hits': 36, 'pots': 36, 'scratches': 0, 'fouls': 0, 'position': 0, 'trials': 36}})
+21:06:13 Released shot 15 pull 217
+21:06:15 Shot outcome None motion True
+21:06:15 Physics {'version': 9, 'usable': 194, 'validation': 5, 'rounds': 30, 'pc': {'shots': 155, 'mean': 49.76435425832436, 'block': {'n': 15, 'mean': 40.05403558600061, 'within': 5, 'passed': False}, 'done': False}}
+21:06:30 Pool Quick Play join
+21:06:35 Pool Quick Play confirm
+21:06:42 Game 2 of calibration session
+21:06:43 Physics {'version': 9, 'usable': 194, 'validation': 5, 'rounds': 30, 'pc': {'shots': 155, 'mean': 49.76435425832436, 'block': {'n': 15, 'mean': 40.05403558600061, 'within': 5, 'passed': False}, 'done': False}}
+C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\AndroidEngine\scrcpy-server-v3.3.4: 1 file pushed, 0 skipped. 112.4 MB/s (90980 bytes in 0.001s)
+21:06:43 Waiting for Pool · Esc stops the player
+21:06:44 ([625, 1905], 'open', 17, [0, 0], {'target': [630, 1103], 'aim': [630, 1103], 'pocket': None, 'base': 535, 'cost': 0, 'key': 'break', 'offset': 0, 'pull': 535, 'prior': 0.2535178415307715, 'physics': {'version': 9, 'rolling': 4, 'nominal': [667, 1205], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': 0, 'trials': 36}})
+21:06:45 Released shot 1 pull 535
+21:06:50 Shot outcome None motion True
+21:06:51 Physics {'version': 9, 'usable': 194, 'validation': 5, 'rounds': 30, 'pc': {'shots': 155, 'mean': 49.76435425832436, 'block': {'n': 15, 'mean': 40.05403558600061, 'within': 5, 'passed': False}, 'done': False}}
+21:07:12 ([856, 1013], 'open', 17, [0, 0], {'target': [483, 1274], 'aim': [520, 1244], 'pocket': 2, 'base': 233, 'cost': 0.853, 'key': 'straight-short', 'offset': 0, 'pull': 233, 'prior': -0.3145084848286043, 'physics': {'version': 9, 'rolling': 4, 'nominal': [516, 1236], 'hits': 36, 'pots': 8, 'scratches': 0, 'fouls': 0, 'position': 0.119, 'trials': 36}})
+21:07:13 Released shot 2 pull 233
+21:07:16 Shot outcome None motion True
+21:07:16 Physics {'version': 9, 'usable': 194, 'validation': 5, 'rounds': 30, 'pc': {'shots': 155, 'mean': 49.76435425832436, 'block': {'n': 15, 'mean': 40.05403558600061, 'within': 5, 'passed': False}, 'done': False}}
+21:07:17 ([427, 1157], 'stripe', 16, [0.833, 0.0], {'target': [580, 1308], 'aim': [536, 1291], 'pocket': 3, 'base': 232, 'cost': 1.177, 'key': 'straight-short', 'offset': 0, 'pull': 232, 'prior': -0.6464646817751448, 'physics': {'version': 9, 'rolling': 4, 'nominal': [392, 1632], 'hits': 36, 'pots': 16, 'scratches': 0, 'fouls': 0, 'position': 0.054, 'trials': 36}})
+21:07:19 Released shot 3 pull 232
+21:07:23 Shot outcome 0 motion True
+21:07:26 Physics {'version': 9, 'usable': 195, 'validation': 0, 'rounds': 31, 'pc': {'shots': 156, 'mean': 49.58298083448572, 'block': {'n': 16, 'mean': 38.89253962059409, 'within': 5, 'passed': False}, 'done': False}}
+21:07:54 ([498, 958], 'stripe', 16, [0.821, 0.0], {'target': [845, 950], 'aim': [817, 988], 'pocket': 1, 'base': 254, 'cost': 2.012, 'key': 'cut-short', 'offset': 35, 'pull': 289, 'prior': -1.4859695459060003, 'physics': {'version': 9, 'rolling': 4, 'nominal': [315, 1331], 'hits': 30, 'pots': 27, 'scratches': 0, 'fouls': 6, 'position': 0.273, 'trials': 36}})
+21:07:56 Released shot 4 pull 289
+21:08:00 Shot outcome 1 motion True
+21:08:01 Physics {'version': 9, 'usable': 196, 'validation': 1, 'rounds': 31, 'pc': {'shots': 157, 'mean': 50.266747845618404, 'block': {'n': 17, 'mean': 45.836178559518984, 'within': 5, 'passed': False}, 'done': False}}
+21:08:02 ([510, 1164], 'stripe', 15, [0.826, 0.0], {'target': [804, 1742], 'aim': [786, 1699], 'pocket': 5, 'base': 287, 'cost': 1.354, 'key': 'straight-long', 'offset': 0, 'pull': 287, 'prior': -1.0821665290810027, 'physics': {'version': 9, 'rolling': 4, 'nominal': [795, 1693], 'hits': 36, 'pots': 21, 'scratches': 0, 'fouls': 0, 'position': 0.126, 'trials': 36}})
+21:08:03 Released shot 5 pull 287
+21:08:08 Shot outcome 0 motion True
+21:08:08 Physics {'version': 9, 'usable': 197, 'validation': 2, 'rounds': 31, 'pc': {'shots': 158, 'mean': 49.96140136530737, 'block': {'n': 18, 'mean': 43.40205774823876, 'within': 6, 'passed': False}, 'done': False}}
+21:09:19 ([631, 1494], 'stripe', 11, [0.826, 0.0], {'target': [319, 1098], 'aim': [330, 1144], 'pocket': 0, 'base': 254, 'cost': 1.292, 'key': 'straight-long', 'offset': 0, 'pull': 254, 'prior': -1.0169030566475121, 'physics': {'version': 9, 'rolling': 4, 'nominal': [444, 1185], 'hits': 36, 'pots': 24, 'scratches': 0, 'fouls': 0, 'position': 0.307, 'trials': 36}})
+21:09:20 Released shot 6 pull 254
+21:09:23 Shot outcome 0 motion True
+21:09:23 Physics {'version': 9, 'usable': 198, 'validation': 3, 'rounds': 31, 'pc': {'shots': 159, 'mean': 49.78129322402881, 'block': {'n': 19, 'mean': 42.24006559843758, 'within': 6, 'passed': False}, 'done': False}}
+21:09:25 ([550, 1197], 'stripe', 10, [0.846, 0.0], {'target': [983, 1404], 'aim': [955, 1367], 'pocket': 3, 'base': 209, 'cost': 0.924, 'key': 'straight-short', 'offset': 0, 'pull': 209, 'prior': -0.41720165152759764, 'physics': {'version': 9, 'rolling': 4, 'nominal': [851, 1283], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.253, 'trials': 36}})
+21:09:27 Released shot 7 pull 209
+21:09:31 Shot outcome 0 motion True
+21:09:34 Physics {'version': 9, 'usable': 199, 'validation': 4, 'rounds': 31, 'pc': {'shots': 160, 'mean': 49.665474241372074, 'block': {'n': 20, 'mean': 41.69057511846327, 'within': 6, 'passed': False}, 'done': False, 'decision': {'n': 20, 'active': 41.69057511846327, 'candidate': 41.69057511846327, 'potGain': 0, 'tracked': 20, 'loss': 2344.1449135888593, 'trialLoss': 2344.1449135888593, 'promote': False}}}
+21:10:22 ([631, 1494], 'stripe', 8, [0.833, 0.0], {'target': [775, 1446], 'aim': [729, 1438], 'pocket': 3, 'base': 197, 'cost': 1.082, 'key': 'cut-short', 'offset': 35, 'pull': 232, 'prior': -0.5500195388847319, 'physics': {'version': 9, 'rolling': 4, 'nominal': [831, 817], 'hits': 36, 'pots': 36, 'scratches': 0, 'fouls': 0, 'position': 0.495, 'trials': 36}})
+21:10:23 Released shot 8 pull 232
+21:10:26 Shot outcome 1 motion True
+21:10:27 Physics {'version': 9, 'usable': 200, 'validation': 5, 'rounds': 31, 'pc': {'shots': 161, 'mean': 49.414419887920594, 'block': {'n': 1, 'mean': 9.245723335683298, 'within': 1, 'passed': False}, 'done': False}}
+21:11:43 Pool Quick Play join
+21:11:47 Pool Quick Play confirm
+21:11:55 Game 3 of calibration session
+21:11:55 Physics {'version': 9, 'usable': 200, 'validation': 5, 'rounds': 31, 'pc': {'shots': 161, 'mean': 49.414419887920594, 'block': {'n': 1, 'mean': 9.245723335683298, 'within': 1, 'passed': False}, 'done': False}}
+C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\AndroidEngine\scrcpy-server-v3.3.4: 1 file pushed, 0 skipped. 150.1 MB/s (90980 bytes in 0.001s)
+21:11:56 Waiting for Pool · Esc stops the player
+21:11:57 ([626, 1904], 'open', 17, [0, 0], {'target': [630, 1103], 'aim': [630, 1103], 'pocket': None, 'base': 535, 'cost': 0, 'key': 'break', 'offset': 0, 'pull': 535, 'prior': 0.2653286558619341, 'physics': {'version': 9, 'rolling': 4, 'nominal': [645, 1203], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': 0, 'trials': 36}})
+21:11:58 Released shot 1 pull 535
+21:12:03 Shot outcome None motion True
+21:12:03 Physics {'version': 9, 'usable': 200, 'validation': 5, 'rounds': 31, 'pc': {'shots': 161, 'mean': 49.414419887920594, 'block': {'n': 1, 'mean': 9.245723335683298, 'within': 1, 'passed': False}, 'done': False}}
+21:12:53 ([320, 1057], 'stripe', 14, [0.821, 0.0], {'target': [770, 748], 'aim': [724, 757], 'pocket': 1, 'base': 238, 'cost': 1.097, 'key': 'straight-short', 'offset': 35, 'pull': 273, 'prior': -0.649419002802737, 'physics': {'version': 9, 'rolling': 4, 'nominal': [721, 880], 'hits': 33, 'pots': 20, 'scratches': 0, 'fouls': 3, 'position': 0.178, 'trials': 36}})
+21:12:54 Released shot 2 pull 273
+21:12:57 Shot outcome 1 motion True
+21:13:00 Physics {'version': 10, 'usable': 201, 'validation': 0, 'rounds': 32, 'pc': {'shots': 162, 'mean': 49.53065279847514, 'block': {'n': 2, 'mean': 38.744937366720215, 'within': 1, 'passed': False}, 'done': False}}
+21:13:00 ([726, 1130], 'stripe', 13, [0.821, 0.0], {'target': [610, 1069], 'aim': [644, 1102], 'pocket': 0, 'base': 223, 'cost': 1.045, 'key': 'straight-short', 'offset': 0, 'pull': 223, 'prior': -0.5478058092806165, 'physics': {'version': 10, 'rolling': 4, 'nominal': [393, 1300], 'hits': 36, 'pots': 33, 'scratches': 0, 'fouls': 0, 'position': 0.18, 'trials': 36}})
+21:13:02 Released shot 3 pull 223
+21:13:05 Shot outcome 1 motion True
+21:13:05 Physics {'version': 10, 'usable': 202, 'validation': 1, 'rounds': 32, 'pc': {'shots': 163, 'mean': 49.52191495426183, 'block': {'n': 3, 'mean': 41.8654196417154, 'within': 1, 'passed': False}, 'done': False}}
+21:13:07 ([382, 1375], 'stripe', 12, [0.836, 0.0], {'target': [820, 1070], 'aim': [797, 1111], 'pocket': 1, 'base': 260, 'cost': 1.343, 'key': 'straight-long', 'offset': 0, 'pull': 260, 'prior': -1.068059126607176, 'physics': {'version': 10, 'rolling': 4, 'nominal': [907, 1220], 'hits': 36, 'pots': 30, 'scratches': 0, 'fouls': 0, 'position': 0.316, 'trials': 36}})
+21:13:08 Released shot 4 pull 260
+21:13:13 Shot outcome 0 motion True
+21:13:14 Physics {'version': 10, 'usable': 203, 'validation': 2, 'rounds': 32, 'pc': {'shots': 164, 'mean': 49.27379655995039, 'block': {'n': 4, 'mean': 33.60668930308312, 'within': 2, 'passed': False}, 'done': False}}
+21:13:46 ([631, 1494], 'stripe', 11, [0.831, 0.0], {'target': [436, 802], 'aim': [478, 823], 'pocket': 0, 'base': 270, 'cost': 1.943, 'key': 'cut-long', 'offset': 0, 'pull': 270, 'prior': -1.6752569761102432, 'physics': {'version': 10, 'rolling': 4, 'nominal': [557, 887], 'hits': 36, 'pots': 23, 'scratches': 0, 'fouls': 0, 'position': 0.028, 'trials': 36}})
+21:13:48 Released shot 5 pull 270
+21:13:52 Shot outcome 0 motion True
+21:13:52 Physics {'version': 10, 'usable': 204, 'validation': 3, 'rounds': 32, 'pc': {'shots': 165, 'mean': 49.066208767524145, 'block': {'n': 5, 'mean': 29.88971360439039, 'within': 2, 'passed': False}, 'done': False}}
+21:14:13 ([298, 2002], 'stripe', 11, [0.831, 0.0], {'target': [831, 954], 'aim': [802, 991], 'pocket': 1, 'base': 321, 'cost': 1.566, 'key': 'straight-long', 'offset': 0, 'pull': 321, 'prior': -1.308726718289517, 'physics': {'version': 10, 'rolling': 4, 'nominal': [765, 941], 'hits': 36, 'pots': 17, 'scratches': 0, 'fouls': 0, 'position': -0.029, 'trials': 36}})
+21:14:15 Released shot 6 pull 321
+21:14:18 Shot outcome 0 motion True
+21:14:18 Physics {'version': 10, 'usable': 205, 'validation': 4, 'rounds': 32, 'pc': {'shots': 166, 'mean': 48.78774833888058, 'block': {'n': 6, 'mean': 25.381724272440746, 'within': 3, 'passed': False}, 'done': False}}
+21:14:19 ([703, 887], 'stripe', 10, [0.66, 0.0], {'target': [719, 1931], 'aim': [757, 1904], 'pocket': 4, 'base': 406, 'cost': 3.017, 'key': 'cut-long', 'offset': 35, 'pull': 441, 'prior': -2.8524365065137647, 'physics': {'version': 10, 'rolling': 4, 'nominal': [975, 2246], 'hits': 35, 'pots': 4, 'scratches': 8, 'fouls': 9, 'position': -0.203, 'trials': 36}})
+21:14:21 Released shot 7 pull 441
+21:14:26 Shot outcome 0 motion True
+21:14:27 Physics {'version': 10, 'usable': 206, 'validation': 5, 'rounds': 32, 'pc': {'shots': 167, 'mean': 51.5219493557937, 'block': {'n': 7, 'mean': 93.95566625685932, 'within': 3, 'passed': False}, 'done': False}}
+21:15:26 Pool Quick Play join
+21:15:31 Pool Quick Play confirm
+21:15:39 Game 4 of calibration session
+21:15:39 Physics {'version': 10, 'usable': 206, 'validation': 5, 'rounds': 32, 'pc': {'shots': 167, 'mean': 51.5219493557937, 'block': {'n': 7, 'mean': 93.95566625685932, 'within': 3, 'passed': False}, 'done': False}}
+C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\AndroidEngine\scrcpy-server-v3.3.4: 1 file pushed, 0 skipped. 138.8 MB/s (90980 bytes in 0.001s)
+21:15:40 Waiting for Pool · Esc stops the player
+21:15:41 ([626, 1904], 'open', 17, [0, 0], {'target': [630, 1103], 'aim': [630, 1103], 'pocket': None, 'base': 535, 'cost': 0, 'key': 'break', 'offset': 35, 'pull': 570, 'prior': 0.21976604167777405, 'physics': {'version': 10, 'rolling': 4, 'nominal': [671, 1203], 'hits': 36, 'pots': 7, 'scratches': 0, 'fouls': 0, 'position': 0, 'trials': 36}})
+21:15:42 Released shot 1 pull 570
+21:15:47 Shot outcome None motion True
+21:15:47 Physics {'version': 10, 'usable': 206, 'validation': 5, 'rounds': 32, 'pc': {'shots': 167, 'mean': 51.5219493557937, 'block': {'n': 7, 'mean': 93.95566625685932, 'within': 3, 'passed': False}, 'done': False}}
+21:16:02 ([546, 1109], 'open', 17, [0, 0], {'target': [946, 1479], 'aim': [899, 1473], 'pocket': 3, 'base': 218, 'cost': 1.215, 'key': 'cut-short', 'offset': 35, 'pull': 253, 'prior': -0.6683925171426008, 'physics': {'version': 10, 'rolling': 4, 'nominal': [881, 2032], 'hits': 36, 'pots': 36, 'scratches': 0, 'fouls': 0, 'position': 0.558, 'trials': 36}})
+21:16:03 Released shot 2 pull 253
+21:16:06 Shot outcome None motion True
+21:16:07 Physics {'version': 10, 'usable': 206, 'validation': 5, 'rounds': 32, 'pc': {'shots': 167, 'mean': 51.5219493557937, 'block': {'n': 7, 'mean': 93.95566625685932, 'within': 3, 'passed': False}, 'done': False}}
+21:16:09 ([869, 1973], 'solid', 16, [0.0, 0.0], {'target': [995, 2104], 'aim': [985, 2058], 'pocket': 5, 'base': 186, 'cost': 1.043, 'key': 'cut-short', 'offset': 35, 'pull': 221, 'prior': -0.48214018402360814, 'physics': {'version': 10, 'rolling': 4, 'nominal': [504, 2006], 'hits': 36, 'pots': 20, 'scratches': 0, 'fouls': 0, 'position': 0.225, 'trials': 36}})
+21:16:10 ([869, 1973], 'solid', 16, [0.0, 0.0], {'target': [995, 2104], 'aim': [985, 2058], 'pocket': 5, 'base': 186, 'cost': 1.043, 'key': 'cut-short', 'offset': 35, 'pull': 221, 'prior': -0.47815387007350213, 'physics': {'version': 10, 'rolling': 4, 'nominal': [504, 2006], 'hits': 36, 'pots': 20, 'scratches': 0, 'fouls': 0, 'position': 0.225, 'trials': 36}})
+21:16:11 ([869, 1973], 'solid', 16, [0.0, 0.0], {'target': [669, 1776], 'aim': [709, 1801], 'pocket': 2, 'base': 237, 'cost': 1.025, 'key': 'straight-short', 'offset': 0, 'pull': 237, 'prior': -0.5250433088403067, 'physics': {'version': 10, 'rolling': 4, 'nominal': [747, 1706], 'hits': 36, 'pots': 19, 'scratches': 0, 'fouls': 0, 'position': 0.241, 'trials': 36}})
+21:16:12 Released shot 3 pull 237
+21:16:15 Shot outcome 1 motion True
+21:16:18 Physics {'version': 10, 'usable': 207, 'validation': 0, 'rounds': 33, 'pc': {'shots': 168, 'mean': 51.287926131541205, 'block': {'n': 8, 'mean': 83.73696393492378, 'within': 3, 'passed': False}, 'done': False}}
+21:16:19 ([822, 1613], 'solid', 15, [0.0, 0.0], {'target': [677, 1127], 'aim': [677, 1127], 'pocket': None, 'base': 235, 'cost': 6.422641330733809, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -6.280091486312229, 'physics': {'version': 10, 'rolling': 4, 'nominal': [689, 1167], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.32, 'trials': 36}})
+21:16:20 Released shot 4 pull 235
+21:16:24 Shot outcome 0 motion True
+21:16:25 Physics {'version': 10, 'usable': 208, 'validation': 1, 'rounds': 33, 'pc': {'shots': 169, 'mean': 51.072786431331835, 'block': {'n': 9, 'mean': 76.09166980839409, 'within': 3, 'passed': False}, 'done': False}}
+21:16:59 ([632, 1495], 'solid', 14, [0.0, 0.0], {'target': [399, 911], 'aim': [428, 948], 'pocket': 0, 'base': 247, 'cost': 1.058, 'key': 'straight-long', 'offset': 0, 'pull': 247, 'prior': -0.7938497019009347, 'physics': {'version': 10, 'rolling': 4, 'nominal': [498, 872], 'hits': 36, 'pots': 33, 'scratches': 0, 'fouls': 0, 'position': 0.001, 'trials': 36}})
+21:17:00 Released shot 5 pull 247
+21:17:03 Shot outcome None motion True
+21:17:04 Physics {'version': 10, 'usable': 208, 'validation': 1, 'rounds': 33, 'pc': {'shots': 169, 'mean': 51.072786431331835, 'block': {'n': 9, 'mean': 76.09166980839409, 'within': 3, 'passed': False}, 'done': False}}
+21:17:05 ([554, 884], 'solid', 13, [0.0, 0.0], {'target': [321, 1083], 'aim': [321, 1083], 'pocket': None, 'base': 235, 'cost': 6.255345626335931, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -6.141920604872137, 'physics': {'version': 10, 'rolling': 4, 'nominal': [356, 1049], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.25, 'trials': 36}})
+21:17:06 Released shot 6 pull 235
+21:17:11 Shot outcome 0 motion True
+21:17:11 Physics {'version': 10, 'usable': 209, 'validation': 2, 'rounds': 33, 'pc': {'shots': 170, 'mean': 50.789464194617025, 'block': {'n': 10, 'mean': 68.77330344653613, 'within': 4, 'passed': False}, 'done': False}}
+21:17:30 ([631, 1493], 'solid', 12, [0.0, 0.0], {'target': [725, 1927], 'aim': [694, 1892], 'pocket': 5, 'base': 258, 'cost': 1.417, 'key': 'straight-long', 'offset': -35, 'pull': 223, 'prior': -1.2341139875095077, 'physics': {'version': 10, 'rolling': 4, 'nominal': [446, 2152], 'hits': 36, 'pots': 27, 'scratches': 0, 'fouls': 0, 'position': 0.232, 'trials': 36}})
+21:17:31 Released shot 7 pull 223
+21:17:34 Shot outcome 0 motion True
+21:17:35 Physics {'version': 10, 'usable': 210, 'validation': 3, 'rounds': 33, 'pc': {'shots': 171, 'mean': 50.50113335469739, 'block': {'n': 11, 'mean': 62.65617500306544, 'within': 5, 'passed': False}, 'done': False}}
+21:18:22 ([631, 1493], 'solid', 12, [0.0, 0.0], {'target': [870, 2193], 'aim': [829, 2170], 'pocket': 5, 'base': 260, 'cost': 1.714, 'key': 'cut-long', 'offset': 0, 'pull': 260, 'prior': -1.4491217810350447, 'physics': {'version': 10, 'rolling': 4, 'nominal': [682, 1857], 'hits': 36, 'pots': 24, 'scratches': 0, 'fouls': 0, 'position': 0.208, 'trials': 36}})
+21:18:23 Released shot 8 pull 260
+21:18:26 Shot outcome 1 motion True
+21:18:27 Physics {'version': 10, 'usable': 211, 'validation': 4, 'rounds': 33, 'pc': {'shots': 172, 'mean': 50.24108559995306, 'block': {'n': 12, 'mean': 57.91590371436613, 'within': 6, 'passed': False}, 'done': False}}
+21:18:29 ([694, 1922], 'solid', 11, [0.0, 0.0], {'target': [788, 2246], 'aim': [788, 2246], 'pocket': None, 'base': 235, 'cost': 6.281133617895675, 'key': 'contact', 'offset': 35, 'pull': 270, 'prior': -6.162590048390241, 'physics': {'version': 10, 'rolling': 4, 'nominal': [772, 1555], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.309, 'trials': 36}})
+21:18:29 Unconfirmed aim or contact. Trying another line.
+21:18:30 ([694, 1922], 'solid', 11, [0.0, 0.0], {'target': [633, 1018], 'aim': [633, 1018], 'pocket': None, 'base': 235, 'cost': 6.755046448166528, 'key': 'contact', 'offset': 35, 'pull': 270, 'prior': -6.644756222872792, 'physics': {'version': 10, 'rolling': 4, 'nominal': [636, 1062], 'hits': 28, 'pots': 0, 'scratches': 0, 'fouls': 9, 'position': -0.213, 'trials': 36}})
+21:18:31 Released shot 9 pull 270
+21:18:36 Shot outcome 0 motion True
+21:18:37 Physics {'version': 10, 'usable': 212, 'validation': 5, 'rounds': 33, 'pc': {'shots': 173, 'mean': 49.97697737465225, 'block': {'n': 13, 'mean': 53.810862091946625, 'within': 7, 'passed': False}, 'done': False}}
+21:19:37 ([631, 1493], 'solid', 8, [0.0, 0.0], {'target': [286, 1222], 'aim': [291, 1269], 'pocket': 0, 'base': 292, 'cost': 2.051, 'key': 'cut-long', 'offset': 35, 'pull': 327, 'prior': -1.9133348144075348, 'physics': {'version': 10, 'rolling': 4, 'nominal': [831, 1284], 'hits': 36, 'pots': 16, 'scratches': 0, 'fouls': 0, 'position': 0.12, 'trials': 36}})
+21:19:38 Released shot 10 pull 327
+21:19:43 Shot outcome 0 motion True
+21:19:45 Physics {'version': 10, 'usable': 213, 'validation': 0, 'rounds': 34, 'pc': {'shots': 174, 'mean': 49.91883354536544, 'block': {'n': 14, 'mean': 52.81436844814656, 'within': 7, 'passed': False}, 'done': False}}
+21:20:16 ([439, 1706], 'solid', 7, [0.0, 0.0], {'target': [848, 1204], 'aim': [832, 1248], 'pocket': 1, 'base': 286, 'cost': 1.456, 'key': 'straight-long', 'offset': 0, 'pull': 286, 'prior': -1.2028583315263754, 'physics': {'version': 10, 'rolling': 4, 'nominal': [979, 1286], 'hits': 36, 'pots': 16, 'scratches': 0, 'fouls': 0, 'position': 0.129, 'trials': 36}})
+21:20:17 Released shot 11 pull 286
+21:20:21 Shot outcome 0 motion True
+21:20:22 Physics {'version': 10, 'usable': 214, 'validation': 1, 'rounds': 34, 'pc': {'shots': 175, 'mean': 49.67711711281591, 'block': {'n': 15, 'mean': 49.80130774154996, 'within': 8, 'passed': False}, 'done': False}}
+21:21:01 ([368, 1512], 'solid', 6, [0.0, 0], {'target': [279, 741], 'aim': [315, 771], 'pocket': 0, 'base': 243, 'cost': 1.608, 'key': 'cut-short', 'offset': 35, 'pull': 278, 'prior': -1.0532900941387437, 'physics': {'version': 10, 'rolling': 4, 'nominal': [526, 1108], 'hits': 36, 'pots': 36, 'scratches': 0, 'fouls': 0, 'position': 0.435, 'trials': 36}})
+21:21:02 Unconfirmed aim or contact. Trying another line.
+21:21:02 ([368, 1512], 'solid', 6, [0.0, 0], {'target': [279, 741], 'aim': [279, 741], 'pocket': None, 'base': 235, 'cost': 6.646766530089835, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -6.537418509756819, 'physics': {'version': 10, 'rolling': 4, 'nominal': [284, 785], 'hits': 36, 'pots': 36, 'scratches': 0, 'fouls': 0, 'position': 0.23, 'trials': 36}})
+21:21:03 ([368, 1512], 'solid', 6, [0.0, 0], {'target': [312, 740], 'aim': [354, 761], 'pocket': 0, 'base': 257, 'cost': 2.267, 'key': 'cut-short', 'offset': 35, 'pull': 292, 'prior': -1.7187522452797546, 'physics': {'version': 10, 'rolling': 4, 'nominal': [577, 1506], 'hits': 36, 'pots': 22, 'scratches': 0, 'fouls': 0, 'position': 0.216, 'trials': 36}})
+21:21:04 Unconfirmed aim or contact. Trying another line.
+21:21:04 ([368, 1512], 'solid', 6, [0.0, 0], {'target': [312, 740], 'aim': [312, 740], 'pocket': None, 'base': 235, 'cost': 6.645023686042269, 'key': 'contact', 'offset': 35, 'pull': 270, 'prior': -6.540172811805362, 'physics': {'version': 10, 'rolling': 4, 'nominal': [386, 1657], 'hits': 36, 'pots': 19, 'scratches': 0, 'fouls': 0, 'position': 0.201, 'trials': 36}})
+21:21:05 ([368, 1512], 'solid', 6, [0.0, 0], {'target': [638, 1280], 'aim': [638, 1280], 'pocket': None, 'base': 235, 'cost': 6.296652621390369, 'key': 'contact', 'offset': -35, 'pull': 200, 'prior': -6.177500251310782, 'physics': {'version': 10, 'rolling': 4, 'nominal': [605, 1309], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.014, 'trials': 36}})
+21:21:06 Released shot 12 pull 200
+21:21:10 Shot outcome 0 motion True
+21:21:10 Physics {'version': 10, 'usable': 215, 'validation': 2, 'rounds': 34, 'pc': {'shots': 176, 'mean': 49.418790935280306, 'block': {'n': 16, 'mean': 46.951957874362506, 'within': 9, 'passed': False}, 'done': False}}
+21:21:37 Pool Quick Play join
+21:21:42 Pool Quick Play confirm
+21:21:49 Game 5 of calibration session
+21:21:50 Physics {'version': 10, 'usable': 215, 'validation': 2, 'rounds': 34, 'pc': {'shots': 176, 'mean': 49.418790935280306, 'block': {'n': 16, 'mean': 46.951957874362506, 'within': 9, 'passed': False}, 'done': False}}
+C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\AndroidEngine\scrcpy-server-v3.3.4: 1 file pushed, 0 skipped. 145.0 MB/s (90980 bytes in 0.001s)
+21:21:50 Waiting for Pool · Esc stops the player
+21:21:59 Moving guide off hidden cue
+21:22:00 ([980, 1582], 'open', 17, [0, 0], {'target': [421, 1419], 'aim': [465, 1403], 'pocket': 2, 'base': 241, 'cost': 1.395, 'key': 'cut-short', 'offset': 35, 'pull': 276, 'prior': -0.8401899953233897, 'physics': {'version': 10, 'rolling': 4, 'nominal': [368, 904], 'hits': 36, 'pots': 28, 'scratches': 0, 'fouls': 0, 'position': 0.26, 'trials': 36}})
+21:22:02 Released shot 1 pull 276
+21:22:06 Shot outcome None motion True
+21:22:06 Physics {'version': 10, 'usable': 215, 'validation': 2, 'rounds': 34, 'pc': {'shots': 176, 'mean': 49.418790935280306, 'block': {'n': 16, 'mean': 46.951957874362506, 'within': 9, 'passed': False}, 'done': False}}
+21:22:08 ([383, 880], 'solid', 16, [0.0, 0.0], {'target': [875, 787], 'aim': [834, 810], 'pocket': 1, 'base': 220, 'cost': 0.854, 'key': 'straight-short', 'offset': -35, 'pull': 185, 'prior': -0.5574114556455524, 'physics': {'version': 10, 'rolling': 4, 'nominal': [903, 903], 'hits': 36, 'pots': 27, 'scratches': 0, 'fouls': 0, 'position': 0.17, 'trials': 36}})
+21:22:09 Released shot 2 pull 185
+21:22:12 Shot outcome None motion True
+21:22:12 Physics {'version': 10, 'usable': 215, 'validation': 2, 'rounds': 34, 'pc': {'shots': 176, 'mean': 49.418790935280306, 'block': {'n': 16, 'mean': 46.951957874362506, 'within': 9, 'passed': False}, 'done': False}}
+21:23:47 ([862, 779], 'solid', 11, [0.0, 0.0], {'target': [931, 1025], 'aim': [927, 978], 'pocket': 5, 'base': 326, 'cost': 1.934, 'key': 'straight-long', 'offset': 35, 'pull': 361, 'prior': -1.8109302295524086, 'physics': {'version': 10, 'rolling': 4, 'nominal': [947, 991], 'hits': 36, 'pots': 18, 'scratches': 0, 'fouls': 0, 'position': 0.098, 'trials': 36}})
+21:23:50 ([862, 779], 'solid', 11, [0.0, 0.0], {'target': [931, 1025], 'aim': [927, 978], 'pocket': 5, 'base': 326, 'cost': 1.934, 'key': 'straight-long', 'offset': 35, 'pull': 361, 'prior': -1.802766751841787, 'physics': {'version': 10, 'rolling': 4, 'nominal': [947, 991], 'hits': 36, 'pots': 18, 'scratches': 0, 'fouls': 0, 'position': 0.098, 'trials': 36}})
+21:23:53 ([862, 779], 'solid', 11, [0.0, 0.0], {'target': [931, 1025], 'aim': [927, 978], 'pocket': 5, 'base': 326, 'cost': 1.934, 'key': 'straight-long', 'offset': 35, 'pull': 361, 'prior': -1.8072024965693998, 'physics': {'version': 10, 'rolling': 4, 'nominal': [947, 991], 'hits': 36, 'pots': 18, 'scratches': 0, 'fouls': 0, 'position': 0.098, 'trials': 36}})
+21:23:57 ([862, 779], 'solid', 11, [0.0, 0.0], {'target': [931, 1025], 'aim': [927, 978], 'pocket': 5, 'base': 326, 'cost': 1.934, 'key': 'straight-long', 'offset': 35, 'pull': 361, 'prior': -1.7955313748843074, 'physics': {'version': 10, 'rolling': 4, 'nominal': [947, 991], 'hits': 36, 'pots': 18, 'scratches': 0, 'fouls': 0, 'position': 0.098, 'trials': 36}})
+21:24:00 ([862, 779], 'solid', 11, [0.0, 0.0], {'target': [931, 1025], 'aim': [927, 978], 'pocket': 5, 'base': 326, 'cost': 1.934, 'key': 'straight-long', 'offset': 35, 'pull': 361, 'prior': -1.7964881466839007, 'physics': {'version': 10, 'rolling': 4, 'nominal': [947, 991], 'hits': 36, 'pots': 18, 'scratches': 0, 'fouls': 0, 'position': 0.098, 'trials': 36}})
+21:24:02 ([862, 779], 'solid', 11, [0.0, 0.0], {'target': [931, 1025], 'aim': [927, 978], 'pocket': 5, 'base': 326, 'cost': 1.934, 'key': 'straight-long', 'offset': 35, 'pull': 361, 'prior': -1.809693583593059, 'physics': {'version': 10, 'rolling': 4, 'nominal': [947, 991], 'hits': 36, 'pots': 18, 'scratches': 0, 'fouls': 0, 'position': 0.098, 'trials': 36}})
+21:24:05 ([862, 779], 'solid', 11, [0.0, 0.0], {'target': [931, 1025], 'aim': [927, 978], 'pocket': 5, 'base': 326, 'cost': 1.934, 'key': 'straight-long', 'offset': 35, 'pull': 361, 'prior': -1.8119472245344779, 'physics': {'version': 10, 'rolling': 4, 'nominal': [947, 991], 'hits': 36, 'pots': 18, 'scratches': 0, 'fouls': 0, 'position': 0.098, 'trials': 36}})
+21:24:08 ([862, 779], 'solid', 11, [0.0, 0.0], {'target': [931, 1025], 'aim': [927, 978], 'pocket': 5, 'base': 326, 'cost': 1.934, 'key': 'straight-long', 'offset': 35, 'pull': 361, 'prior': -1.8126371056165775, 'physics': {'version': 10, 'rolling': 4, 'nominal': [947, 991], 'hits': 36, 'pots': 18, 'scratches': 0, 'fouls': 0, 'position': 0.098, 'trials': 36}})
+21:24:12 ([862, 779], 'solid', 11, [0.0, 0.0], {'target': [931, 1025], 'aim': [927, 978], 'pocket': 5, 'base': 326, 'cost': 1.934, 'key': 'straight-long', 'offset': 35, 'pull': 361, 'prior': -1.8137308983632416, 'physics': {'version': 10, 'rolling': 4, 'nominal': [947, 991], 'hits': 36, 'pots': 18, 'scratches': 0, 'fouls': 0, 'position': 0.098, 'trials': 36}})
+21:24:14 ([862, 779], 'solid', 11, [0.0, 0.0], {'target': [931, 1025], 'aim': [927, 978], 'pocket': 5, 'base': 326, 'cost': 1.934, 'key': 'straight-long', 'offset': 35, 'pull': 361, 'prior': -1.8146488447812856, 'physics': {'version': 10, 'rolling': 4, 'nominal': [947, 991], 'hits': 36, 'pots': 18, 'scratches': 0, 'fouls': 0, 'position': 0.098, 'trials': 36}})
+21:25:01 ([716, 987], 'solid', 10, [0.0, 0.0], {'target': [935, 855], 'aim': [910, 895], 'pocket': 1, 'base': 193, 'cost': 0.872, 'key': 'straight-short', 'offset': 0, 'pull': 193, 'prior': -0.34668392740910536, 'physics': {'version': 10, 'rolling': 4, 'nominal': [838, 1000], 'hits': 36, 'pots': 36, 'scratches': 0, 'fouls': 0, 'position': 0.333, 'trials': 36}})
+21:25:02 Released shot 3 pull 193
+21:25:05 Shot outcome 1 motion True
+21:25:05 Physics {'version': 10, 'usable': 216, 'validation': 3, 'rounds': 34, 'pc': {'shots': 177, 'mean': 49.31277568186609, 'block': {'n': 17, 'mean': 45.99325982769197, 'within': 9, 'passed': False}, 'done': False}}
+21:25:07 ([804, 1048], 'solid', 9, [0.0, 0.0], {'target': [723, 1384], 'aim': [746, 1343], 'pocket': 4, 'base': 310, 'cost': 1.767, 'key': 'straight-long', 'offset': -35, 'pull': 275, 'prior': -1.6259381813812523, 'physics': {'version': 10, 'rolling': 4, 'nominal': [900, 1469], 'hits': 36, 'pots': 2, 'scratches': 13, 'fouls': 17, 'position': -0.066, 'trials': 36}})
+21:25:09 Released shot 4 pull 275
+21:25:12 Shot outcome 0 motion True
+21:25:12 Physics {'version': 10, 'usable': 217, 'validation': 4, 'rounds': 34, 'pc': {'shots': 178, 'mean': 49.06750979994632, 'block': {'n': 18, 'mean': 43.75227032060617, 'within': 10, 'passed': False}, 'done': False}}
+21:25:14 ([970, 1462], 'solid', 8, [0.0, 0.0], {'target': [810, 2246], 'aim': [810, 2246], 'pocket': None, 'base': 235, 'cost': 6.666799986669332, 'key': 'contact', 'offset': 35, 'pull': 270, 'prior': -6.55962005462503, 'physics': {'version': 10, 'rolling': 4, 'nominal': [990, 1478], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.168, 'trials': 36}})
+21:25:14 ([970, 1462], 'solid', 8, [0.0, 0.0], {'target': [810, 2246], 'aim': [810, 2246], 'pocket': None, 'base': 235, 'cost': 6.666799986669332, 'key': 'contact', 'offset': 35, 'pull': 270, 'prior': -6.563653305733139, 'physics': {'version': 10, 'rolling': 4, 'nominal': [990, 1478], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.168, 'trials': 36}})
+21:25:15 Unconfirmed aim or contact. Trying another line.
+21:25:16 ([970, 1462], 'solid', 8, [0.0, 0.0], {'aim': [266, 1080], 'target': [586, 958], 'pocket': None, 'offset': 0, 'base': 355, 'pull': 355, 'key': 'kick', 'cost': 7, 'prior': -7, 'physics': {'version': 10, 'rolling': 4, 'nominal': [543, 971], 'hits': 35, 'pots': 0, 'scratches': 0, 'fouls': 1, 'position': -0.248, 'trials': 36}})
+21:25:17 Released shot 5 pull 355
+21:25:22 Shot outcome 0 motion True
+21:25:22 Physics {'version': 10, 'usable': 218, 'validation': 5, 'rounds': 34, 'pc': {'shots': 179, 'mean': 48.85541663330871, 'block': {'n': 19, 'mean': 42.03387888119605, 'within': 10, 'passed': False}, 'done': False}}
+21:25:39 ([890, 1036], 'solid', 8, [0.0, 0.0], {'target': [980, 767], 'aim': [951, 804], 'pocket': 1, 'base': 180, 'cost': 0.561, 'key': 'straight-short', 'offset': 0, 'pull': 180, 'prior': -0.028944194703536, 'physics': {'version': 10, 'rolling': 4, 'nominal': [858, 772], 'hits': 36, 'pots': 36, 'scratches': 0, 'fouls': 0, 'position': 0.543, 'trials': 36}})
+21:25:40 Released shot 6 pull 180
+21:25:43 Shot outcome 1 motion True
+21:25:51 Physics {'version': 10, 'usable': 219, 'validation': 0, 'rounds': 35, 'pc': {'shots': 180, 'mean': 48.651679049788726, 'block': {'n': 20, 'mean': 40.541317517121925, 'within': 10, 'passed': False}, 'done': False, 'decision': {'n': 20, 'active': 40.541317517121925, 'candidate': 91.04248834323975, 'potGain': 0, 'tracked': 20, 'loss': 2781.017127830773, 'trialLoss': 3000.7664896906663, 'promote': False}}}
+21:25:52 ([745, 893], 'solid', 7, [0.0, 0.0], {'target': [549, 744], 'aim': [595, 751], 'pocket': 0, 'base': 214, 'cost': 1.117, 'key': 'cut-short', 'offset': 35, 'pull': 249, 'prior': -0.5715426643612638, 'physics': {'version': 10, 'rolling': 4, 'nominal': [618, 1006], 'hits': 36, 'pots': 12, 'scratches': 0, 'fouls': 0, 'position': 0.067, 'trials': 36}})
+21:25:53 Released shot 7 pull 249
+21:25:57 Shot outcome 0 motion True
+21:25:58 Physics {'version': 10, 'usable': 220, 'validation': 1, 'rounds': 35, 'pc': {'shots': 181, 'mean': 48.53232053205612, 'block': {'n': 1, 'mean': 27.04778734018743, 'within': 0, 'passed': False}, 'done': False}}
+21:26:50 Pool Quick Play join
+21:26:55 Pool Quick Play confirm
+21:27:02 Game 6 of calibration session
+21:27:03 Physics {'version': 10, 'usable': 220, 'validation': 1, 'rounds': 35, 'pc': {'shots': 181, 'mean': 48.53232053205612, 'block': {'n': 1, 'mean': 27.04778734018743, 'within': 0, 'passed': False}, 'done': False}}
+C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\AndroidEngine\scrcpy-server-v3.3.4: 1 file pushed, 0 skipped. 120.8 MB/s (90980 bytes in 0.001s)
+21:27:03 Waiting for Pool · Esc stops the player
+21:27:14 ([625, 1905], 'open', 17, [0, 0], {'target': [630, 1103], 'aim': [630, 1103], 'pocket': None, 'base': 535, 'cost': 0, 'key': 'break', 'offset': 0, 'pull': 535, 'prior': 0.25699883529508916, 'physics': {'version': 10, 'rolling': 4, 'nominal': [585, 1194], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': 0, 'trials': 36}})
+21:27:15 Released shot 1 pull 535
+21:27:20 Shot outcome None motion True
+21:27:21 Physics {'version': 10, 'usable': 220, 'validation': 1, 'rounds': 35, 'pc': {'shots': 181, 'mean': 48.53232053205612, 'block': {'n': 1, 'mean': 27.04778734018743, 'within': 0, 'passed': False}, 'done': False}}
+21:27:47 Moving guide off hidden cue
+21:27:49 ([989, 1993], 'open', 17, [0, 0], {'target': [396, 1485], 'aim': [443, 1483], 'pocket': 2, 'base': 264, 'cost': 1.751, 'key': 'cut-long', 'offset': 0, 'pull': 264, 'prior': -1.4631974192765305, 'physics': {'version': 10, 'rolling': 4, 'nominal': [422, 1053], 'hits': 36, 'pots': 35, 'scratches': 0, 'fouls': 0, 'position': 0.587, 'trials': 36}})
+21:27:50 Released shot 2 pull 264
+21:27:53 Shot outcome None motion True
+21:27:54 Physics {'version': 10, 'usable': 220, 'validation': 1, 'rounds': 35, 'pc': {'shots': 181, 'mean': 48.53232053205612, 'block': {'n': 1, 'mean': 27.04778734018743, 'within': 0, 'passed': False}, 'done': False}}
+21:27:57 Moving guide off hidden cue
+21:27:59 Moving guide off hidden cue
+21:27:59 ([419, 1072], 'solid', 16, [0.0, 0.0], {'target': [504, 1121], 'aim': [465, 1095], 'pocket': 3, 'base': 228, 'cost': 0.944, 'key': 'straight-short', 'offset': 35, 'pull': 263, 'prior': -0.4695420186402406, 'physics': {'version': 10, 'rolling': 4, 'nominal': [497, 1074], 'hits': 36, 'pots': 8, 'scratches': 0, 'fouls': 0, 'position': -0.185, 'trials': 36}})
+21:28:00 Unconfirmed aim or contact. Trying another line.
+21:28:01 ([419, 1072], 'solid', 16, [0.0, 0.0], {'target': [504, 1121], 'aim': [484, 1078], 'pocket': 5, 'base': 465, 'cost': 3.093, 'key': 'cut-long', 'offset': 0, 'pull': 465, 'prior': -2.807496641461385, 'physics': {'version': 10, 'rolling': 4, 'nominal': [593, 841], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.248, 'trials': 36}})
+21:28:02 Unconfirmed aim or contact. Trying another line.
+21:28:02 ([419, 1072], 'solid', 16, [0.0, 0.0], {'target': [445, 1188], 'aim': [445, 1188], 'pocket': None, 'base': 235, 'cost': 6.099065074011424, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -5.984488966889727, 'physics': {'version': 10, 'rolling': 4, 'nominal': [436, 1147], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.139, 'trials': 36}})
+21:28:03 ([419, 1071], 'solid', 16, [0.0, 0.0], {'target': [474, 1222], 'aim': [452, 1180], 'pocket': 5, 'base': 305, 'cost': 1.738, 'key': 'straight-long', 'offset': 0, 'pull': 305, 'prior': -1.4803587786024297, 'physics': {'version': 10, 'rolling': 4, 'nominal': [392, 1235], 'hits': 36, 'pots': 19, 'scratches': 0, 'fouls': 0, 'position': -0.111, 'trials': 36}})
+21:28:04 Released shot 3 pull 305
+21:28:09 Shot outcome 0 motion True
+21:28:09 Physics {'version': 10, 'usable': 221, 'validation': 2, 'rounds': 35, 'pc': {'shots': 182, 'mean': 48.367506948209474, 'block': {'n': 2, 'mean': 22.792017806077258, 'within': 0, 'passed': False}, 'done': False}}
+21:28:32 ([727, 1259], 'solid', 16, [0.0, 0.0], {'aim': [266, 1239], 'target': [746, 1224], 'pocket': None, 'offset': 0, 'base': 355, 'pull': 355, 'key': 'kick', 'cost': 7, 'prior': -7, 'physics': {'version': 10, 'rolling': 4, 'nominal': [703, 1226], 'hits': 36, 'pots': 12, 'scratches': 0, 'fouls': 0, 'position': 0.029, 'trials': 36}})
+21:28:33 Released shot 4 pull 355
+21:28:38 Shot outcome 0 motion True
+21:28:39 Physics {'version': 10, 'usable': 222, 'validation': 3, 'rounds': 35, 'pc': {'shots': 183, 'mean': 50.43891055765346, 'block': {'n': 3, 'mean': 157.67280102953765, 'within': 0, 'passed': False}, 'done': False}}
+21:28:54 ([941, 842], 'solid', 16, [0.0, 0.0], {'target': [503, 1120], 'aim': [532, 1083], 'pocket': 2, 'base': 261, 'cost': 1.262, 'key': 'straight-long', 'offset': 0, 'pull': 261, 'prior': -1.0000739567378616, 'physics': {'version': 10, 'rolling': 4, 'nominal': [402, 989], 'hits': 36, 'pots': 12, 'scratches': 0, 'fouls': 0, 'position': 0.209, 'trials': 36}})
+21:28:55 Unconfirmed aim or contact. Trying another line.
+21:28:55 ([941, 842], 'solid', 16, [0.0, 0.0], {'target': [503, 1120], 'aim': [514, 1074], 'pocket': 4, 'base': 422, 'cost': 2.932, 'key': 'cut-long', 'offset': 0, 'pull': 422, 'prior': -2.64918236752868, 'physics': {'version': 10, 'rolling': 4, 'nominal': [437, 986], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.149, 'trials': 36}})
+21:28:56 Unconfirmed aim or contact. Trying another line.
+21:28:57 ([941, 842], 'solid', 16, [0.0, 0.0], {'target': [939, 741], 'aim': [939, 741], 'pocket': None, 'base': 235, 'cost': 6.084183166699498, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -5.961513089014616, 'physics': {'version': 10, 'rolling': 4, 'nominal': [991, 956], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.213, 'trials': 36}})
+21:28:57 ([941, 842], 'solid', 16, [0.0, 0.0], {'target': [935, 989], 'aim': [931, 942], 'pocket': 5, 'base': 315, 'cost': 1.844, 'key': 'straight-long', 'offset': 0, 'pull': 315, 'prior': -1.5946983084370752, 'physics': {'version': 10, 'rolling': 4, 'nominal': [842, 976], 'hits': 36, 'pots': 5, 'scratches': 0, 'fouls': 0, 'position': -0.082, 'trials': 36}})
+21:28:59 Released shot 5 pull 315
+21:29:04 Shot outcome 0 motion True
+21:29:04 Physics {'version': 10, 'usable': 223, 'validation': 4, 'rounds': 35, 'pc': {'shots': 184, 'mean': 50.2549517734613, 'block': {'n': 4, 'mean': 122.40222433872725, 'within': 0, 'passed': False}, 'done': False}}
+21:29:31 ([391, 1101], 'solid', 16, [0.0, 0.0], {'target': [892, 1459], 'aim': [846, 1449], 'pocket': 3, 'base': 232, 'cost': 1.024, 'key': 'straight-short', 'offset': 35, 'pull': 267, 'prior': -0.5482660972686666, 'physics': {'version': 10, 'rolling': 4, 'nominal': [885, 1671], 'hits': 36, 'pots': 34, 'scratches': 0, 'fouls': 0, 'position': 0.41, 'trials': 36}})
+21:29:32 Unconfirmed aim or contact. Trying another line.
+21:29:33 ([391, 1101], 'solid', 16, [0.0, 0.0], {'target': [267, 1473], 'aim': [311, 1457], 'pocket': 2, 'base': 197, 'cost': 1.693, 'key': 'cut-short', 'offset': 35, 'pull': 232, 'prior': -1.1714203418775448, 'physics': {'version': 10, 'rolling': 4, 'nominal': [588, 2180], 'hits': 36, 'pots': 36, 'scratches': 0, 'fouls': 0, 'position': 0.34, 'trials': 36}})
+21:29:34 ([390, 1102], 'solid', 16, [0.0, 0.0], {'target': [938, 2141], 'aim': [911, 2102], 'pocket': 5, 'base': 301, 'cost': 1.32, 'key': 'straight-long', 'offset': 0, 'pull': 301, 'prior': -1.0806396935155362, 'physics': {'version': 10, 'rolling': 4, 'nominal': [900, 2119], 'hits': 36, 'pots': 27, 'scratches': 0, 'fouls': 0, 'position': 0.412, 'trials': 36}})
+21:29:35 Released shot 6 pull 301
+21:29:38 Shot outcome 0 motion True
+21:29:38 Physics {'version': 10, 'usable': 224, 'validation': 5, 'rounds': 35, 'pc': {'shots': 185, 'mean': 50.05516139417522, 'block': {'n': 5, 'mean': 100.58052579208884, 'within': 0, 'passed': False}, 'done': False}}
+21:29:39 ([877, 2125], 'solid', 15, [0.0, 0.0], {'target': [940, 2246], 'aim': [896, 2229], 'pocket': 5, 'base': 175, 'cost': 1.514, 'key': 'cut-short', 'offset': 35, 'pull': 210, 'prior': -1.005756176982835, 'physics': {'version': 10, 'rolling': 4, 'nominal': [704, 1563], 'hits': 36, 'pots': 36, 'scratches': 0, 'fouls': 0, 'position': 0.587, 'trials': 36}})
+21:29:40 ([877, 2125], 'solid', 15, [0.0, 0.0], {'target': [940, 2246], 'aim': [896, 2229], 'pocket': 5, 'base': 175, 'cost': 1.514, 'key': 'cut-short', 'offset': 35, 'pull': 210, 'prior': -1.0054870280200605, 'physics': {'version': 10, 'rolling': 4, 'nominal': [704, 1563], 'hits': 36, 'pots': 36, 'scratches': 0, 'fouls': 0, 'position': 0.59, 'trials': 36}})
+21:29:41 Unconfirmed aim or contact. Trying another line.
+21:29:42 ([877, 2125], 'solid', 15, [0.0, 0.0], {'target': [743, 2132], 'aim': [788, 2119], 'pocket': 4, 'base': 221, 'cost': 0.961, 'key': 'straight-short', 'offset': -35, 'pull': 186, 'prior': -0.6515246234279878, 'physics': {'version': 10, 'rolling': 4, 'nominal': [725, 1979], 'hits': 36, 'pots': 20, 'scratches': 0, 'fouls': 0, 'position': 0.282, 'trials': 36}})
+21:29:43 Released shot 7 pull 186
+21:29:48 Shot outcome 0 motion True
+21:29:50 Physics {'version': 11, 'usable': 225, 'validation': 0, 'rounds': 36, 'pc': {'shots': 186, 'mean': 49.80803115169038, 'block': {'n': 6, 'mean': 84.49859420873999, 'within': 1, 'passed': False}, 'done': False}}
+21:30:01 ([631, 1494], 'solid', 15, [0.0, 0.0], {'target': [794, 1564], 'aim': [794, 1564], 'pocket': None, 'base': 235, 'cost': 6.147829199491245, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -6.027038873828755, 'physics': {'version': 11, 'rolling': 4, 'nominal': [753, 1546], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.244, 'trials': 36}})
+21:30:02 Released shot 8 pull 235
+21:30:06 Shot outcome 0 motion True
+21:30:07 Physics {'version': 11, 'usable': 226, 'validation': 1, 'rounds': 36, 'pc': {'shots': 187, 'mean': 49.554621540426844, 'block': {'n': 7, 'mean': 72.77314272826408, 'within': 2, 'passed': False}, 'done': False}}
+21:31:07 ([796, 1486], 'solid', 14, [0.0, 0.0], {'target': [800, 1378], 'aim': [800, 1378], 'pocket': None, 'base': 235, 'cost': 6.090061707240709, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -5.978746892566409, 'physics': {'version': 11, 'rolling': 4, 'nominal': [798, 1423], 'hits': 36, 'pots': 18, 'scratches': 0, 'fouls': 0, 'position': 0.143, 'trials': 36}})
+21:31:08 Unconfirmed aim or contact. Trying another line.
+21:31:08 ([796, 1486], 'solid', 14, [0.0, 0.0], {'aim': [441, 2245], 'target': [313, 1875], 'pocket': None, 'offset': 0, 'base': 355, 'pull': 355, 'key': 'kick', 'cost': 7, 'prior': -7, 'physics': {'version': 11, 'rolling': 4, 'nominal': [327, 1920], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.16, 'trials': 36}})
+21:31:10 Released shot 9 pull 355
+21:31:14 Shot outcome 0 motion True
+21:31:15 Physics {'version': 11, 'usable': 227, 'validation': 2, 'rounds': 36, 'pc': {'shots': 188, 'mean': 49.43246897812103, 'block': {'n': 8, 'mean': 67.00024236559788, 'within': 2, 'passed': False}, 'done': False}}
+21:31:53 ([703, 1615], 'solid', 13, [0.0, 0.0], {'target': [994, 1790], 'aim': [990, 1743], 'pocket': 5, 'base': 306, 'cost': 2.349, 'key': 'cut-short', 'offset': 35, 'pull': 341, 'prior': -1.8273378644506046, 'physics': {'version': 11, 'rolling': 4, 'nominal': [524, 1693], 'hits': 36, 'pots': 2, 'scratches': 0, 'fouls': 0, 'position': -0.024, 'trials': 36}})
+21:31:54 ([703, 1615], 'solid', 13, [0.0, 0.0], {'target': [994, 1790], 'aim': [990, 1743], 'pocket': 5, 'base': 306, 'cost': 2.349, 'key': 'cut-short', 'offset': 35, 'pull': 341, 'prior': -1.8382303105239781, 'physics': {'version': 11, 'rolling': 4, 'nominal': [524, 1693], 'hits': 36, 'pots': 2, 'scratches': 0, 'fouls': 0, 'position': -0.024, 'trials': 36}})
+21:31:54 ([703, 1615], 'solid', 13, [0.0, 0.0], {'target': [995, 1745], 'aim': [995, 1745], 'pocket': None, 'base': 235, 'cost': 6.266359197742864, 'key': 'contact', 'offset': -35, 'pull': 200, 'prior': -6.179198063171938, 'physics': {'version': 11, 'rolling': 4, 'nominal': [717, 1583], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.022, 'trials': 36}})
+21:31:55 Unconfirmed aim or contact. Trying another line.
+21:31:56 ([703, 1615], 'solid', 13, [0.0, 0.0], {'aim': [996, 1318], 'target': [865, 1219], 'pocket': None, 'offset': 0, 'base': 355, 'pull': 355, 'key': 'kick', 'cost': 7, 'prior': -7, 'physics': {'version': 11, 'rolling': 4, 'nominal': [902, 1245], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.177, 'trials': 36}})
+21:31:57 Released shot 10 pull 355
+21:32:02 Shot outcome 0 motion True
+21:32:02 Physics {'version': 11, 'usable': 228, 'validation': 3, 'rounds': 36, 'pc': {'shots': 189, 'mean': 49.57859721993378, 'block': {'n': 9, 'mean': 68.11696062283487, 'within': 2, 'passed': False}, 'done': False}}
+21:32:55 ([631, 1494], 'solid', 9, [0.0, 0.0], {'target': [765, 1474], 'aim': [718, 1471], 'pocket': 3, 'base': 187, 'cost': 0.599, 'key': 'straight-short', 'offset': 0, 'pull': 187, 'prior': -0.08412378130898635, 'physics': {'version': 11, 'rolling': 4, 'nominal': [741, 1290], 'hits': 36, 'pots': 36, 'scratches': 0, 'fouls': 0, 'position': 0.507, 'trials': 36}})
+21:32:56 Released shot 11 pull 187
+21:32:59 Shot outcome 1 motion True
+21:33:00 Physics {'version': 11, 'usable': 229, 'validation': 4, 'rounds': 36, 'pc': {'shots': 190, 'mean': 49.45780547424739, 'block': {'n': 10, 'mean': 63.96808111450324, 'within': 2, 'passed': False}, 'done': False}}
+21:33:02 ([781, 1118], 'solid', 8, [0.0, 0.0], {'target': [847, 1560], 'aim': [835, 1515], 'pocket': 5, 'base': 282, 'cost': 1.383, 'key': 'straight-long', 'offset': 0, 'pull': 282, 'prior': -1.1312887110536909, 'physics': {'version': 11, 'rolling': 4, 'nominal': [800, 1528], 'hits': 36, 'pots': 18, 'scratches': 0, 'fouls': 0, 'position': 0.171, 'trials': 36}})
+21:33:03 Released shot 12 pull 282
+21:33:08 Shot outcome 0 motion True
+21:33:09 Physics {'version': 11, 'usable': 230, 'validation': 5, 'rounds': 36, 'pc': {'shots': 191, 'mean': 49.29966648990216, 'block': {'n': 11, 'mean': 59.90309732812194, 'within': 2, 'passed': False}, 'done': False}}
+21:33:21 ([933, 1709], 'solid', 8, [0.0, 0.0], {'target': [882, 2049], 'aim': [856, 2010], 'pocket': 5, 'base': 229, 'cost': 1.539, 'key': 'cut-short', 'offset': 35, 'pull': 264, 'prior': -1.015215176446092, 'physics': {'version': 11, 'rolling': 4, 'nominal': [319, 1999], 'hits': 36, 'pots': 30, 'scratches': 0, 'fouls': 0, 'position': 0.256, 'trials': 36}})
+21:33:22 Released shot 13 pull 264
+21:33:27 Shot outcome 0 motion True
+21:33:30 Physics {'version': 11, 'usable': 231, 'validation': 0, 'rounds': 37, 'pc': {'shots': 192, 'mean': 49.372408964617485, 'block': {'n': 12, 'mean': 60.183357687048904, 'within': 2, 'passed': False}, 'done': False}}
+21:33:50 ([438, 1258], 'solid', 7, [0.0, 0.0], {'target': [446, 1126], 'aim': [467, 1168], 'pocket': 0, 'base': 235, 'cost': 1.522, 'key': 'cut-short', 'offset': 35, 'pull': 270, 'prior': -1.0383305778747451, 'physics': {'version': 11, 'rolling': 4, 'nominal': [785, 812], 'hits': 36, 'pots': 36, 'scratches': 0, 'fouls': 0, 'position': 0.31, 'trials': 36}})
+21:33:52 Released shot 14 pull 270
+21:33:55 Shot outcome 1 motion True
+21:33:55 Physics {'version': 11, 'usable': 232, 'validation': 1, 'rounds': 37, 'pc': {'shots': 193, 'mean': 49.248683708059325, 'block': {'n': 13, 'mean': 57.5149020533446, 'within': 2, 'passed': False}, 'done': False}}
+21:33:57 ([814, 862], 'solid', 7, [0.0, 0.0], {'target': [545, 1375], 'aim': [561, 1331], 'pocket': 4, 'base': 326, 'cost': 1.807, 'key': 'straight-long', 'offset': 35, 'pull': 361, 'prior': -1.6817240854672078, 'physics': {'version': 11, 'rolling': 4, 'nominal': [507, 1314], 'hits': 36, 'pots': 15, 'scratches': 0, 'fouls': 0, 'position': 0.216, 'trials': 36}})
+21:33:59 Released shot 15 pull 361
+21:34:01 Shot outcome 0 motion True
+21:34:02 Physics {'version': 11, 'usable': 233, 'validation': 2, 'rounds': 37, 'pc': {'shots': 194, 'mean': 49.086822476993696, 'block': {'n': 14, 'mean': 54.68152368391484, 'within': 2, 'passed': False}, 'done': False}}
+21:34:03 ([327, 1269], 'solid', 6, [0.0, 0.0], {'target': [800, 2067], 'aim': [765, 2035], 'pocket': 5, 'base': 290, 'cost': 1.388, 'key': 'straight-long', 'offset': 35, 'pull': 325, 'prior': -1.2712881721442562, 'physics': {'version': 11, 'rolling': 4, 'nominal': [644, 2177], 'hits': 36, 'pots': 26, 'scratches': 0, 'fouls': 0, 'position': 0.182, 'trials': 36}})
+21:34:05 Released shot 16 pull 325
+21:34:08 Shot outcome 0 motion True
+21:34:08 Physics {'version': 11, 'usable': 234, 'validation': 3, 'rounds': 37, 'pc': {'shots': 195, 'mean': 49.12442719761604, 'block': {'n': 15, 'mean': 54.79740497154392, 'within': 2, 'passed': False}, 'done': False}}
+21:34:10 ([620, 2206], 'solid', 5, [0.0, 0.0], {'target': [272, 1911], 'aim': [274, 1958], 'pocket': 0, 'base': 439, 'cost': 3.051, 'key': 'cut-long', 'offset': 0, 'pull': 439, 'prior': -2.778570073926206, 'physics': {'version': 11, 'rolling': 4, 'nominal': [640, 1932], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.024, 'trials': 36}})
+21:34:11 Released shot 17 pull 439
+21:34:16 Shot outcome 0 motion True
+21:34:17 Physics {'version': 11, 'usable': 235, 'validation': 4, 'rounds': 37, 'pc': {'shots': 196, 'mean': 49.783489418777094, 'block': {'n': 16, 'mean': 62.516356069896396, 'within': 2, 'passed': False}, 'done': False}}
+21:35:01 Pool Quick Play join
+21:35:06 Pool Quick Play confirm
+21:35:14 Game 7 of calibration session
+21:35:14 Physics {'version': 11, 'usable': 235, 'validation': 4, 'rounds': 37, 'pc': {'shots': 196, 'mean': 49.783489418777094, 'block': {'n': 16, 'mean': 62.516356069896396, 'within': 2, 'passed': False}, 'done': False}}
+C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\AndroidEngine\scrcpy-server-v3.3.4: 1 file pushed, 0 skipped. 130.7 MB/s (90980 bytes in 0.001s)
+21:35:15 Waiting for Pool · Esc stops the player
+21:35:48 ([613, 744], 'solid', 14, [0.004, 0.0], {'target': [692, 1148], 'aim': [658, 1115], 'pocket': 3, 'base': 265, 'cost': 1.618, 'key': 'cut-long', 'offset': 0, 'pull': 265, 'prior': -1.3481864822733898, 'physics': {'version': 11, 'rolling': 4, 'nominal': [547, 1233], 'hits': 34, 'pots': 2, 'scratches': 0, 'fouls': 2, 'position': -0.312, 'trials': 36}})
+21:35:49 Released shot 1 pull 265
+21:35:54 Shot outcome 0 motion True
+21:35:55 Physics {'version': 11, 'usable': 236, 'validation': 5, 'rounds': 37, 'pc': {'shots': 197, 'mean': 50.31606407897325, 'block': {'n': 17, 'mean': 67.93896438798598, 'within': 2, 'passed': False}, 'done': False}}
+21:36:22 Pool Quick Play join
+21:36:27 Pool Quick Play confirm
+21:36:35 Game 8 of calibration session
+21:36:35 Physics {'version': 11, 'usable': 236, 'validation': 5, 'rounds': 37, 'pc': {'shots': 197, 'mean': 50.31606407897325, 'block': {'n': 17, 'mean': 67.93896438798598, 'within': 2, 'passed': False}, 'done': False}}
+C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\AndroidEngine\scrcpy-server-v3.3.4: 1 file pushed, 0 skipped. 146.4 MB/s (90980 bytes in 0.001s)
+21:36:36 Waiting for Pool · Esc stops the player
+21:36:41 ([365, 1153], 'open', 17, [0, 0], {'target': [268, 1020], 'aim': [274, 1067], 'pocket': 0, 'base': 206, 'cost': 1.154, 'key': 'cut-short', 'offset': 35, 'pull': 241, 'prior': -0.6645596745647695, 'physics': {'version': 11, 'rolling': 4, 'nominal': [441, 1176], 'hits': 36, 'pots': 21, 'scratches': 0, 'fouls': 0, 'position': 0.269, 'trials': 36}})
+21:36:42 ([365, 1153], 'open', 17, [0, 0], {'target': [268, 1020], 'aim': [274, 1067], 'pocket': 0, 'base': 206, 'cost': 1.154, 'key': 'cut-short', 'offset': 35, 'pull': 241, 'prior': -0.6422765804323082, 'physics': {'version': 11, 'rolling': 4, 'nominal': [441, 1176], 'hits': 36, 'pots': 21, 'scratches': 0, 'fouls': 0, 'position': 0.269, 'trials': 36}})
+21:36:43 ([365, 1153], 'open', 17, [0, 0], {'target': [399, 1039], 'aim': [420, 1081], 'pocket': 0, 'base': 260, 'cost': 2.117, 'key': 'cut-short', 'offset': 35, 'pull': 295, 'prior': -1.6176691754353913, 'physics': {'version': 11, 'rolling': 4, 'nominal': [613, 856], 'hits': 36, 'pots': 27, 'scratches': 0, 'fouls': 0, 'position': 0.324, 'trials': 36}})
+21:36:45 Released shot 1 pull 295
+21:36:49 Shot outcome None motion True
+21:36:50 Physics {'version': 11, 'usable': 236, 'validation': 5, 'rounds': 37, 'pc': {'shots': 197, 'mean': 50.31606407897325, 'block': {'n': 17, 'mean': 67.93896438798598, 'within': 2, 'passed': False}, 'done': False}}
+21:36:51 Moving guide off hidden cue
+21:36:53 ([993, 1285], 'solid', 16, [0.0, 0.0], {'target': [758, 1325], 'aim': [803, 1311], 'pocket': 2, 'base': 234, 'cost': 0.967, 'key': 'straight-short', 'offset': 0, 'pull': 234, 'prior': -0.4384355685273823, 'physics': {'version': 11, 'rolling': 4, 'nominal': [783, 1259], 'hits': 36, 'pots': 34, 'scratches': 0, 'fouls': 0, 'position': 0.307, 'trials': 36}})
+21:36:54 Released shot 2 pull 234
+21:36:57 Shot outcome 0 motion True
+21:37:00 Physics {'version': 11, 'usable': 237, 'validation': 0, 'rounds': 38, 'pc': {'shots': 198, 'mean': 50.161426583539566, 'block': {'n': 18, 'mean': 65.25890192104814, 'within': 2, 'passed': False}, 'done': False}}
+21:37:01 ([740, 1142], 'solid', 15, [0.0, 0.0], {'target': [713, 1635], 'aim': [692, 1593], 'pocket': 5, 'base': 302, 'cost': 1.807, 'key': 'straight-long', 'offset': 0, 'pull': 302, 'prior': -1.5616985146546614, 'physics': {'version': 11, 'rolling': 4, 'nominal': [338, 1847], 'hits': 36, 'pots': 19, 'scratches': 0, 'fouls': 0, 'position': -0.035, 'trials': 36}})
+21:37:02 Released shot 3 pull 302
+21:37:07 Shot outcome 0 motion True
+21:37:07 Physics {'version': 11, 'usable': 238, 'validation': 1, 'rounds': 38, 'pc': {'shots': 199, 'mean': 50.1644252435978, 'block': {'n': 19, 'mean': 64.49570497442075, 'within': 2, 'passed': False}, 'done': False}}
+21:37:24 ([631, 1497], 'solid', 14, [0.0, 0.0], {'target': [855, 2156], 'aim': [817, 2129], 'pocket': 5, 'base': 255, 'cost': 1.502, 'key': 'cut-long', 'offset': 0, 'pull': 255, 'prior': -1.2373921521928661, 'physics': {'version': 11, 'rolling': 4, 'nominal': [635, 2048], 'hits': 36, 'pots': 31, 'scratches': 0, 'fouls': 0, 'position': 0.32, 'trials': 36}})
+21:37:26 Released shot 4 pull 255
+21:37:29 Shot outcome 1 motion True
+21:37:33 Physics {'version': 11, 'usable': 239, 'validation': 2, 'rounds': 38, 'pc': {'shots': 200, 'mean': 50.00722235952585, 'block': {'n': 20, 'mean': 62.20711214716016, 'within': 2, 'passed': False}, 'done': False, 'decision': {'n': 20, 'active': 62.20711214716016, 'candidate': 62.20711214716016, 'potGain': 0, 'tracked': 20, 'loss': 1934.6931474942978, 'trialLoss': 1934.6931474942978, 'promote': False}}}
+21:37:34 ([656, 2010], 'solid', 13, [0.0, 0.0], {'target': [726, 2246], 'aim': [726, 2246], 'pocket': None, 'base': 235, 'cost': 6.205135456602596, 'key': 'contact', 'offset': -35, 'pull': 200, 'prior': -6.108897893519875, 'physics': {'version': 11, 'rolling': 4, 'nominal': [520, 1631], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.297, 'trials': 36}})
+21:37:34 Unconfirmed aim or contact. Trying another line.
+21:37:35 ([656, 2010], 'solid', 13, [0.0, 0.0], {'target': [630, 1039], 'aim': [630, 1039], 'pocket': None, 'base': 235, 'cost': 6.809456693646355, 'key': 'contact', 'offset': 35, 'pull': 270, 'prior': -6.7193652536271, 'physics': {'version': 11, 'rolling': 4, 'nominal': [623, 1102], 'hits': 17, 'pots': 0, 'scratches': 0, 'fouls': 20, 'position': -0.147, 'trials': 36}})
+21:37:36 Released shot 5 pull 270
+21:37:41 Shot outcome 0 motion True
+21:37:41 Physics {'version': 11, 'usable': 240, 'validation': 3, 'rounds': 38, 'pc': {'shots': 201, 'mean': 51.471271249725596, 'block': {'n': 1, 'mean': 344.2810492896755, 'within': 0, 'passed': False}, 'done': False}}
+21:38:10 ([330, 1204], 'solid', 12, [0.0, 0.0], {'target': [923, 748], 'aim': [880, 768], 'pocket': 1, 'base': 242, 'cost': 0.906, 'key': 'straight-short', 'offset': 0, 'pull': 242, 'prior': -0.39681186202757257, 'physics': {'version': 11, 'rolling': 4, 'nominal': [860, 763], 'hits': 36, 'pots': 24, 'scratches': 0, 'fouls': 0, 'position': 0.174, 'trials': 36}})
+21:38:11 Released shot 6 pull 242
+21:38:14 Shot outcome 0 motion True
+21:38:14 Physics {'version': 11, 'usable': 241, 'validation': 4, 'rounds': 38, 'pc': {'shots': 202, 'mean': 51.30442270022111, 'block': {'n': 2, 'mean': 181.0244567697473, 'within': 0, 'passed': False}, 'done': False}}
+21:38:16 ([846, 843], 'solid', 11, [0.0, 0.0], {'target': [975, 741], 'aim': [937, 769], 'pocket': 1, 'base': 162, 'cost': 0.212, 'key': 'straight-short', 'offset': 0, 'pull': 162, 'prior': 0.30041243557972547, 'physics': {'version': 11, 'rolling': 4, 'nominal': [936, 765], 'hits': 36, 'pots': 36, 'scratches': 0, 'fouls': 0, 'position': 0.144, 'trials': 36}})
+21:38:17 Unconfirmed aim or contact. Trying another line.
+21:38:17 ([846, 843], 'solid', 11, [0.0, 0.0], {'target': [849, 1282], 'aim': [817, 1248], 'pocket': 3, 'base': 243, 'cost': 1.659, 'key': 'cut-short', 'offset': 35, 'pull': 278, 'prior': -1.1510927227851246, 'physics': {'version': 11, 'rolling': 4, 'nominal': [640, 1613], 'hits': 36, 'pots': 1, 'scratches': 0, 'fouls': 0, 'position': -0.311, 'trials': 36}})
+21:38:19 Released shot 7 pull 278
+21:38:23 Shot outcome 0 motion True
+21:38:24 Physics {'version': 11, 'usable': 242, 'validation': 5, 'rounds': 38, 'pc': {'shots': 203, 'mean': 51.788607435725574, 'block': {'n': 3, 'mean': 170.54761251570756, 'within': 0, 'passed': False}, 'done': False}}
+21:39:03 ([725, 983], 'solid', 9, [0.0, 0.0], {'target': [824, 741], 'aim': [778, 751], 'pocket': 1, 'base': 232, 'cost': 2.074, 'key': 'cut-short', 'offset': 35, 'pull': 267, 'prior': -1.5983616799056073, 'physics': {'version': 11, 'rolling': 4, 'nominal': [647, 1714], 'hits': 36, 'pots': 5, 'scratches': 0, 'fouls': 0, 'position': -0.177, 'trials': 36}})
+21:39:04 ([725, 983], 'solid', 9, [0.0, 0.0], {'target': [824, 741], 'aim': [778, 751], 'pocket': 1, 'base': 232, 'cost': 2.074, 'key': 'cut-short', 'offset': 35, 'pull': 267, 'prior': -1.596987128436636, 'physics': {'version': 11, 'rolling': 4, 'nominal': [647, 1714], 'hits': 36, 'pots': 5, 'scratches': 0, 'fouls': 0, 'position': -0.177, 'trials': 36}})
+21:39:05 ([725, 983], 'solid', 9, [0.0, 0.0], {'target': [809, 1664], 'aim': [841, 1630], 'pocket': 4, 'base': 399, 'cost': 2.838, 'key': 'cut-long', 'offset': 0, 'pull': 399, 'prior': -2.5612731502318224, 'physics': {'version': 11, 'rolling': 4, 'nominal': [411, 2241], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.149, 'trials': 36}})
+21:39:06 Released shot 8 pull 399
+21:39:11 Shot outcome 0 motion True
+21:39:14 Physics {'version': 11, 'usable': 243, 'validation': 0, 'rounds': 39, 'pc': {'shots': 204, 'mean': 53.25049393372284, 'block': {'n': 4, 'mean': 215.4140726435721, 'within': 0, 'passed': False}, 'done': False}}
+21:39:15 Moving guide off hidden cue
+21:39:16 ([406, 2213], 'solid', 8, [0.0, 0.0], {'target': [860, 1820], 'aim': [853, 1866], 'pocket': 1, 'base': 404, 'cost': 2.772, 'key': 'cut-long', 'offset': 0, 'pull': 404, 'prior': -2.5120934600374296, 'physics': {'version': 11, 'rolling': 4, 'nominal': [311, 1927], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.098, 'trials': 36}})
+21:39:18 Released shot 9 pull 404
+21:39:23 Shot outcome 0 motion True
+21:39:23 Physics {'version': 11, 'usable': 244, 'validation': 1, 'rounds': 39, 'pc': {'shots': 205, 'mean': 53.62619869345276, 'block': {'n': 5, 'mean': 198.38525205052903, 'within': 0, 'passed': False}, 'done': False}}
+21:39:42 ([573, 1905], 'solid', 8, [0.013, 0.0], {'target': [267, 1804], 'aim': [267, 1804], 'pocket': None, 'base': 235, 'cost': 6.268531241716449, 'key': 'contact', 'offset': 35, 'pull': 270, 'prior': -6.174632853314712, 'physics': {'version': 11, 'rolling': 4, 'nominal': [991, 2078], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.162, 'trials': 36}})
+21:39:43 Unconfirmed aim or contact. Trying another line.
+21:39:44 ([573, 1905], 'solid', 8, [0.013, 0.0], {'target': [674, 1020], 'aim': [712, 1048], 'pocket': 0, 'base': 401, 'cost': 3.043, 'key': 'cut-long', 'offset': 35, 'pull': 436, 'prior': -2.9287916334962643, 'physics': {'version': 11, 'rolling': 4, 'nominal': [996, 764], 'hits': 35, 'pots': 4, 'scratches': 18, 'fouls': 19, 'position': -0.106, 'trials': 36}})
+21:39:45 Released shot 10 pull 436
+21:39:50 Shot outcome 0 motion True
+21:39:51 Physics {'version': 11, 'usable': 245, 'validation': 2, 'rounds': 39, 'pc': {'shots': 206, 'mean': 60.64743073863017, 'block': {'n': 6, 'mean': 415.32104337544087, 'within': 0, 'passed': False}, 'done': False}}
+21:40:44 Pool Quick Play join
+21:40:48 Pool Quick Play confirm
+21:40:56 Game 9 of calibration session
+21:40:56 Physics {'version': 11, 'usable': 245, 'validation': 2, 'rounds': 39, 'pc': {'shots': 206, 'mean': 60.64743073863017, 'block': {'n': 6, 'mean': 415.32104337544087, 'within': 0, 'passed': False}, 'done': False}}
+C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\AndroidEngine\scrcpy-server-v3.3.4: 1 file pushed, 0 skipped. 158.9 MB/s (90980 bytes in 0.001s)
+21:40:57 Waiting for Pool · Esc stops the player
+21:40:57 ([625, 1903], 'open', 17, [0, 0], {'target': [630, 1103], 'aim': [630, 1103], 'pocket': None, 'base': 535, 'cost': 0, 'key': 'break', 'offset': 0, 'pull': 535, 'prior': 0.2591664233335475, 'physics': {'version': 11, 'rolling': 4, 'nominal': [673, 1189], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': 0, 'trials': 36}})
+21:40:59 Released shot 1 pull 535
+21:41:04 Shot outcome None motion True
+21:41:04 Physics {'version': 11, 'usable': 245, 'validation': 2, 'rounds': 39, 'pc': {'shots': 206, 'mean': 60.64743073863017, 'block': {'n': 6, 'mean': 415.32104337544087, 'within': 0, 'passed': False}, 'done': False}}
+21:42:08 ([952, 1019], 'solid', 12, [0.0, 0.0], {'target': [736, 1027], 'aim': [775, 1053], 'pocket': 0, 'base': 266, 'cost': 1.721, 'key': 'cut-short', 'offset': 35, 'pull': 301, 'prior': -1.2586209420437313, 'physics': {'version': 11, 'rolling': 4, 'nominal': [325, 1886], 'hits': 36, 'pots': 20, 'scratches': 0, 'fouls': 0, 'position': 0.026, 'trials': 36}})
+21:42:09 Released shot 2 pull 301
+21:42:12 Shot outcome 1 motion True
+21:42:13 Physics {'version': 11, 'usable': 246, 'validation': 3, 'rounds': 39, 'pc': {'shots': 207, 'mean': 60.478586780036025, 'block': {'n': 7, 'mean': 359.66042736604123, 'within': 0, 'passed': False}, 'done': False}}
+21:42:15 ([348, 1753], 'solid', 11, [0.0, 0.0], {'target': [730, 745], 'aim': [684, 752], 'pocket': 1, 'base': 353, 'cost': 2.858, 'key': 'cut-long', 'offset': 35, 'pull': 388, 'prior': -2.7538708391346014, 'physics': {'version': 11, 'rolling': 4, 'nominal': [279, 1476], 'hits': 36, 'pots': 3, 'scratches': 0, 'fouls': 4, 'position': -0.197, 'trials': 36}})
+21:42:16 Released shot 3 pull 388
+21:42:21 Shot outcome 0 motion True
+21:42:22 Physics {'version': 11, 'usable': 247, 'validation': 4, 'rounds': 39, 'pc': {'shots': 208, 'mean': 60.443240168153515, 'block': {'n': 8, 'mean': 321.34368538384535, 'within': 0, 'passed': False}, 'done': False}}
+21:42:48 ([917, 774], 'solid', 10, [0.0, 0.0], {'target': [883, 1743], 'aim': [870, 1698], 'pocket': 5, 'base': 328, 'cost': 1.76, 'key': 'straight-long', 'offset': 0, 'pull': 328, 'prior': -1.5266648593739374, 'physics': {'version': 11, 'rolling': 4, 'nominal': [652, 1773], 'hits': 36, 'pots': 13, 'scratches': 0, 'fouls': 0, 'position': -0.094, 'trials': 36}})
+21:42:49 Released shot 4 pull 328
+21:42:54 Shot outcome 0 motion True
+21:42:54 Physics {'version': 11, 'usable': 248, 'validation': 5, 'rounds': 39, 'pc': {'shots': 209, 'mean': 60.25809012063137, 'block': {'n': 9, 'mean': 288.0551514785319, 'within': 0, 'passed': False}, 'done': False}}
+21:43:37 ([463, 1560], 'solid', 7, [0.0, 0.0], {'target': [393, 1151], 'aim': [393, 1151], 'pocket': None, 'base': 235, 'cost': 6.345789153804582, 'key': 'contact', 'offset': -35, 'pull': 200, 'prior': -6.252770687137348, 'physics': {'version': 11, 'rolling': 4, 'nominal': [401, 1197], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.197, 'trials': 36}})
+21:43:38 Released shot 5 pull 200
+21:43:42 Shot outcome 0 motion True
+21:43:45 Physics {'version': 11, 'usable': 249, 'validation': 0, 'rounds': 40, 'pc': {'shots': 210, 'mean': 59.99465159817688, 'block': {'n': 10, 'mean': 259.7432363711974, 'within': 1, 'passed': False}, 'done': False}}
+21:44:16 ([631, 1492], 'solid', 7, [0.0, 0.0], {'target': [424, 777], 'aim': [468, 795], 'pocket': 0, 'base': 274, 'cost': 2.098, 'key': 'cut-long', 'offset': 0, 'pull': 274, 'prior': -1.8327422915380276, 'physics': {'version': 11, 'rolling': 4, 'nominal': [405, 743], 'hits': 36, 'pots': 17, 'scratches': 0, 'fouls': 0, 'position': 0.045, 'trials': 36}})
+21:44:18 ([631, 1492], 'solid', 7, [0.0, 0.0], {'target': [424, 777], 'aim': [468, 795], 'pocket': 0, 'base': 274, 'cost': 2.098, 'key': 'cut-long', 'offset': 0, 'pull': 274, 'prior': -1.8450031218010603, 'physics': {'version': 11, 'rolling': 4, 'nominal': [405, 743], 'hits': 36, 'pots': 17, 'scratches': 0, 'fouls': 0, 'position': 0.045, 'trials': 36}})
+21:44:21 ([631, 1492], 'solid', 7, [0.0, 0.0], {'target': [424, 777], 'aim': [468, 795], 'pocket': 0, 'base': 274, 'cost': 2.098, 'key': 'cut-long', 'offset': 0, 'pull': 274, 'prior': -1.8353023513064761, 'physics': {'version': 11, 'rolling': 4, 'nominal': [405, 743], 'hits': 36, 'pots': 17, 'scratches': 0, 'fouls': 0, 'position': 0.045, 'trials': 36}})
+21:44:24 ([631, 1492], 'solid', 7, [0.0, 0.0], {'target': [424, 777], 'aim': [468, 795], 'pocket': 0, 'base': 274, 'cost': 2.098, 'key': 'cut-long', 'offset': 0, 'pull': 274, 'prior': -1.8466918623327662, 'physics': {'version': 11, 'rolling': 4, 'nominal': [405, 743], 'hits': 36, 'pots': 17, 'scratches': 0, 'fouls': 0, 'position': 0.045, 'trials': 36}})
+21:44:27 ([631, 1492], 'solid', 7, [0.0, 0.0], {'target': [424, 777], 'aim': [468, 795], 'pocket': 0, 'base': 274, 'cost': 2.098, 'key': 'cut-long', 'offset': 0, 'pull': 274, 'prior': -1.8411681054550104, 'physics': {'version': 11, 'rolling': 4, 'nominal': [405, 743], 'hits': 36, 'pots': 17, 'scratches': 0, 'fouls': 0, 'position': 0.045, 'trials': 36}})
+21:44:30 ([631, 1492], 'solid', 7, [0.0, 0.0], {'target': [424, 777], 'aim': [468, 795], 'pocket': 0, 'base': 274, 'cost': 2.098, 'key': 'cut-long', 'offset': 0, 'pull': 274, 'prior': -1.8445188576152798, 'physics': {'version': 11, 'rolling': 4, 'nominal': [405, 743], 'hits': 36, 'pots': 17, 'scratches': 0, 'fouls': 0, 'position': 0.045, 'trials': 36}})
+21:44:33 ([631, 1492], 'solid', 7, [0.0, 0.0], {'target': [424, 777], 'aim': [468, 795], 'pocket': 0, 'base': 274, 'cost': 2.098, 'key': 'cut-long', 'offset': 0, 'pull': 274, 'prior': -1.8363560893108033, 'physics': {'version': 11, 'rolling': 4, 'nominal': [405, 743], 'hits': 36, 'pots': 17, 'scratches': 0, 'fouls': 0, 'position': 0.045, 'trials': 36}})
+21:44:36 ([631, 1492], 'solid', 7, [0.0, 0.0], {'target': [424, 777], 'aim': [468, 795], 'pocket': 0, 'base': 274, 'cost': 2.098, 'key': 'cut-long', 'offset': 0, 'pull': 274, 'prior': -1.8509290169980805, 'physics': {'version': 11, 'rolling': 4, 'nominal': [405, 743], 'hits': 36, 'pots': 17, 'scratches': 0, 'fouls': 0, 'position': 0.045, 'trials': 36}})
+21:44:39 ([631, 1492], 'solid', 7, [0.0, 0.0], {'target': [424, 777], 'aim': [468, 795], 'pocket': 0, 'base': 274, 'cost': 2.098, 'key': 'cut-long', 'offset': 0, 'pull': 274, 'prior': -1.8544165274421172, 'physics': {'version': 11, 'rolling': 4, 'nominal': [405, 743], 'hits': 36, 'pots': 17, 'scratches': 0, 'fouls': 0, 'position': 0.045, 'trials': 36}})
+21:44:40 ([631, 1492], 'solid', 7, [0.0, 0.0], {'target': [424, 777], 'aim': [468, 795], 'pocket': 0, 'base': 274, 'cost': 2.098, 'key': 'cut-long', 'offset': 0, 'pull': 274, 'prior': -1.8388113970844806, 'physics': {'version': 11, 'rolling': 4, 'nominal': [405, 743], 'hits': 36, 'pots': 17, 'scratches': 0, 'fouls': 0, 'position': 0.045, 'trials': 36}})
+21:44:42 Released shot 6 pull 274
+21:44:47 Shot outcome 0 motion True
+21:44:47 Physics {'version': 11, 'usable': 250, 'validation': 1, 'rounds': 40, 'pc': {'shots': 211, 'mean': 59.82892486148179, 'block': {'n': 11, 'mean': 238.40533398795344, 'within': 1, 'passed': False}, 'done': False}}
+21:45:18 ([629, 1493], 'solid', 7, [0.0, 0.0], {'target': [378, 794], 'aim': [418, 819], 'pocket': 0, 'base': 256, 'cost': 1.535, 'key': 'cut-long', 'offset': -35, 'pull': 221, 'prior': -1.3592598572617487, 'physics': {'version': 11, 'rolling': 4, 'nominal': [402, 929], 'hits': 36, 'pots': 28, 'scratches': 0, 'fouls': 0, 'position': 0.282, 'trials': 36}})
+21:45:20 Released shot 7 pull 221
+21:45:23 Shot outcome 0 motion True
+21:45:23 Physics {'version': 11, 'usable': 251, 'validation': 2, 'rounds': 40, 'pc': {'shots': 212, 'mean': 59.67146878306013, 'block': {'n': 12, 'mean': 220.74224250863145, 'within': 1, 'passed': False}, 'done': False}}
+21:45:25 ([526, 874], 'solid', 6, [0.0, 0.0], {'target': [483, 741], 'aim': [483, 741], 'pocket': None, 'base': 235, 'cost': 6.116481996701445, 'key': 'contact', 'offset': -35, 'pull': 200, 'prior': -6.026959600888958, 'physics': {'version': 11, 'rolling': 4, 'nominal': [716, 1306], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.167, 'trials': 36}})
+21:45:26 Unconfirmed aim or contact. Trying another line.
+21:45:26 ([526, 874], 'solid', 6, [0.0, 0.0], {'target': [335, 978], 'aim': [335, 978], 'pocket': None, 'base': 235, 'cost': 6.18123227882717, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -6.0699044104647255, 'physics': {'version': 11, 'rolling': 4, 'nominal': [374, 957], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.182, 'trials': 36}})
+21:45:28 Released shot 8 pull 235
+21:45:31 Shot outcome 0 motion True
+21:45:32 Physics {'version': 11, 'usable': 252, 'validation': 3, 'rounds': 40, 'pc': {'shots': 213, 'mean': 59.41067931354222, 'block': {'n': 13, 'mean': 204.07924783687096, 'within': 2, 'passed': False}, 'done': False}}
+21:45:56 Pool Quick Play join
+21:46:00 Pool Quick Play confirm
+21:46:08 Game 10 of calibration session
+21:46:08 Physics {'version': 11, 'usable': 252, 'validation': 3, 'rounds': 40, 'pc': {'shots': 213, 'mean': 59.41067931354222, 'block': {'n': 13, 'mean': 204.07924783687096, 'within': 2, 'passed': False}, 'done': False}}
+C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\AndroidEngine\scrcpy-server-v3.3.4: 1 file pushed, 0 skipped. 112.1 MB/s (90980 bytes in 0.001s)
+21:46:09 Waiting for Pool · Esc stops the player
+21:46:19 ([747, 1143], 'open', 17, [0, 0], {'target': [333, 913], 'aim': [354, 955], 'pocket': 0, 'base': 231, 'cost': 1.312, 'key': 'cut-short', 'offset': -35, 'pull': 196, 'prior': -1.038224273052698, 'physics': {'version': 11, 'rolling': 4, 'nominal': [489, 1063], 'hits': 36, 'pots': 27, 'scratches': 0, 'fouls': 0, 'position': 0.396, 'trials': 36}})
+21:46:20 Released shot 1 pull 196
+21:46:25 Shot outcome None motion True
+21:46:25 Physics {'version': 11, 'usable': 252, 'validation': 3, 'rounds': 40, 'pc': {'shots': 213, 'mean': 59.41067931354222, 'block': {'n': 13, 'mean': 204.07924783687096, 'within': 2, 'passed': False}, 'done': False}}
+21:46:47 ([631, 1493], 'solid', 16, [0.0, 0.0], {'target': [267, 1496], 'aim': [314, 1499], 'pocket': 2, 'base': 184, 'cost': 0.385, 'key': 'straight-short', 'offset': 0, 'pull': 184, 'prior': 0.13265926463563862, 'physics': {'version': 11, 'rolling': 4, 'nominal': [312, 1508], 'hits': 36, 'pots': 36, 'scratches': 0, 'fouls': 0, 'position': 0.328, 'trials': 36}})
+21:46:47 Unconfirmed aim or contact. Trying another line.
+21:46:48 ([631, 1493], 'solid', 16, [0.0, 0.0], {'target': [267, 1496], 'aim': [267, 1496], 'pocket': None, 'base': 235, 'cost': 6.303343635356193, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -6.210848612185944, 'physics': {'version': 11, 'rolling': 4, 'nominal': [313, 1496], 'hits': 36, 'pots': 36, 'scratches': 0, 'fouls': 0, 'position': 0.374, 'trials': 36}})
+21:46:49 Unconfirmed aim or contact. Trying another line.
+21:46:49 ([631, 1493], 'solid', 16, [0.0, 0.0], {'target': [782, 1626], 'aim': [765, 1582], 'pocket': 5, 'base': 266, 'cost': 1.577, 'key': 'cut-long', 'offset': 35, 'pull': 301, 'prior': -1.4788103254995244, 'physics': {'version': 11, 'rolling': 4, 'nominal': [999, 1509], 'hits': 36, 'pots': 32, 'scratches': 27, 'fouls': 27, 'position': 0.193, 'trials': 36}})
+21:46:51 Released shot 2 pull 301
+21:46:54 Shot outcome None motion True
+21:46:55 Physics {'version': 11, 'usable': 252, 'validation': 3, 'rounds': 40, 'pc': {'shots': 213, 'mean': 59.41067931354222, 'block': {'n': 13, 'mean': 204.07924783687096, 'within': 2, 'passed': False}, 'done': False}}
+21:47:37 ([741, 1780], 'solid', 13, [0.0, 0.0], {'target': [590, 2246], 'aim': [590, 2246], 'pocket': None, 'base': 235, 'cost': 6.408211716582898, 'key': 'contact', 'offset': -35, 'pull': 200, 'prior': -6.315693618433035, 'physics': {'version': 11, 'rolling': 4, 'nominal': [768, 1765], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.271, 'trials': 36}})
+21:47:38 Unconfirmed aim or contact. Trying another line.
+21:47:39 ([741, 1780], 'solid', 13, [0.0, 0.0], {'target': [461, 1381], 'aim': [461, 1381], 'pocket': None, 'base': 235, 'cost': 6.406202775032919, 'key': 'contact', 'offset': -35, 'pull': 200, 'prior': -6.314384534249304, 'physics': {'version': 11, 'rolling': 4, 'nominal': [487, 1418], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.306, 'trials': 36}})
+21:47:40 Released shot 3 pull 200
+21:47:44 Shot outcome 0 motion True
+21:47:44 Physics {'version': 11, 'usable': 253, 'validation': 4, 'rounds': 40, 'pc': {'shots': 214, 'mean': 59.17917531979387, 'block': {'n': 14, 'mean': 190.20707475219416, 'within': 3, 'passed': False}, 'done': False}}
+21:48:55 No verified Quick Play. Open Pool > Games.
+Pool controller stopped.
+Pool controller started. PID 31064 - Esc stops play.
+21:49:19 Pool Quick Play join
+21:49:24 Pool Quick Play confirm
+21:49:31 Game 1 of calibration session
+21:49:31 Physics {'version': 11, 'usable': 253, 'validation': 4, 'rounds': 40, 'pc': {'shots': 214, 'mean': 59.17917531979387, 'block': {'n': 14, 'mean': 190.20707475219416, 'within': 3, 'passed': False}, 'done': False}}
+C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\AndroidEngine\scrcpy-server-v3.3.4: 1 file pushed, 0 skipped. 157.0 MB/s (90980 bytes in 0.001s)
+21:49:32 Waiting for Pool · Esc stops the player
+21:49:40 ([626, 1905], 'open', 17, [0, 0], {'target': [630, 1103], 'aim': [630, 1103], 'pocket': None, 'base': 535, 'cost': 0, 'key': 'break', 'offset': 0, 'pull': 535, 'prior': 0.2626575883216955, 'physics': {'version': 11, 'rolling': 4, 'nominal': [606, 1200], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': 0, 'trials': 36}})
+21:49:41 Released shot 1 pull 535
+21:49:46 Shot outcome None motion True
+21:49:47 Physics {'version': 11, 'usable': 253, 'validation': 4, 'rounds': 40, 'pc': {'shots': 214, 'mean': 59.17917531979387, 'block': {'n': 14, 'mean': 190.20707475219416, 'within': 3, 'passed': False}, 'done': False}}
+21:50:04 ([562, 896], 'open', 17, [0, 0], {'target': [358, 857], 'aim': [388, 893], 'pocket': 0, 'base': 200, 'cost': 1.396, 'key': 'cut-short', 'offset': 35, 'pull': 235, 'prior': -0.9198909071040158, 'physics': {'version': 11, 'rolling': 4, 'nominal': [472, 979], 'hits': 36, 'pots': 36, 'scratches': 0, 'fouls': 0, 'position': 0.277, 'trials': 36}})
+21:50:05 Released shot 2 pull 235
+adb.exe: error: device 'eb582795' not found
+Diagnostic log: C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Pool\pool-errors.log
+21:50:08 USB video closed
+Pool stopped: ValueError Command failed: adb. Check the connection and configuration.
+Diagnostic log: C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Pool\pool-errors.log
+Pool controller started. PID 4440 - Esc stops play.
+21:50:57 Game 1 of calibration session
+21:50:57 Physics {'version': 11, 'usable': 253, 'validation': 4, 'rounds': 40, 'pc': {'shots': 214, 'mean': 59.17917531979387, 'block': {'n': 14, 'mean': 190.20707475219416, 'within': 3, 'passed': False}, 'done': False}}
+C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\AndroidEngine\scrcpy-server-v3.3.4: 1 file pushed, 0 skipped. 169.0 MB/s (90980 bytes in 0.001s)
+21:50:58 Waiting for Pool · Esc stops the player
+21:51:52 ([772, 1071], 'stripe', 12, [0.829, 0.0], {'target': [536, 946], 'aim': [573, 976], 'pocket': 0, 'base': 217, 'cost': 0.807, 'key': 'straight-short', 'offset': 0, 'pull': 217, 'prior': -0.291291101474407, 'physics': {'version': 11, 'rolling': 4, 'nominal': [502, 1054], 'hits': 36, 'pots': 24, 'scratches': 0, 'fouls': 0, 'position': 0.328, 'trials': 36}})
+21:51:53 Released shot 1 pull 217
+21:51:56 Shot outcome 1 motion True
+21:51:57 Physics {'version': 11, 'usable': 254, 'validation': 5, 'rounds': 40, 'pc': {'shots': 215, 'mean': 58.92984905813638, 'block': {'n': 15, 'mean': 177.89820503961013, 'within': 4, 'passed': False}, 'done': False}}
+21:51:58 ([491, 1078], 'stripe', 12, [0.846, 0.0], {'target': [664, 857], 'aim': [621, 876], 'pocket': 1, 'base': 229, 'cost': 1.218, 'key': 'straight-short', 'offset': 35, 'pull': 264, 'prior': -0.744783024838482, 'physics': {'version': 11, 'rolling': 4, 'nominal': [489, 1043], 'hits': 36, 'pots': 30, 'scratches': 0, 'fouls': 0, 'position': 0.487, 'trials': 36}})
+21:51:59 Released shot 2 pull 264
+21:52:03 Shot outcome 1 motion True
+21:52:06 Physics {'version': 11, 'usable': 255, 'validation': 0, 'rounds': 41, 'pc': {'shots': 216, 'mean': 58.72663985816163, 'block': {'n': 16, 'mean': 167.71935859110897, 'within': 4, 'passed': False}, 'done': False}}
+21:52:06 ([526, 1126], 'stripe', 11, [0.878, 0.0], {'target': [916, 1350], 'aim': [884, 1316], 'pocket': 3, 'base': 214, 'cost': 0.785, 'key': 'straight-short', 'offset': 0, 'pull': 214, 'prior': -0.28074672895048386, 'physics': {'version': 11, 'rolling': 4, 'nominal': [986, 1215], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.184, 'trials': 36}})
+21:52:08 Released shot 3 pull 214
+21:52:12 Shot outcome 0 motion True
+21:52:13 Physics {'version': 11, 'usable': 256, 'validation': 1, 'rounds': 41, 'pc': {'shots': 217, 'mean': 58.52195945456948, 'block': {'n': 17, 'mean': 158.69533704331815, 'within': 4, 'passed': False}, 'done': False}}
+21:52:31 ([800, 841], 'stripe', 11, [0.865, 0.0], {'target': [910, 1746], 'aim': [899, 1700], 'pocket': 5, 'base': 315, 'cost': 1.567, 'key': 'straight-long', 'offset': 0, 'pull': 315, 'prior': -1.336048989747039, 'physics': {'version': 11, 'rolling': 4, 'nominal': [869, 1711], 'hits': 36, 'pots': 16, 'scratches': 0, 'fouls': 0, 'position': 0.15, 'trials': 36}})
+21:52:33 Released shot 4 pull 315
+21:52:38 Shot outcome 0 motion True
+21:52:38 Physics {'version': 11, 'usable': 257, 'validation': 2, 'rounds': 41, 'pc': {'shots': 218, 'mean': 58.291443549386464, 'block': {'n': 18, 'mean': 150.33834565894887, 'within': 5, 'passed': False}, 'done': False}}
+21:53:53 Pool Quick Play join
+21:53:58 Pool Quick Play confirm
+21:54:05 Game 2 of calibration session
+21:54:06 Physics {'version': 11, 'usable': 257, 'validation': 2, 'rounds': 41, 'pc': {'shots': 218, 'mean': 58.291443549386464, 'block': {'n': 18, 'mean': 150.33834565894887, 'within': 5, 'passed': False}, 'done': False}}
+C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\AndroidEngine\scrcpy-server-v3.3.4: 1 file pushed, 0 skipped. 147.1 MB/s (90980 bytes in 0.001s)
+21:54:06 Waiting for Pool · Esc stops the player
+21:54:13 ([821, 1147], 'open', 17, [0, 0], {'target': [773, 1498], 'aim': [800, 1459], 'pocket': 4, 'base': 317, 'cost': 1.943, 'key': 'straight-long', 'offset': 0, 'pull': 317, 'prior': -1.7197551826022466, 'physics': {'version': 11, 'rolling': 4, 'nominal': [811, 1706], 'hits': 36, 'pots': 12, 'scratches': 0, 'fouls': 0, 'position': 0.231, 'trials': 36}})
+21:54:14 Released shot 1 pull 317
+21:54:19 Shot outcome None motion True
+21:54:19 Physics {'version': 11, 'usable': 257, 'validation': 2, 'rounds': 41, 'pc': {'shots': 218, 'mean': 58.291443549386464, 'block': {'n': 18, 'mean': 150.33834565894887, 'within': 5, 'passed': False}, 'done': False}}
+21:54:21 ([804, 1758], 'solid', 16, [0.0, 0.0], {'target': [326, 2106], 'aim': [349, 2065], 'pocket': 4, 'base': 235, 'cost': 1.074, 'key': 'straight-short', 'offset': 0, 'pull': 235, 'prior': -0.5606877664010076, 'physics': {'version': 11, 'rolling': 4, 'nominal': [363, 1980], 'hits': 36, 'pots': 26, 'scratches': 0, 'fouls': 0, 'position': 0.113, 'trials': 36}})
+21:55:26 ([631, 1494], 'solid', 16, [0.0, 0.0], {'target': [539, 1163], 'aim': [565, 1202], 'pocket': 0, 'base': 251, 'cost': 1.206, 'key': 'straight-long', 'offset': 0, 'pull': 251, 'prior': -0.9615696720065635, 'physics': {'version': 11, 'rolling': 4, 'nominal': [658, 1212], 'hits': 36, 'pots': 20, 'scratches': 0, 'fouls': 0, 'position': 0.033, 'trials': 36}})
+21:55:28 Released shot 2 pull 251
+21:55:32 Shot outcome 0 motion True
+21:55:33 Physics {'version': 11, 'usable': 258, 'validation': 3, 'rounds': 41, 'pc': {'shots': 219, 'mean': 58.04520370191093, 'block': {'n': 19, 'mean': 142.65553362175396, 'within': 6, 'passed': False}, 'done': False}}
+21:56:04 ([631, 1492], 'solid', 16, [0.0, 0.0], {'target': [324, 2104], 'aim': [347, 2063], 'pocket': 4, 'base': 243, 'cost': 0.878, 'key': 'straight-short', 'offset': 0, 'pull': 243, 'prior': -0.36784147764216635, 'physics': {'version': 11, 'rolling': 4, 'nominal': [350, 2066], 'hits': 36, 'pots': 20, 'scratches': 0, 'fouls': 0, 'position': 0.083, 'trials': 36}})
+21:56:05 Released shot 3 pull 243
+21:56:09 Shot outcome 1 motion True
+21:56:12 Physics {'version': 11, 'usable': 259, 'validation': 4, 'rounds': 41, 'pc': {'shots': 220, 'mean': 57.92752517560151, 'block': {'n': 20, 'mean': 137.1305533363582, 'within': 6, 'passed': False}, 'done': False, 'decision': {'n': 20, 'active': 137.1305533363582, 'candidate': 129.0160228355163, 'potGain': -1, 'tracked': 20, 'loss': 4144.820822713424, 'trialLoss': 4586.408738589513, 'promote': False}}}
+21:56:13 ([316, 2052], 'solid', 15, [0.0, 0.0], {'target': [267, 2150], 'aim': [281, 2105], 'pocket': 4, 'base': 164, 'cost': 0.353, 'key': 'straight-short', 'offset': 0, 'pull': 164, 'prior': 0.1668692122172637, 'physics': {'version': 11, 'rolling': 4, 'nominal': [304, 2063], 'hits': 36, 'pots': 10, 'scratches': 0, 'fouls': 0, 'position': -0.163, 'trials': 36}})
+21:56:14 Unconfirmed aim or contact. Trying another line.
+21:56:14 ([316, 2052], 'solid', 15, [0.0, 0.0], {'target': [267, 2150], 'aim': [267, 2150], 'pocket': None, 'base': 235, 'cost': 6.091306109081241, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -5.987055292545974, 'physics': {'version': 11, 'rolling': 4, 'nominal': [287, 2109], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.177, 'trials': 36}})
+21:56:15 ([316, 2052], 'solid', 15, [0.0, 0.0], {'target': [362, 1193], 'aim': [374, 1238], 'pocket': 0, 'base': 308, 'cost': 1.608, 'key': 'straight-long', 'offset': 0, 'pull': 308, 'prior': -1.3670186597210794, 'physics': {'version': 11, 'rolling': 4, 'nominal': [580, 1145], 'hits': 12, 'pots': 0, 'scratches': 0, 'fouls': 24, 'position': -0.05, 'trials': 36}})
+21:56:16 Unconfirmed aim or contact. Trying another line.
+21:56:16 ([316, 2052], 'solid', 15, [0.0, 0.0], {'target': [523, 886], 'aim': [523, 886], 'pocket': None, 'base': 235, 'cost': 6.98685984876836, 'key': 'contact', 'offset': 35, 'pull': 270, 'prior': -6.888763299114946, 'physics': {'version': 11, 'rolling': 4, 'nominal': [468, 1013], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 8, 'position': -0.058, 'trials': 36}})
+21:56:18 Released shot 4 pull 270
+21:56:22 Shot outcome 0 motion True
+21:56:23 Physics {'version': 11, 'usable': 260, 'validation': 5, 'rounds': 41, 'pc': {'shots': 221, 'mean': 57.67977695891022, 'block': {'n': 1, 'mean': 3.175169286825462, 'within': 1, 'passed': False}, 'done': False}}
+21:56:45 Pool Quick Play join
+21:56:49 Pool Quick Play confirm
+21:56:56 Game 3 of calibration session
+21:56:57 Physics {'version': 11, 'usable': 260, 'validation': 5, 'rounds': 41, 'pc': {'shots': 221, 'mean': 57.67977695891022, 'block': {'n': 1, 'mean': 3.175169286825462, 'within': 1, 'passed': False}, 'done': False}}
+C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\AndroidEngine\scrcpy-server-v3.3.4: 1 file pushed, 0 skipped. 142.9 MB/s (90980 bytes in 0.001s)
+21:56:57 Waiting for Pool · Esc stops the player
+21:57:08 ([626, 1904], 'open', 17, [0, 0], {'target': [630, 1103], 'aim': [630, 1103], 'pocket': None, 'base': 535, 'cost': 0, 'key': 'break', 'offset': 0, 'pull': 535, 'prior': 0.26273524072243454, 'physics': {'version': 11, 'rolling': 4, 'nominal': [611, 1170], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': 0, 'trials': 36}})
+21:57:09 Released shot 1 pull 535
+21:57:14 Shot outcome None motion True
+21:57:15 Physics {'version': 11, 'usable': 260, 'validation': 5, 'rounds': 41, 'pc': {'shots': 221, 'mean': 57.67977695891022, 'block': {'n': 1, 'mean': 3.175169286825462, 'within': 1, 'passed': False}, 'done': False}}
+21:58:12 ([402, 1450], 'solid', 13, [0.004, 0.0], {'target': [774, 2006], 'aim': [742, 1972], 'pocket': 5, 'base': 264, 'cost': 1.137, 'key': 'straight-long', 'offset': 0, 'pull': 264, 'prior': -0.9033690443408002, 'physics': {'version': 11, 'rolling': 4, 'nominal': [705, 2010], 'hits': 36, 'pots': 29, 'scratches': 0, 'fouls': 0, 'position': 0.314, 'trials': 36}})
+21:58:14 Released shot 2 pull 264
+21:58:17 Shot outcome 0 motion True
+21:58:20 Physics {'version': 11, 'usable': 261, 'validation': 0, 'rounds': 42, 'pc': {'shots': 222, 'mean': 57.53235863769881, 'block': {'n': 2, 'mean': 14.064039468402074, 'within': 1, 'passed': False}, 'done': False}}
+21:58:21 ([663, 2053], 'solid', 12, [0.0, 0.0], {'target': [408, 1549], 'aim': [453, 1562], 'pocket': 2, 'base': 245, 'cost': 1.76, 'key': 'cut-short', 'offset': 35, 'pull': 280, 'prior': -1.266804845405341, 'physics': {'version': 11, 'rolling': 4, 'nominal': [809, 911], 'hits': 36, 'pots': 24, 'scratches': 0, 'fouls': 0, 'position': 0.173, 'trials': 36}})
+21:58:22 Released shot 3 pull 280
+21:58:27 Shot outcome 1 motion True
+21:58:27 Physics {'version': 11, 'usable': 262, 'validation': 1, 'rounds': 42, 'pc': {'shots': 223, 'mean': 57.392798384548556, 'block': {'n': 3, 'mean': 18.1795003739982, 'within': 1, 'passed': False}, 'done': False}}
+21:58:28 ([677, 970], 'solid', 11, [0.0, 0.0], {'target': [514, 1142], 'aim': [526, 1096], 'pocket': 4, 'base': 344, 'cost': 2.252, 'key': 'cut-long', 'offset': 0, 'pull': 344, 'prior': -2.0178567163224117, 'physics': {'version': 11, 'rolling': 4, 'nominal': [444, 1143], 'hits': 36, 'pots': 18, 'scratches': 0, 'fouls': 0, 'position': 0.248, 'trials': 36}})
+21:58:30 Released shot 4 pull 344
+21:58:35 Shot outcome 0 motion True
+21:58:35 Physics {'version': 11, 'usable': 263, 'validation': 2, 'rounds': 42, 'pc': {'shots': 224, 'mean': 57.82673074454349, 'block': {'n': 4, 'mean': 52.283037036352184, 'within': 1, 'passed': False}, 'done': False}}
+21:59:06 ([631, 1494], 'solid', 9, [0.0, 0.0], {'target': [416, 1691], 'aim': [430, 1646], 'pocket': 4, 'base': 264, 'cost': 1.547, 'key': 'cut-long', 'offset': 0, 'pull': 264, 'prior': -1.3114370130244681, 'physics': {'version': 11, 'rolling': 4, 'nominal': [287, 1672], 'hits': 36, 'pots': 36, 'scratches': 0, 'fouls': 0, 'position': 0.357, 'trials': 36}})
+21:59:07 Released shot 5 pull 264
+21:59:12 Shot outcome 0 motion True
+21:59:12 Physics {'version': 11, 'usable': 264, 'validation': 3, 'rounds': 42, 'pc': {'shots': 225, 'mean': 57.77137501997634, 'block': {'n': 5, 'mean': 50.90076817246881, 'within': 1, 'passed': False}, 'done': False}}
+21:59:40 ([901, 765], 'solid', 8, [0.0, 0], {'target': [916, 969], 'aim': [912, 922], 'pocket': 5, 'base': 323, 'cost': 1.887, 'key': 'straight-long', 'offset': 35, 'pull': 358, 'prior': -1.7845788891760452, 'physics': {'version': 11, 'rolling': 4, 'nominal': [911, 924], 'hits': 36, 'pots': 19, 'scratches': 0, 'fouls': 0, 'position': 0.319, 'trials': 36}})
+21:59:42 Released shot 6 pull 358
+21:59:46 Shot outcome 0 motion True
+21:59:47 Physics {'version': 11, 'usable': 265, 'validation': 4, 'rounds': 42, 'pc': {'shots': 226, 'mean': 57.586187900547415, 'block': {'n': 6, 'mean': 45.0704878152308, 'within': 1, 'passed': False}, 'done': False}}
+22:00:31 Pool Quick Play join
+22:00:36 Pool Quick Play confirm
+22:00:43 Game 4 of calibration session
+22:00:44 Physics {'version': 11, 'usable': 265, 'validation': 4, 'rounds': 42, 'pc': {'shots': 226, 'mean': 57.586187900547415, 'block': {'n': 6, 'mean': 45.0704878152308, 'within': 1, 'passed': False}, 'done': False}}
+C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\AndroidEngine\scrcpy-server-v3.3.4: 1 file pushed, 0 skipped. 110.6 MB/s (90980 bytes in 0.001s)
+22:00:45 Waiting for Pool · Esc stops the player
+22:00:45 ([626, 1904], 'open', 17, [0, 0], {'target': [630, 1103], 'aim': [630, 1103], 'pocket': None, 'base': 535, 'cost': 0, 'key': 'break', 'offset': 0, 'pull': 535, 'prior': 0.2475161906982469, 'physics': {'version': 11, 'rolling': 4, 'nominal': [674, 1190], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': 0, 'trials': 36}})
+22:00:46 Released shot 1 pull 535
+22:00:52 Shot outcome None motion True
+22:00:52 Physics {'version': 11, 'usable': 265, 'validation': 4, 'rounds': 42, 'pc': {'shots': 226, 'mean': 57.586187900547415, 'block': {'n': 6, 'mean': 45.0704878152308, 'within': 1, 'passed': False}, 'done': False}}
+22:01:34 ([631, 1494], 'open', 17, [0, 0], {'target': [452, 1152], 'aim': [473, 1194], 'pocket': 0, 'base': 244, 'cost': 0.993, 'key': 'straight-short', 'offset': 0, 'pull': 244, 'prior': -0.48557131421865446, 'physics': {'version': 11, 'rolling': 4, 'nominal': [472, 1194], 'hits': 36, 'pots': 24, 'scratches': 0, 'fouls': 0, 'position': 0.426, 'trials': 36}})
+22:01:35 Released shot 2 pull 244
+22:01:40 Shot outcome None motion True
+22:01:40 Physics {'version': 11, 'usable': 265, 'validation': 4, 'rounds': 42, 'pc': {'shots': 226, 'mean': 57.586187900547415, 'block': {'n': 6, 'mean': 45.0704878152308, 'within': 1, 'passed': False}, 'done': False}}
+22:02:22 ([631, 1493], 'open', 17, [0, 0], {'target': [456, 977], 'aim': [486, 1013], 'pocket': 0, 'base': 250, 'cost': 1.16, 'key': 'straight-long', 'offset': 35, 'pull': 285, 'prior': -1.0625843721354098, 'physics': {'version': 11, 'rolling': 4, 'nominal': [602, 944], 'hits': 36, 'pots': 30, 'scratches': 0, 'fouls': 0, 'position': 0.442, 'trials': 36}})
+22:02:23 Released shot 3 pull 285
+22:02:26 Shot outcome None motion True
+22:02:27 Physics {'version': 11, 'usable': 265, 'validation': 4, 'rounds': 42, 'pc': {'shots': 226, 'mean': 57.586187900547415, 'block': {'n': 6, 'mean': 45.0704878152308, 'within': 1, 'passed': False}, 'done': False}}
+22:02:28 ([674, 933], 'solid', 16, [0.0, 0.0], {'target': [874, 903], 'aim': [845, 940], 'pocket': 1, 'base': 216, 'cost': 1.64, 'key': 'cut-short', 'offset': 35, 'pull': 251, 'prior': -1.1385210317091212, 'physics': {'version': 11, 'rolling': 4, 'nominal': [727, 1401], 'hits': 36, 'pots': 36, 'scratches': 0, 'fouls': 0, 'position': 0.379, 'trials': 36}})
+22:02:30 Released shot 4 pull 251
+22:02:34 Shot outcome 1 motion True
+22:02:35 Physics {'version': 11, 'usable': 266, 'validation': 5, 'rounds': 42, 'pc': {'shots': 227, 'mean': 57.463729917998336, 'block': {'n': 7, 'mean': 42.88730753618459, 'within': 1, 'passed': False}, 'done': False}}
+22:02:36 ([865, 1325], 'solid', 15, [0.0, 0.0], {'target': [736, 1857], 'aim': [772, 1827], 'pocket': 4, 'base': 310, 'cost': 1.981, 'key': 'cut-long', 'offset': 35, 'pull': 345, 'prior': -1.9002696918914488, 'physics': {'version': 11, 'rolling': 4, 'nominal': [847, 2186], 'hits': 36, 'pots': 5, 'scratches': 1, 'fouls': 1, 'position': -0.117, 'trials': 36}})
+22:02:37 Released shot 5 pull 345
+22:02:42 Shot outcome 0 motion True
+22:02:45 Physics {'version': 12, 'usable': 267, 'validation': 0, 'rounds': 43, 'pc': {'shots': 228, 'mean': 57.342612034911774, 'block': {'n': 8, 'mean': 41.25750066594421, 'within': 1, 'passed': False}, 'done': False}}
+22:03:29 ([631, 1492], 'solid', 15, [0.0, 0.0], {'target': [435, 2012], 'aim': [464, 1975], 'pocket': 4, 'base': 247, 'cost': 1.077, 'key': 'straight-long', 'offset': -35, 'pull': 212, 'prior': -0.9396476840295866, 'physics': {'version': 12, 'rolling': 4, 'nominal': [536, 2064], 'hits': 36, 'pots': 19, 'scratches': 0, 'fouls': 0, 'position': -0.024, 'trials': 36}})
+22:03:30 Released shot 6 pull 212
+22:03:33 Shot outcome 0 motion True
+22:03:34 Physics {'version': 12, 'usable': 268, 'validation': 1, 'rounds': 43, 'pc': {'shots': 229, 'mean': 57.167893050870916, 'block': {'n': 9, 'mean': 38.59910777967879, 'within': 1, 'passed': False}, 'done': False}}
+22:03:35 ([585, 2069], 'solid', 14, [0.0, 0.0], {'target': [522, 832], 'aim': [565, 852], 'pocket': 0, 'base': 384, 'cost': 3.12, 'key': 'cut-long', 'offset': 0, 'pull': 384, 'prior': -2.9004035788491622, 'physics': {'version': 12, 'rolling': 4, 'nominal': [462, 991], 'hits': 24, 'pots': 3, 'scratches': 0, 'fouls': 7, 'position': -0.169, 'trials': 36}})
+22:03:36 Released shot 7 pull 384
+22:03:41 Shot outcome 0 motion True
+22:03:42 Physics {'version': 12, 'usable': 269, 'validation': 2, 'rounds': 43, 'pc': {'shots': 230, 'mean': 57.17322295531027, 'block': {'n': 10, 'mean': 40.578574108903084, 'within': 1, 'passed': False}, 'done': False}}
+22:03:57 ([831, 874], 'solid', 14, [0.0, 0.0], {'target': [971, 815], 'aim': [949, 856], 'pocket': 1, 'base': 181, 'cost': 1.375, 'key': 'cut-short', 'offset': 35, 'pull': 216, 'prior': -0.8750079009906088, 'physics': {'version': 12, 'rolling': 4, 'nominal': [650, 986], 'hits': 36, 'pots': 36, 'scratches': 0, 'fouls': 0, 'position': 0.558, 'trials': 36}})
+22:03:58 Released shot 8 pull 216
+22:04:02 Shot outcome 1 motion True
+22:04:02 Physics {'version': 12, 'usable': 270, 'validation': 3, 'rounds': 43, 'pc': {'shots': 231, 'mean': 56.9387662984645, 'block': {'n': 11, 'mean': 37.163588755724376, 'within': 2, 'passed': False}, 'done': False}}
+22:04:04 ([687, 1097], 'solid', 13, [0.0, 0.0], {'target': [292, 804], 'aim': [317, 844], 'pocket': 0, 'base': 211, 'cost': 0.832, 'key': 'straight-short', 'offset': 0, 'pull': 211, 'prior': -0.3126159899981134, 'physics': {'version': 12, 'rolling': 4, 'nominal': [338, 888], 'hits': 10, 'pots': 16, 'scratches': 6, 'fouls': 26, 'position': 0.096, 'trials': 36}})
+22:04:05 Released shot 9 pull 211
+22:04:08 Shot outcome 1 motion True
+22:04:09 Physics {'version': 12, 'usable': 271, 'validation': 4, 'rounds': 43, 'pc': {'shots': 232, 'mean': 63.15885782304009, 'block': {'n': 12, 'mean': 159.0666230260807, 'within': 2, 'passed': False}, 'done': False}}
+22:05:08 ([915, 888], 'solid', 11, [0.0, 0.0], {'target': [925, 1091], 'aim': [921, 1044], 'pocket': 5, 'base': 307, 'cost': 1.728, 'key': 'straight-long', 'offset': 0, 'pull': 307, 'prior': -1.508575586148968, 'physics': {'version': 12, 'rolling': 4, 'nominal': [917, 1057], 'hits': 36, 'pots': 18, 'scratches': 0, 'fouls': 0, 'position': -0.072, 'trials': 36}})
+22:05:09 Unconfirmed aim or contact. Trying another line.
+22:05:10 ([915, 888], 'solid', 11, [0.0, 0.0], {'target': [925, 1091], 'aim': [949, 1050], 'pocket': 4, 'base': 392, 'cost': 2.674, 'key': 'cut-long', 'offset': -35, 'pull': 357, 'prior': -2.522422646914806, 'physics': {'version': 12, 'rolling': 4, 'nominal': [345, 1337], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.265, 'trials': 36}})
+22:05:11 Unconfirmed aim or contact. Trying another line.
+22:05:11 ([915, 888], 'solid', 11, [0.0, 0.0], {'target': [925, 1091], 'aim': [925, 1091], 'pocket': None, 'base': 235, 'cost': 6.16937179681268, 'key': 'contact', 'offset': 35, 'pull': 270, 'prior': -6.090374196134927, 'physics': {'version': 12, 'rolling': 4, 'nominal': [923, 1054], 'hits': 36, 'pots': 13, 'scratches': 0, 'fouls': 16, 'position': -0.013, 'trials': 36}})
+22:05:12 Unconfirmed aim or contact. Trying another line.
+22:05:12 ([915, 888], 'solid', 11, [0.0, 0.0], {'aim': [814, 739], 'target': [802, 762], 'pocket': None, 'offset': 0, 'base': 355, 'pull': 355, 'key': 'kick', 'cost': 7, 'prior': -7, 'physics': {'version': 12, 'rolling': 4, 'nominal': [952, 1050], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.188, 'trials': 36}})
+22:05:13 ([915, 888], 'solid', 11, [0.0, 0.0], {'aim': [917, 739], 'target': [921, 1046], 'pocket': None, 'offset': 0, 'base': 355, 'pull': 355, 'key': 'kick', 'cost': 7, 'prior': -7, 'physics': {'version': 12, 'rolling': 4, 'nominal': [918, 1002], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.186, 'trials': 36}})
+22:05:15 Released shot 10 pull 355
+22:05:20 Shot outcome 0 motion True
+22:05:20 Physics {'version': 12, 'usable': 272, 'validation': 5, 'rounds': 43, 'pc': {'shots': 233, 'mean': 63.567869832907, 'block': {'n': 13, 'mean': 159.01985634115377, 'within': 2, 'passed': False}, 'done': False}}
+22:06:41 ([540, 1554], 'solid', 7, [0.0, 0.0], {'target': [842, 956], 'aim': [814, 994], 'pocket': 1, 'base': 257, 'cost': 1.065, 'key': 'straight-long', 'offset': 0, 'pull': 257, 'prior': -0.8316414335070409, 'physics': {'version': 12, 'rolling': 4, 'nominal': [791, 957], 'hits': 36, 'pots': 28, 'scratches': 0, 'fouls': 0, 'position': 0.367, 'trials': 36}})
+22:06:43 Released shot 11 pull 257
+22:06:46 Shot outcome 0 motion True
+22:06:50 Physics {'version': 13, 'usable': 273, 'validation': 0, 'rounds': 44, 'pc': {'shots': 234, 'mean': 63.305146755625984, 'block': {'n': 14, 'mean': 147.81062872743902, 'within': 3, 'passed': False}, 'done': False}}
+22:07:19 ([632, 1694], 'solid', 6, [0.0, 0.0], {'target': [869, 1013], 'aim': [847, 1055], 'pocket': 1, 'base': 268, 'cost': 1.147, 'key': 'straight-long', 'offset': 0, 'pull': 268, 'prior': -0.9294288748658908, 'physics': {'version': 13, 'rolling': 4, 'nominal': [820, 1018], 'hits': 36, 'pots': 18, 'scratches': 0, 'fouls': 0, 'position': 0.189, 'trials': 36}})
+22:07:21 Released shot 12 pull 268
+22:07:25 Shot outcome 0 motion True
+22:07:26 Physics {'version': 13, 'usable': 274, 'validation': 1, 'rounds': 44, 'pc': {'shots': 235, 'mean': 63.058850758903276, 'block': {'n': 15, 'mean': 138.31829264732903, 'within': 4, 'passed': False}, 'done': False}}
+22:08:08 Pool Quick Play join
+22:08:12 Pool Quick Play confirm
+22:08:19 Game 5 of calibration session
+22:08:20 Physics {'version': 13, 'usable': 274, 'validation': 1, 'rounds': 44, 'pc': {'shots': 235, 'mean': 63.058850758903276, 'block': {'n': 15, 'mean': 138.31829264732903, 'within': 4, 'passed': False}, 'done': False}}
+C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\AndroidEngine\scrcpy-server-v3.3.4: 1 file pushed, 0 skipped. 113.9 MB/s (90980 bytes in 0.001s)
+22:08:21 Waiting for Pool · Esc stops the player
+22:08:31 ([626, 1904], 'open', 17, [0, 0], {'target': [630, 1103], 'aim': [630, 1103], 'pocket': None, 'base': 535, 'cost': 0, 'key': 'break', 'offset': 0, 'pull': 535, 'prior': 0.2485438388811611, 'physics': {'version': 13, 'rolling': 4, 'nominal': [599, 1216], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': 0, 'trials': 36}})
+22:08:33 Released shot 1 pull 535
+22:08:38 Shot outcome None motion True
+22:08:38 Physics {'version': 13, 'usable': 274, 'validation': 1, 'rounds': 44, 'pc': {'shots': 235, 'mean': 63.058850758903276, 'block': {'n': 15, 'mean': 138.31829264732903, 'within': 4, 'passed': False}, 'done': False}}
+22:09:32 ([631, 1492], 'solid', 15, [0.0, 0.0], {'target': [268, 2162], 'aim': [283, 2118], 'pocket': 4, 'base': 244, 'cost': 0.89, 'key': 'straight-short', 'offset': 0, 'pull': 244, 'prior': -0.37268946458542673, 'physics': {'version': 13, 'rolling': 4, 'nominal': [284, 2121], 'hits': 36, 'pots': 19, 'scratches': 0, 'fouls': 0, 'position': 0.09, 'trials': 36}})
+22:09:33 Unconfirmed aim or contact. Trying another line.
+22:09:33 ([631, 1492], 'solid', 15, [0.0, 0.0], {'target': [776, 1629], 'aim': [759, 1585], 'pocket': 5, 'base': 262, 'cost': 1.492, 'key': 'straight-long', 'offset': 0, 'pull': 262, 'prior': -1.2604979805155263, 'physics': {'version': 13, 'rolling': 4, 'nominal': [789, 1489], 'hits': 36, 'pots': 36, 'scratches': 18, 'fouls': 18, 'position': 0.266, 'trials': 36}})
+22:09:35 Released shot 2 pull 262
+22:09:38 Shot outcome 1 motion True
+22:09:39 Physics {'version': 13, 'usable': 275, 'validation': 2, 'rounds': 44, 'pc': {'shots': 236, 'mean': 69.14758444212826, 'block': {'n': 16, 'mean': 223.42339935687096, 'within': 4, 'passed': False}, 'done': False}}
+22:10:12 ([631, 1493], 'solid', 14, [0.004, 0.0], {'target': [351, 1437], 'aim': [395, 1420], 'pocket': 2, 'base': 193, 'cost': 1.032, 'key': 'cut-short', 'offset': 35, 'pull': 228, 'prior': -0.5068943093819452, 'physics': {'version': 13, 'rolling': 4, 'nominal': [353, 1052], 'hits': 36, 'pots': 36, 'scratches': 0, 'fouls': 0, 'position': 0.521, 'trials': 36}})
+22:10:14 Released shot 3 pull 228
+22:10:17 Shot outcome 1 motion True
+22:10:17 Physics {'version': 13, 'usable': 276, 'validation': 3, 'rounds': 44, 'pc': {'shots': 237, 'mean': 68.90275978379114, 'block': {'n': 17, 'mean': 210.9352076544803, 'within': 4, 'passed': False}, 'done': False}}
+22:10:19 ([383, 898], 'solid', 13, [0.0, 0.0], {'target': [506, 1202], 'aim': [465, 1180], 'pocket': 3, 'base': 285, 'cost': 1.909, 'key': 'cut-long', 'offset': -35, 'pull': 250, 'prior': -1.7506249460746848, 'physics': {'version': 13, 'rolling': 4, 'nominal': [328, 1764], 'hits': 36, 'pots': 13, 'scratches': 0, 'fouls': 0, 'position': 0.068, 'trials': 36}})
+22:10:21 Released shot 4 pull 250
+22:10:26 Shot outcome 0 motion True
+22:10:26 Physics {'version': 13, 'usable': 277, 'validation': 4, 'rounds': 44, 'pc': {'shots': 238, 'mean': 68.87839258633048, 'block': {'n': 18, 'mean': 202.72232760635092, 'within': 4, 'passed': False}, 'done': False}}
+22:10:52 ([630, 1493], 'solid', 13, [0.0, 0.0], {'target': [496, 1086], 'aim': [523, 1125], 'pocket': 0, 'base': 248, 'cost': 1.128, 'key': 'straight-long', 'offset': -35, 'pull': 213, 'prior': -1.0209377566757518, 'physics': {'version': 13, 'rolling': 4, 'nominal': [578, 1048], 'hits': 36, 'pots': 28, 'scratches': 0, 'fouls': 0, 'position': 0.19, 'trials': 36}})
+22:10:53 Released shot 5 pull 213
+22:10:56 Shot outcome 0 motion True
+22:10:57 Physics {'version': 13, 'usable': 278, 'validation': 5, 'rounds': 44, 'pc': {'shots': 239, 'mean': 68.6107036836318, 'block': {'n': 19, 'mean': 192.3106653555613, 'within': 5, 'passed': False}, 'done': False}}
+22:10:59 Moving guide off hidden cue
+22:11:00 Moving guide off hidden cue
+22:11:01 ([572, 1057], 'solid', 12, [0.0, 0.0], {'target': [524, 1851], 'aim': [551, 1812], 'pocket': 4, 'base': 311, 'cost': 1.845, 'key': 'straight-long', 'offset': 0, 'pull': 311, 'prior': -1.6077884941882439, 'physics': {'version': 13, 'rolling': 4, 'nominal': [919, 2165], 'hits': 36, 'pots': 9, 'scratches': 1, 'fouls': 1, 'position': -0.025, 'trials': 36}})
+22:11:03 Released shot 6 pull 311
+22:11:06 Shot outcome 0 motion True
+22:11:15 Physics {'version': 14, 'usable': 279, 'validation': 0, 'rounds': 45, 'pc': {'shots': 240, 'mean': 68.49739558450243, 'block': {'n': 20, 'mean': 184.76597008241248, 'within': 5, 'passed': False}, 'done': False, 'decision': {'n': 20, 'active': 184.76597008241248, 'candidate': 105.01989081230958, 'potGain': 1, 'tracked': 20, 'loss': 3133.881025098739, 'trialLoss': 2477.529595006941, 'promote': True}}}
+22:11:16 ([872, 2024], 'solid', 11, [0.0, 0.0], {'target': [865, 2247], 'aim': [865, 2247], 'pocket': None, 'base': 235, 'cost': 6.185924865350376, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -6.0877699363115365, 'physics': {'version': 14, 'rolling': 5, 'nominal': [815, 1303], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.29, 'trials': 36}})
+22:11:16 Unconfirmed aim or contact. Trying another line.
+22:11:17 ([872, 2024], 'solid', 11, [0.0, 0.0], {'aim': [266, 1220], 'target': [639, 817], 'pocket': None, 'offset': 0, 'base': 355, 'pull': 355, 'key': 'kick', 'cost': 7, 'prior': -7, 'physics': {'version': 14, 'rolling': 5, 'nominal': [608, 846], 'hits': 27, 'pots': 0, 'scratches': 0, 'fouls': 11, 'position': -0.186, 'trials': 36}})
+22:11:18 Released shot 7 pull 355
+22:11:23 Shot outcome 0 motion True
+22:11:24 Physics {'version': 14, 'usable': 280, 'validation': 1, 'rounds': 45, 'pc': {'shots': 241, 'mean': 68.30581151771726, 'block': {'n': 1, 'mean': 22.32563548927561, 'within': 0, 'passed': False}, 'done': False}}
+22:11:59 ([824, 1743], 'solid', 11, [0.0, 0.0], {'target': [826, 2246], 'aim': [826, 2246], 'pocket': None, 'base': 235, 'cost': 6.419169980106188, 'key': 'contact', 'offset': -35, 'pull': 200, 'prior': -6.352455151152979, 'physics': {'version': 14, 'rolling': 5, 'nominal': [823, 1597], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.279, 'trials': 36}})
+22:12:00 Unconfirmed aim or contact. Trying another line.
+22:12:01 ([824, 1743], 'solid', 11, [0.0, 0.0], {'aim': [266, 1145], 'target': [715, 752], 'pocket': None, 'offset': 0, 'base': 355, 'pull': 355, 'key': 'kick', 'cost': 7, 'prior': -7, 'physics': {'version': 14, 'rolling': 5, 'nominal': [681, 780], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 1, 'position': -0.136, 'trials': 36}})
+22:12:02 Released shot 8 pull 355
+22:12:07 Shot outcome 0 motion True
+22:12:08 Physics {'version': 14, 'usable': 281, 'validation': 2, 'rounds': 45, 'pc': {'shots': 242, 'mean': 68.09091751609247, 'block': {'n': 2, 'mean': 19.313549306896498, 'within': 0, 'passed': False}, 'done': False}}
+22:12:27 ([727, 1025], 'solid', 11, [0.0, 0.0], {'target': [967, 768], 'aim': [935, 802], 'pocket': 1, 'base': 188, 'cost': 0.42, 'key': 'straight-short', 'offset': 0, 'pull': 188, 'prior': 0.10826121533625895, 'physics': {'version': 14, 'rolling': 5, 'nominal': [938, 799], 'hits': 36, 'pots': 36, 'scratches': 0, 'fouls': 0, 'position': 0, 'trials': 36}})
+22:12:28 Released shot 9 pull 188
+22:12:31 Shot outcome 1 motion True
+22:12:32 Physics {'version': 14, 'usable': 282, 'validation': 3, 'rounds': 45, 'pc': {'shots': 243, 'mean': 67.8175512675493, 'block': {'n': 3, 'mean': 13.430005911298258, 'within': 1, 'passed': False}, 'done': False}}
+22:12:33 Moving guide off hidden cue
+22:12:34 ([894, 750], 'solid', 10, [0.0, 0.0], {'aim': [843, 2245], 'target': [802, 795], 'pocket': None, 'offset': 0, 'base': 355, 'pull': 355, 'key': 'kick', 'cost': 7, 'prior': -7, 'physics': {'version': 14, 'rolling': 5, 'nominal': [770, 1028], 'hits': 0, 'pots': 0, 'scratches': 0, 'fouls': 36, 'position': 0, 'trials': 36}})
+22:12:35 Unconfirmed aim or contact. Trying another line.
+22:12:35 ([894, 750], 'solid', 10, [0.0, 0.0], None)
+22:12:37 ([894, 750], 'solid', 10, [0.0, 0.0], {'aim': [843, 2245], 'target': [802, 795], 'pocket': None, 'offset': 0, 'base': 355, 'pull': 355, 'key': 'kick', 'cost': 7, 'prior': -7, 'physics': {'version': 14, 'rolling': 5, 'nominal': [770, 1028], 'hits': 0, 'pots': 0, 'scratches': 0, 'fouls': 36, 'position': 0, 'trials': 36}})
+22:12:37 ([894, 750], 'solid', 10, [0.0, 0.0], {'aim': [890, 2245], 'target': [887, 966], 'pocket': None, 'offset': 0, 'base': 355, 'pull': 355, 'key': 'kick', 'cost': 7, 'prior': -7, 'physics': {'version': 14, 'rolling': 5, 'nominal': [938, 952], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.219, 'trials': 36}})
+22:12:38 Unconfirmed aim or contact. Trying another line.
+22:12:38 ([894, 750], 'solid', 10, [0.0, 0.0], None)
+22:12:40 ([894, 750], 'solid', 10, [0.0, 0.0], {'aim': [890, 2245], 'target': [887, 966], 'pocket': None, 'offset': 0, 'base': 355, 'pull': 355, 'key': 'kick', 'cost': 7, 'prior': -7, 'physics': {'version': 14, 'rolling': 5, 'nominal': [938, 952], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.219, 'trials': 36}})
+22:12:40 ([894, 750], 'solid', 10, [0.0, 0.0], {'aim': [894, 2245], 'target': [894, 965], 'pocket': None, 'offset': 0, 'base': 355, 'pull': 355, 'key': 'kick', 'cost': 7, 'prior': -7, 'physics': {'version': 14, 'rolling': 5, 'nominal': [894, 921], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.225, 'trials': 36}})
+22:12:41 Unconfirmed aim or contact. Trying another line.
+22:12:42 ([894, 750], 'solid', 10, [0.0, 0.0], None)
+22:12:43 ([894, 750], 'solid', 10, [0.0, 0.0], {'aim': [894, 2245], 'target': [894, 965], 'pocket': None, 'offset': 0, 'base': 355, 'pull': 355, 'key': 'kick', 'cost': 7, 'prior': -7, 'physics': {'version': 14, 'rolling': 5, 'nominal': [894, 921], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.225, 'trials': 36}})
+22:12:44 Unconfirmed aim or contact. Trying another line.
+22:12:44 ([894, 750], 'solid', 10, [0.0, 0.0], None)
+22:12:46 ([894, 750], 'solid', 10, [0.0, 0.0], {'aim': [894, 2245], 'target': [894, 965], 'pocket': None, 'offset': 0, 'base': 355, 'pull': 355, 'key': 'kick', 'cost': 7, 'prior': -7, 'physics': {'version': 14, 'rolling': 5, 'nominal': [894, 921], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.225, 'trials': 36}})
+22:12:46 Unconfirmed aim or contact. Trying another line.
+22:12:47 ([894, 750], 'solid', 10, [0.0, 0.0], None)
+22:12:48 ([894, 750], 'solid', 10, [0.0, 0.0], {'aim': [894, 2245], 'target': [894, 965], 'pocket': None, 'offset': 0, 'base': 355, 'pull': 355, 'key': 'kick', 'cost': 7, 'prior': -7, 'physics': {'version': 14, 'rolling': 5, 'nominal': [894, 921], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.225, 'trials': 36}})
+22:12:49 Unconfirmed aim or contact. Trying another line.
+22:12:49 ([894, 750], 'solid', 10, [0.0, 0.0], None)
+22:12:51 ([894, 750], 'solid', 10, [0.0, 0.0], {'aim': [894, 2245], 'target': [894, 965], 'pocket': None, 'offset': 0, 'base': 355, 'pull': 355, 'key': 'kick', 'cost': 7, 'prior': -7, 'physics': {'version': 14, 'rolling': 5, 'nominal': [894, 921], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.225, 'trials': 36}})
+22:12:51 Unconfirmed aim or contact. Trying another line.
+22:12:52 ([894, 750], 'solid', 10, [0.0, 0.0], None)
+22:12:53 ([894, 750], 'solid', 10, [0.0, 0.0], {'aim': [894, 2245], 'target': [894, 965], 'pocket': None, 'offset': 0, 'base': 355, 'pull': 355, 'key': 'kick', 'cost': 7, 'prior': -7, 'physics': {'version': 14, 'rolling': 5, 'nominal': [894, 921], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.225, 'trials': 36}})
+22:12:54 Unconfirmed aim or contact. Trying another line.
+22:12:54 ([894, 750], 'solid', 10, [0.0, 0.0], None)
+22:12:56 ([894, 750], 'solid', 10, [0.0, 0.0], {'aim': [894, 2245], 'target': [894, 965], 'pocket': None, 'offset': 0, 'base': 355, 'pull': 355, 'key': 'kick', 'cost': 7, 'prior': -7, 'physics': {'version': 14, 'rolling': 5, 'nominal': [894, 921], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.225, 'trials': 36}})
+22:12:56 Unconfirmed aim or contact. Trying another line.
+22:12:57 ([894, 750], 'solid', 10, [0.0, 0.0], None)
+22:12:58 ([894, 750], 'solid', 10, [0.0, 0.0], {'aim': [894, 2245], 'target': [894, 965], 'pocket': None, 'offset': 0, 'base': 355, 'pull': 355, 'key': 'kick', 'cost': 7, 'prior': -7, 'physics': {'version': 14, 'rolling': 5, 'nominal': [894, 921], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.225, 'trials': 36}})
+22:12:59 Unconfirmed aim or contact. Trying another line.
+22:12:59 ([894, 750], 'solid', 10, [0.0, 0.0], None)
+22:13:01 ([894, 750], 'solid', 10, [0.0, 0.0], {'aim': [894, 2245], 'target': [894, 965], 'pocket': None, 'offset': 0, 'base': 355, 'pull': 355, 'key': 'kick', 'cost': 7, 'prior': -7, 'physics': {'version': 14, 'rolling': 5, 'nominal': [894, 921], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.225, 'trials': 36}})
+22:13:01 Unconfirmed aim or contact. Trying another line.
+22:13:35 ([631, 1494], 'solid', 10, [0.0, 0.0], {'target': [646, 918], 'aim': [646, 918], 'pocket': None, 'base': 235, 'cost': 6.4801627328312765, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -6.396051028753127, 'physics': {'version': 14, 'rolling': 5, 'nominal': [591, 1227], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.359, 'trials': 36}})
+22:13:36 Unconfirmed aim or contact. Trying another line.
+22:13:36 ([631, 1494], 'solid', 10, [0.0, 0.0], None)
+22:13:37 ([631, 1494], 'solid', 10, [0.0, 0.0], {'target': [646, 918], 'aim': [646, 918], 'pocket': None, 'base': 235, 'cost': 6.4801627328312765, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -6.385562112987339, 'physics': {'version': 14, 'rolling': 5, 'nominal': [591, 1227], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.359, 'trials': 36}})
+22:13:38 Unconfirmed aim or contact. Trying another line.
+22:13:38 ([631, 1494], 'solid', 10, [0.0, 0.0], None)
+22:13:40 ([631, 1494], 'solid', 10, [0.0, 0.0], {'target': [646, 918], 'aim': [646, 918], 'pocket': None, 'base': 235, 'cost': 6.4801627328312765, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -6.3939091099317, 'physics': {'version': 14, 'rolling': 5, 'nominal': [591, 1227], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.359, 'trials': 36}})
+22:13:41 Unconfirmed aim or contact. Trying another line.
+22:13:41 ([631, 1494], 'solid', 10, [0.0, 0.0], None)
+22:13:42 ([631, 1494], 'solid', 10, [0.0, 0.0], {'target': [646, 918], 'aim': [646, 918], 'pocket': None, 'base': 235, 'cost': 6.4801627328312765, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -6.397492990525198, 'physics': {'version': 14, 'rolling': 5, 'nominal': [591, 1227], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.359, 'trials': 36}})
+22:13:43 Unconfirmed aim or contact. Trying another line.
+22:13:43 ([631, 1494], 'solid', 10, [0.0, 0.0], None)
+22:13:45 ([631, 1494], 'solid', 10, [0.0, 0.0], {'target': [646, 918], 'aim': [646, 918], 'pocket': None, 'base': 235, 'cost': 6.4801627328312765, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -6.375744850667887, 'physics': {'version': 14, 'rolling': 5, 'nominal': [591, 1227], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.359, 'trials': 36}})
+22:13:46 Unconfirmed aim or contact. Trying another line.
+22:13:46 ([631, 1494], 'solid', 10, [0.0, 0.0], None)
+22:13:47 ([631, 1494], 'solid', 10, [0.0, 0.0], {'target': [646, 918], 'aim': [646, 918], 'pocket': None, 'base': 235, 'cost': 6.4801627328312765, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -6.38138852618335, 'physics': {'version': 14, 'rolling': 5, 'nominal': [591, 1227], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.359, 'trials': 36}})
+22:13:48 Unconfirmed aim or contact. Trying another line.
+22:13:48 ([631, 1494], 'solid', 10, [0.0, 0.0], None)
+22:13:50 ([631, 1494], 'solid', 10, [0.0, 0.0], {'target': [646, 918], 'aim': [646, 918], 'pocket': None, 'base': 235, 'cost': 6.4801627328312765, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -6.394315235052613, 'physics': {'version': 14, 'rolling': 5, 'nominal': [591, 1227], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.359, 'trials': 36}})
+22:13:50 Unconfirmed aim or contact. Trying another line.
+22:13:51 ([631, 1494], 'solid', 10, [0.0, 0.0], None)
+22:13:52 ([631, 1494], 'solid', 10, [0.0, 0.0], {'target': [646, 918], 'aim': [646, 918], 'pocket': None, 'base': 235, 'cost': 6.4801627328312765, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -6.375216053561648, 'physics': {'version': 14, 'rolling': 5, 'nominal': [591, 1227], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.359, 'trials': 36}})
+22:13:53 Unconfirmed aim or contact. Trying another line.
+22:13:53 ([631, 1494], 'solid', 10, [0.0, 0.0], None)
+22:13:55 ([631, 1494], 'solid', 10, [0.0, 0.0], {'target': [646, 918], 'aim': [646, 918], 'pocket': None, 'base': 235, 'cost': 6.4801627328312765, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -6.384568976891389, 'physics': {'version': 14, 'rolling': 5, 'nominal': [591, 1227], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.359, 'trials': 36}})
+22:13:55 Unconfirmed aim or contact. Trying another line.
+22:13:56 ([631, 1494], 'solid', 10, [0.0, 0.0], None)
+22:13:57 ([631, 1494], 'solid', 10, [0.0, 0.0], {'target': [646, 918], 'aim': [646, 918], 'pocket': None, 'base': 235, 'cost': 6.4801627328312765, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -6.39336559482767, 'physics': {'version': 14, 'rolling': 5, 'nominal': [591, 1227], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.359, 'trials': 36}})
+22:13:58 Unconfirmed aim or contact. Trying another line.
+22:13:58 ([631, 1494], 'solid', 10, [0.0, 0.0], None)
+22:14:00 ([631, 1494], 'solid', 10, [0.0, 0.0], {'target': [646, 918], 'aim': [646, 918], 'pocket': None, 'base': 235, 'cost': 6.4801627328312765, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -6.388814413250304, 'physics': {'version': 14, 'rolling': 5, 'nominal': [591, 1227], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.359, 'trials': 36}})
+22:14:00 Unconfirmed aim or contact. Trying another line.
+22:14:01 ([631, 1494], 'solid', 10, [0.0, 0.0], None)
+22:14:02 ([631, 1494], 'solid', 10, [0.0, 0.0], {'target': [646, 918], 'aim': [646, 918], 'pocket': None, 'base': 235, 'cost': 6.4801627328312765, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -6.375816180668079, 'physics': {'version': 14, 'rolling': 5, 'nominal': [591, 1227], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.359, 'trials': 36}})
+22:14:03 Unconfirmed aim or contact. Trying another line.
+22:14:03 ([631, 1494], 'solid', 10, [0.0, 0.0], None)
+22:14:05 ([631, 1494], 'solid', 10, [0.0, 0.0], {'target': [646, 918], 'aim': [646, 918], 'pocket': None, 'base': 235, 'cost': 6.4801627328312765, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -6.3797840524441165, 'physics': {'version': 14, 'rolling': 5, 'nominal': [591, 1227], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.359, 'trials': 36}})
+22:14:38 ([631, 1493], 'solid', 10, [0.0, 0.0], {'target': [640, 964], 'aim': [640, 964], 'pocket': None, 'base': 235, 'cost': 6.440897128339228, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -6.338878854128134, 'physics': {'version': 14, 'rolling': 5, 'nominal': [639, 1008], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.345, 'trials': 36}})
+22:14:39 Unconfirmed aim or contact. Trying another line.
+22:14:39 ([631, 1493], 'solid', 10, [0.0, 0.0], None)
+22:14:40 ([631, 1493], 'solid', 10, [0.0, 0.0], {'target': [640, 964], 'aim': [640, 964], 'pocket': None, 'base': 235, 'cost': 6.440897128339228, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -6.3448881995085005, 'physics': {'version': 14, 'rolling': 5, 'nominal': [639, 1008], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.345, 'trials': 36}})
+22:14:41 Unconfirmed aim or contact. Trying another line.
+22:14:42 ([631, 1493], 'solid', 10, [0.0, 0.0], None)
+22:14:43 ([631, 1493], 'solid', 10, [0.0, 0.0], {'target': [640, 964], 'aim': [640, 964], 'pocket': None, 'base': 235, 'cost': 6.440897128339228, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -6.352366055178827, 'physics': {'version': 14, 'rolling': 5, 'nominal': [639, 1008], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.345, 'trials': 36}})
+22:14:44 Unconfirmed aim or contact. Trying another line.
+22:14:44 ([631, 1493], 'solid', 10, [0.0, 0.0], None)
+22:14:45 ([631, 1493], 'solid', 10, [0.0, 0.0], {'target': [640, 964], 'aim': [640, 964], 'pocket': None, 'base': 235, 'cost': 6.440897128339228, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -6.340514752958191, 'physics': {'version': 14, 'rolling': 5, 'nominal': [639, 1008], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.345, 'trials': 36}})
+22:14:46 Unconfirmed aim or contact. Trying another line.
+22:14:47 ([631, 1493], 'solid', 10, [0.0, 0.0], None)
+22:14:48 ([631, 1493], 'solid', 10, [0.0, 0.0], {'target': [640, 964], 'aim': [640, 964], 'pocket': None, 'base': 235, 'cost': 6.440897128339228, 'key': 'contact', 'offset': -35, 'pull': 200, 'prior': -6.3579100005767994, 'physics': {'version': 14, 'rolling': 5, 'nominal': [639, 1009], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.33, 'trials': 36}})
+22:14:49 Unconfirmed aim or contact. Trying another line.
+22:14:49 ([631, 1493], 'solid', 10, [0.0, 0.0], None)
+22:14:50 ([631, 1493], 'solid', 10, [0.0, 0.0], {'target': [640, 964], 'aim': [640, 964], 'pocket': None, 'base': 235, 'cost': 6.440897128339228, 'key': 'contact', 'offset': -35, 'pull': 200, 'prior': -6.354797239705097, 'physics': {'version': 14, 'rolling': 5, 'nominal': [639, 1009], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.33, 'trials': 36}})
+22:14:51 Unconfirmed aim or contact. Trying another line.
+22:14:52 ([631, 1493], 'solid', 10, [0.0, 0.0], None)
+22:14:53 ([631, 1493], 'solid', 10, [0.0, 0.0], {'target': [640, 964], 'aim': [640, 964], 'pocket': None, 'base': 235, 'cost': 6.440897128339228, 'key': 'contact', 'offset': -35, 'pull': 200, 'prior': -6.356763043604232, 'physics': {'version': 14, 'rolling': 5, 'nominal': [639, 1009], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.33, 'trials': 36}})
+22:14:54 Unconfirmed aim or contact. Trying another line.
+22:14:54 ([631, 1493], 'solid', 10, [0.0, 0.0], None)
+22:14:55 ([631, 1493], 'solid', 10, [0.0, 0.0], {'target': [640, 964], 'aim': [640, 964], 'pocket': None, 'base': 235, 'cost': 6.440897128339228, 'key': 'contact', 'offset': -35, 'pull': 200, 'prior': -6.366115649153635, 'physics': {'version': 14, 'rolling': 5, 'nominal': [639, 1009], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.33, 'trials': 36}})
+22:14:56 Unconfirmed aim or contact. Trying another line.
+22:14:56 ([631, 1493], 'solid', 10, [0.0, 0.0], None)
+22:14:58 ([631, 1493], 'solid', 10, [0.0, 0.0], {'target': [640, 964], 'aim': [640, 964], 'pocket': None, 'base': 235, 'cost': 6.440897128339228, 'key': 'contact', 'offset': -35, 'pull': 200, 'prior': -6.358742107769736, 'physics': {'version': 14, 'rolling': 5, 'nominal': [639, 1009], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.33, 'trials': 36}})
+22:14:59 Unconfirmed aim or contact. Trying another line.
+22:14:59 ([631, 1493], 'solid', 10, [0.0, 0.0], None)
+22:15:00 ([631, 1493], 'solid', 10, [0.0, 0.0], {'target': [640, 964], 'aim': [640, 964], 'pocket': None, 'base': 235, 'cost': 6.440897128339228, 'key': 'contact', 'offset': -35, 'pull': 200, 'prior': -6.368900281672148, 'physics': {'version': 14, 'rolling': 5, 'nominal': [639, 1009], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.33, 'trials': 36}})
+22:15:01 Unconfirmed aim or contact. Trying another line.
+22:15:01 ([631, 1493], 'solid', 10, [0.0, 0.0], None)
+22:15:03 ([631, 1493], 'solid', 10, [0.0, 0.0], {'target': [640, 964], 'aim': [640, 964], 'pocket': None, 'base': 235, 'cost': 6.440897128339228, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -6.340099180379302, 'physics': {'version': 14, 'rolling': 5, 'nominal': [639, 1008], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.345, 'trials': 36}})
+22:15:03 Unconfirmed aim or contact. Trying another line.
+22:15:04 ([631, 1493], 'solid', 10, [0.0, 0.0], None)
+22:15:05 ([631, 1493], 'solid', 10, [0.0, 0.0], {'target': [640, 964], 'aim': [640, 964], 'pocket': None, 'base': 235, 'cost': 6.440897128339228, 'key': 'contact', 'offset': 0, 'pull': 235, 'prior': -6.341004758843309, 'physics': {'version': 14, 'rolling': 5, 'nominal': [639, 1008], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.345, 'trials': 36}})
+22:15:06 Unconfirmed aim or contact. Trying another line.
+22:15:06 ([631, 1493], 'solid', 10, [0.0, 0.0], None)
+22:15:08 ([631, 1493], 'solid', 10, [0.0, 0.0], {'target': [640, 964], 'aim': [640, 964], 'pocket': None, 'base': 235, 'cost': 6.440897128339228, 'key': 'contact', 'offset': -35, 'pull': 200, 'prior': -6.355764360985552, 'physics': {'version': 14, 'rolling': 5, 'nominal': [639, 1009], 'hits': 36, 'pots': 0, 'scratches': 0, 'fouls': 0, 'position': -0.33, 'trials': 36}})
+22:15:33 Pool Quick Play join
+22:15:37 Pool Quick Play confirm
+22:15:45 Game 6 of calibration session
+22:15:45 Physics {'version': 14, 'usable': 282, 'validation': 3, 'rounds': 45, 'pc': {'shots': 243, 'mean': 67.8175512675493, 'block': {'n': 3, 'mean': 13.430005911298258, 'within': 1, 'passed': False}, 'done': False}}
+C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\AndroidEngine\scrcpy-server-v3.3.4: 1 file pushed, 0 skipped. 129.9 MB/s (90980 bytes in 0.001s)
+22:15:46 Waiting for Pool · Esc stops the player
+22:16:08 No verified Quick Play. Open Pool > Games.
+Pool controller stopped.
+Pool controller started. PID 32744 - Esc stops play.
+22:16:35 No verified Quick Play. Open Pool > Games.
+Pool controller stopped.
+Pool controller started. PID 24124 - Esc stops play.
+22:17:02 No verified Quick Play. Open Pool > Games.
+Pool controller stopped.
+Pool controller started. PID 3748 - Esc stops play.
+22:17:28 No verified Quick Play. Open Pool > Games.
+Pool controller stopped.
+Pool controller started. PID 35688 - Esc stops play.
+22:17:55 No verified Quick Play. Open Pool > Games.
+Pool controller stopped.
+Pool controller started. PID 23888 - Esc stops play.
+22:18:20 No verified Quick Play. Open Pool > Games.
+Pool controller stopped.

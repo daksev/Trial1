@@ -1,0 +1,74 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Pool Prediction Lab</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1480px;padding:3vw;background:#091319;color:#edf6f6;font:15px/1.5 "Segoe UI",sans-serif}header,nav,.line,footer{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}h1{font-size:clamp(27px,3vw,42px);letter-spacing:-.04em;margin:4px 0 16px}small{font-size:11px;letter-spacing:.16em;font-weight:650;color:#79e0c3}a{color:#8fddcd}nav{justify-content:flex-start;margin-bottom:18px}button{background:#152832;color:#d9e7ea;cursor:pointer;border:1px solid #29424b;border-radius:7px;padding:9px 16px;font:inherit}button[aria-pressed=true],button:hover{background:#8ee8cd;color:#09221e}main{display:grid;grid-template-columns:1fr 310px;gap:24px}canvas{width:100%;display:block;border-radius:14px}aside{background:#11232c;padding:22px;border-radius:14px}p,footer{color:#a6bbc4;font-size:14px}input{accent-color:#70e1bf}input[type=range]{width:100%;margin:12px 0 21px}output,b{font-variant-numeric:tabular-nums}output{color:#90f4d8}label{display:block;margin-bottom:8px}.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;padding:12px 0}.legend span:before{content:'';display:inline-block;width:19px;border-top:3px solid;margin:0 6px 4px 0}.legend span:last-child:before{border-top-style:dashed}hr{border:none;border-top:1px solid #2a404b;margin:18px 0}#score{font-size:19px;margin-top:8px}#events{font-size:14px;color:#c1d9df}footer{margin-top:24px}summary{cursor:pointer} @media(max-width:850px){main{grid-template-columns:1fr}nav{gap:5px}button{padding:7px 10px}}
+</style>
+<header><div><small>OFFLINE REPLAY &nbsp; / &nbsp; 90 HZ</small><h1>Pool Prediction Lab</h1></div><a href="Pool Launch and Spin.html">Calibration report &rarr;</a></header>
+<nav id="choices" aria-label="Recorded shot"></nav>
+<main><article><canvas width=1650 height=880 aria-label="Predicted ball paths on a rotated table"></canvas>
+<div class=legend><span style="color:#fff">Cue</span><span style="color:#ffcb60">Object balls</span><span style="color:#69dee5">Recorded paths</span></div>
+<div class=line><small>PREDICTED CONTACTS</small><span id=count></span></div><p id=events></p>
+<details><summary>How to read this table</summary><p>The phone view is rotated clockwise. Numbers are track IDs, not the numbers printed on the balls. Rings mark predicted resting positions. The cyan paths show the original recording and are hidden when the shot changes. The model uses a measured aim guide when available. Moving the aim slider switches to geometric contact and removes the original guide. Power scales the estimated initial speed. Spin starts at zero because its actual value is unknown.</p></details>
+</article><aside><div class=line><small>SHOT CONTROLS</small><button id=reset>Reset</button></div><hr>
+<div class=line><label for=aim>Aim offset</label><output id=deg></output></div><input id=aim type=range min=-5 max=5 step=.01 value=0>
+<div class=line><label for=power>Launch speed</label><output id=pct></output></div><input id=power type=range min=50 max=150 value=100>
+<label><input id=seen type=checkbox checked> Recorded paths</label><label><input id=spread type=checkbox checked> Aim sensitivity</label><p id=hint></p><hr>
+<small id=status></small><div id=score></div><p id=footer></p></aside></main>
+<footer><span>40 layouts &nbsp; / &nbsp; 7 verified replays &nbsp; / &nbsp; 7,288 frames</span><a href="Pool Frame Review.html">Inspect individual frames &rarr;</a></footer>
+<script>
+/*ENGINE*/
+const lab=/*DATA*/null,$=id=>document.getElementById(id),g=document.querySelector('canvas').getContext('2d');
+let row=lab.rows.at(-1),queued=false;
+function circle(p,r,fill,edge,width=3){
+ g.beginPath();g.arc(p[0],p[1],r,0,Math.PI*2);if(fill){g.fillStyle=fill;g.fill()}if(edge){g.lineWidth=width;g.strokeStyle=edge;g.stroke()}
+}
+function line(points,color,width,dash=[]){
+ g.beginPath();let last=null;g.strokeStyle=color;g.lineWidth=width;g.setLineDash(dash);
+ for(const p of points){if(!p){last=null;continue}if(last)g.lineTo(...p);else g.moveTo(...p);last=p}
+ g.stroke();g.setLineDash([]);
+}
+function predict(delta,power){
+ const cfg={...row.cfg,drag:{...row.cfg.drag}},s={...row.shot},q=row.input[row.cue];
+ for(const k of ['offset','gain','drawSlope','drawOffset'])if(cfg.drag[k]!=null)cfg.drag[k]*=power;
+ if(delta){
+  const a=s.marker?Math.atan2(s.marker[1]-q[1],s.marker[0]-q[0]):s.angle;
+  s.angle=a+delta*Math.PI/180;cfg.bias=0;cfg.guideWeight=0;s.marker=null;delete s.contactAngle;
+ }
+ return simulate(row.input,s,cfg,true);
+}
+function draw(){
+ queued=false;
+ const a=+$('aim').value,p=+$('power').value,original=!a&&p===100;
+ $('seen').disabled=!original;$('deg').textContent=a.toFixed(2)+'\u00b0';$('pct').textContent=p+'%';
+ g.setTransform(0,1,-1,0,2320,-190);g.fillStyle='#132e33';g.fillRect(190,670,880,1650);
+ g.fillStyle='#105749';g.fillRect(243,716,776,1554);
+ for(const h of holes)circle(h,47,'#061318','#387166',4);
+ const o=predict(a,p/100);
+ if($('spread').checked)for(const m of [-1,-.5,.5,1]){
+  const trial=predict(a+lab.angle*m,p/100);
+  trial.balls.forEach((b,i)=>line(trial.frames.map(f=>f[1][i]),'rgba(240,226,193,.24)',4));
+ }
+ o.balls.forEach((b,i)=>{
+  const col=i===row.cue?'#ffffff':'#ffcb60';
+  line(o.frames.map(f=>f[1][i]),col,5);
+  if(b[5]<0&&dist(b,row.input[i])>5)circle(b,22,null,col,4);
+ });
+ if(original&&$('seen').checked)for(const path of row.paths)line(path,'#65f2fc',4,[12,9]);
+ for(const e of o.events)circle(e.at,6,'#efffff','#0a3444',2);
+ row.input.forEach((b,i)=>{
+  const cue=i===row.cue;
+  circle(b,22,cue?'white':b[2]==='black'?'#050d10':'#233648',cue?'#223c40':'#ffcb60');
+  g.save();g.translate(b[0],b[1]);g.rotate(-Math.PI/2);g.textAlign='center';g.fillStyle=cue?'#12333a':'white';g.font='bold 22px Segoe UI';g.fillText(cue?'C':i,0,8);g.restore();
+ });
+ $('count').textContent=o.events.length+' impacts';
+ $('events').textContent=o.events.map(e=>Math.round(e.t*row.cfg.msUnit)+' ms  #'+e.i+' \u2192 '+(e.wall||'#'+e.j)).join('    /    ')||'No impact';
+ $('hint').textContent='Faint lines show four geometric aim variations within \u00b1'+lab.angle.toFixed(2)+'\u00b0, based on '+lab.n+' separate shots. They do not represent odds.';
+ $('status').textContent=original?'HELD-OUT MEANS':'SIMULATED VARIATION';
+ $('score').textContent=original?row.stats.endpoint.toFixed(2)+' px final / '+row.stats.path.toFixed(2)+' px path':o.scratch?'Cue ball pocketed':o.sunk.length+' balls pocketed';
+ $('footer').textContent=original?'Excluded from fitting. '+row.stats.wrong+' pocket errors.':'No recording exists for this setting. Reset to compare.';
+}
+function reset(){ $('aim').value=0;$('power').value=100;for(const b of $('choices').children)b.setAttribute('aria-pressed',String(+b.dataset.i===row.index));draw()}
+for(const r of lab.rows){const b=document.createElement('button');b.textContent='Shot '+r.index;b.dataset.i=r.index;b.onclick=()=>{row=r;reset()};$('choices').append(b)}
+$('reset').onclick=reset;
+for(const el of document.querySelectorAll('input'))el.oninput=()=>{if(!queued){queued=true;requestAnimationFrame(draw)}};
+reset()
+</script></html>
