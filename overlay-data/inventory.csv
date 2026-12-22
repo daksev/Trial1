@@ -1,0 +1,41 @@
+batch,clip,id,kind,frames,drops,balls,pull,draw,marker,guideAngle,benchmark,flags
+first-ten,1,1797720633989723300,break,167,0,16,535,283.235,0,0,0,packed break
+first-ten,2,1797720741689652400,straight-long,152,0,14,292,182.541,1,1,0,unstable final centres
+first-ten,3,1797720808505318100,cut-long,140,0,9,265,173.812,1,1,1,check pocket identity
+first-ten,4,1797720874742602400,straight-long,140,0,7,262,,1,1,1,check pocket identity
+first-ten,5,1797720881350851800,straight-short,139,0,6,201,149.022,1,1,1,check pocket identity
+first-ten,6,1797720887927399100,straight-short,209,0,5,237,,1,1,1,
+first-ten,7,1797720939158374300,break,205,0,16,535,283.181,0,0,0,packed break | reverse identity mismatch | ambiguous assignments
+first-ten,8,1797720984198803900,straight-short,143,0,14,279,181.604,1,1,1,check pocket identity
+first-ten,9,1797720993404717200,cut-long,163,0,13,386,226.905,1,1,1,check pocket identity
+first-ten,10,1797721001411169300,cut-short,208,0,12,357,214.977,1,0,1,
+side-01,1,1797765345014831900,break,203,0,16,535,277.906,0,0,0,packed break
+side-01,2,1797765379355301100,cut-short,206,0,15,286,180.723,1,1,0,
+side-01,3,1797765438746227900,straight-long,143,0,12,323,194.821,1,1,0,check pocket identity
+side-01,4,1797765445931158300,side-probe,207,0,11,307,189.119,1,1,0,
+side-01,5,1797765484966032000,straight-short,203,0,9,224,115.816,1,1,0,
+side-01,6,1797765505516608300,cut-short,218,0,9,280,181.124,1,0,0,unassigned final detections
+side-01,7,1797765539555831900,cut-short,184,0,8,247,167.511,1,1,0,check pocket identity
+side-01,8,1797765547324767800,side-probe,206,0,7,334,205.509,1,1,0,unresolved balls | unassigned final detections
+side-01,9,1797765585955674600,cut-long,211,0,7,364,214.156,0,0,0,
+side-01,10,1797765642461653700,break,206,0,16,535,280.15,0,0,0,packed break
+side-02,1,1797765758227312500,straight-short,154,0,12,201,148.58,1,1,0,
+side-02,2,1797765794759644400,cut-short,206,0,12,301,190.524,1,1,0,launch not verified
+side-02,3,1797765907321799600,kick,207,0,8,365,215.731,0,0,0,unresolved balls | unassigned final detections
+side-02,4,1797765942688023200,kick,207,0,8,423,,0,0,0,launch not verified | unresolved balls | unassigned final detections
+side-02,5,1797765986491574100,contact,160,0,17,235,,1,1,0,unresolved balls | moving track gaps | invalid starting count
+side-02,6,1797766064447771500,kick,205,0,12,355,,0,0,0,launch not verified | reverse identity mismatch | ambiguous assignments | unresolved balls | moving track gaps | unassigned final detections | low detection coverage
+side-02,7,1797766091863024600,kick,140,0,8,189,143.392,0,0,0,check pocket identity | unassigned final detections
+side-02,8,1797766180176000900,kick,152,0,15,238,166.019,0,0,0,unresolved balls | moving track gaps | low detection coverage
+side-02,9,1797766226087620800,kick,207,0,12,355,207.065,0,0,0,unresolved balls | unassigned final detections | low detection coverage
+side-02,10,1797766274431713300,kick,144,0,9,470,,0,0,0,launch not verified | check pocket identity | unresolved balls
+side-03,1,1797784176876612400,break,206,0,16,535,277.678,0,0,0,packed break
+side-03,2,1797784200245771300,kick,205,0,16,470,,0,0,0,launch not verified
+side-03,3,1797784238586606800,kick,205,0,14,411,231.983,0,0,0,launch not verified
+side-03,4,1797784282320872300,kick,207,0,14,375,219.037,0,0,0,launch not verified | unassigned final detections
+side-03,5,1797784315446716100,kick,140,0,14,363,214.602,0,0,0,launch not verified | check pocket identity | unassigned final detections
+side-03,6,1797784349718285600,kick,207,0,14,364,213.69,0,0,0,unresolved balls | unassigned final detections
+side-03,7,1797784394202851300,kick,141,0,12,235,162.91,0,0,0,launch not verified | check pocket identity | unassigned final detections
+side-03,8,1797784446997604800,kick,197,0,8,366,214.914,0,0,0,unresolved balls | moving track gaps | unassigned final detections
+side-03,9,1797784485349656700,kick,139,0,8,365,215.64,0,0,0,launch not verified | check pocket identity | unassigned final detections
+side-03,10,1797784549514408300,kick,206,0,17,419,237.451,0,0,0,launch not verified | unresolved balls | unstable final centres | moving track gaps | invalid starting count
