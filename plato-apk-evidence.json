@@ -1,0 +1,689 @@
+{
+  "package": "com.plato.android",
+  "version": "7.10.0",
+  "build": 1522,
+  "apks": [
+    {
+      "name": "base.apk",
+      "sha256": "6023997e65e2545e9e57b7a305a3781d1500d5792d2d5ce5c297f887a8a271f3",
+      "size": 58986556,
+      "entries": 2352,
+      "gameFiles": [
+        "assets/web-apps/prod/match-monsters.zip"
+      ]
+    },
+    {
+      "name": "split_assetPackIap.apk",
+      "sha256": "3343421ec68ad69269f38f3443e8c71fae345db8da10a69d8bcfbb9fc6dbb145",
+      "size": 195895594,
+      "entries": 13633,
+      "gameFiles": []
+    },
+    {
+      "name": "split_config.arm64_v8a.apk",
+      "sha256": "16427c1ca0f29972caa98a5b2a48c0976ee574815ca88bc43f7a73c4b9d9b6dd",
+      "size": 20739580,
+      "entries": 19,
+      "gameFiles": []
+    },
+    {
+      "name": "split_config.xxxhdpi.apk",
+      "sha256": "2f9a894fa6e0ae0a8425cda35dff3a41da467d1ebc2a78fc5c98c6cffa246939",
+      "size": 3046515,
+      "entries": 201,
+      "gameFiles": []
+    }
+  ],
+  "nativeFileOffsets": {
+    "/game/main.js": "0xc44709",
+    "No game logic. Realpath.": "0xc44717",
+    "No game logic. Read error:": "0xc2b144",
+    "onTurnChanged": "0xc447b0",
+    "setGameLogic": "0x8a85dd",
+    "v8::": "0xc2680a",
+    "/index.js": "0xc6c555"
+  },
+  "plainTextMatches": {
+    "billiard": [
+      [
+        "base.apk!/emojis.json",
+        151585
+      ],
+      [
+        "base.apk!/emojis.json",
+        151670
+      ]
+    ],
+    "cue_ball": [
+      [
+        "split_assetPackIap.apk!/assets/files.txt",
+        482221
+      ],
+      [
+        "split_assetPackIap.apk!/META-INF/BNDLTOOL.SF",
+        818991
+      ],
+      [
+        "split_assetPackIap.apk!/META-INF/MANIFEST.MF",
+        818883
+      ]
+    ],
+    "/game/main.js": [
+      [
+        "split_config.arm64_v8a.apk!/lib/arm64-v8a/libsonic.so",
+        12863241
+      ]
+    ]
+  },
+  "search": "(/game/main\\.js|cueball|cue_ball|poolphysics|ballvelocity|ballradius|cushionrestitution|pool/game/|billiard|pool\\.js)",
+  "dexEvidence": [
+    {
+      "method": "Lc53;->d()Ljava/lang/String;",
+      "dex": "classes.dex",
+      "instructions": [
+        [
+          0,
+          "iget-object",
+          "v2, v2, Lc53;->a Landroid/content/Context;"
+        ],
+        [
+          4,
+          "invoke-virtual",
+          "v2, Landroid/content/Context;->getFilesDir()Ljava/io/File;"
+        ],
+        [
+          10,
+          "move-result-object",
+          "v2"
+        ],
+        [
+          12,
+          "invoke-virtual",
+          "v2, Ljava/io/File;->toString()Ljava/lang/String;"
+        ],
+        [
+          18,
+          "move-result-object",
+          "v2"
+        ],
+        [
+          20,
+          "invoke-virtual",
+          "v2, Ljava/lang/Object;->getClass()Ljava/lang/Class;"
+        ],
+        [
+          26,
+          "sget-object",
+          "v0, Ljava/io/File;->separator Ljava/lang/String;"
+        ],
+        [
+          30,
+          "const-string",
+          "v1, \"g\""
+        ],
+        [
+          34,
+          "invoke-static",
+          "v2, v0, v1, Lxc1;->p(Ljava/lang/String; Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;"
+        ],
+        [
+          40,
+          "move-result-object",
+          "v2"
+        ],
+        [
+          42,
+          "return-object",
+          "v2"
+        ]
+      ]
+    },
+    {
+      "method": "Lcom/playchat/ui/customview/gameview/GameView;->b()Z",
+      "dex": "classes.dex",
+      "instructions": [
+        [
+          0,
+          "new-instance",
+          "v0, Ljava/io/File;"
+        ],
+        [
+          4,
+          "iget-object",
+          "v1, v7, Lcom/playchat/ui/customview/gameview/GameView;->y Lc53;"
+        ],
+        [
+          8,
+          "invoke-virtual",
+          "v1, Lc53;->d()Ljava/lang/String;"
+        ],
+        [
+          14,
+          "move-result-object",
+          "v1"
+        ],
+        [
+          16,
+          "iget-object",
+          "v2, v7, Lcom/playchat/ui/customview/gameview/GameView;->z Ljava/lang/String;"
+        ],
+        [
+          20,
+          "invoke-direct",
+          "v0, v1, v2, Ljava/io/File;-><init>(Ljava/lang/String; Ljava/lang/String;)V"
+        ],
+        [
+          26,
+          "iput-object",
+          "v0, v7, Lcom/playchat/ui/customview/gameview/GameView;->C Ljava/io/File;"
+        ],
+        [
+          30,
+          "new-instance",
+          "v0, Ljava/io/File;"
+        ],
+        [
+          34,
+          "iget-object",
+          "v1, v7, Lcom/playchat/ui/customview/gameview/GameView;->C Ljava/io/File;"
+        ],
+        [
+          38,
+          "const-string",
+          "v2, \"dictionary.json\""
+        ],
+        [
+          42,
+          "invoke-direct",
+          "v0, v1, v2, Ljava/io/File;-><init>(Ljava/io/File; Ljava/lang/String;)V"
+        ],
+        [
+          48,
+          "invoke-virtual",
+          "v0, Ljava/io/File;->exists()Z"
+        ]
+      ]
+    },
+    {
+      "method": "Lcom/playchat/Sonic;->onInitialize(Lcom/playchat/ui/customview/gameview/GameView; [B I Z Ljq6; Lf89;)Z",
+      "dex": "classes.dex",
+      "instructions": [
+        [
+          120,
+          "const-string",
+          "v7, \"Load main\""
+        ],
+        [
+          124,
+          "invoke-virtual",
+          "v9, v7, Lf89;->f(Ljava/lang/String;)Lf89;"
+        ],
+        [
+          130,
+          "move-result-object",
+          "v7"
+        ],
+        [
+          132,
+          "if-eqz",
+          "v7, +00eh"
+        ],
+        [
+          136,
+          "invoke-virtual",
+          "v3, Lcom/playchat/Sonic;->native_loadMain()Z"
+        ],
+        [
+          142,
+          "move-result",
+          "v1"
+        ],
+        [
+          144,
+          "invoke-static",
+          "v1, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;"
+        ],
+        [
+          150,
+          "move-result-object",
+          "v1"
+        ],
+        [
+          152,
+          "invoke-virtual",
+          "v7, v8, Lf89;->b(Ljava/lang/String;)V"
+        ],
+        [
+          158,
+          "goto",
+          "+9h"
+        ],
+        [
+          160,
+          "invoke-virtual",
+          "v3, Lcom/playchat/Sonic;->native_loadMain()Z"
+        ]
+      ]
+    },
+    {
+      "method": "Lcom/playchat/Sonic;->syncSessionLocalState([B I)V",
+      "dex": "classes.dex",
+      "instructions": [
+        [
+          0,
+          "if-eqz",
+          "v3, +00ch"
+        ],
+        [
+          4,
+          "array-length",
+          "v0, v3"
+        ],
+        [
+          6,
+          "const/4",
+          "v1, 2"
+        ],
+        [
+          8,
+          "if-gt",
+          "v0, v1, +003h"
+        ],
+        [
+          12,
+          "goto",
+          "+6h"
+        ],
+        [
+          14,
+          "const/4",
+          "v0, 1"
+        ],
+        [
+          16,
+          "invoke-virtual",
+          "v2, v3, v4, v0, Lcom/playchat/Sonic;->syncSession([B I Z)V"
+        ],
+        [
+          22,
+          "return-void",
+          ""
+        ],
+        [
+          24,
+          "iget-object",
+          "v3, v2, Lcom/playchat/Sonic;->game_view Lcom/playchat/ui/customview/gameview/GameView;"
+        ],
+        [
+          28,
+          "invoke-virtual",
+          "v3, Lcom/playchat/ui/customview/gameview/GameView;->getPsession()Lm96;"
+        ],
+        [
+          34,
+          "move-result-object",
+          "v3"
+        ],
+        [
+          36,
+          "iget-object",
+          "v3, v3, Lm96;->o Lorg/json/JSONObject;"
+        ],
+        [
+          40,
+          "invoke-direct",
+          "v2, v3, v4, Lcom/playchat/Sonic;->initializeSession(Lorg/json/JSONObject; I)V"
+        ],
+        [
+          46,
+          "return-void",
+          ""
+        ]
+      ]
+    },
+    {
+      "method": "Lcom/playchat/Sonic;->isInvalidGameState([B Z)Z",
+      "dex": "classes.dex",
+      "instructions": [
+        [
+          0,
+          "const/4",
+          "v0, 1"
+        ],
+        [
+          2,
+          "if-eqz",
+          "v7, +0a4h"
+        ],
+        [
+          6,
+          "new-instance",
+          "v1, Ljava/lang/String;"
+        ],
+        [
+          10,
+          "sget-object",
+          "v2, Ljava/nio/charset/StandardCharsets;->UTF_8 Ljava/nio/charset/Charset;"
+        ],
+        [
+          14,
+          "invoke-direct",
+          "v1, v7, v2, Ljava/lang/String;-><init>([B Ljava/nio/charset/Charset;)V"
+        ],
+        [
+          20,
+          "new-instance",
+          "v2, Lorg/json/JSONObject;"
+        ],
+        [
+          24,
+          "invoke-direct",
+          "v2, v1, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V"
+        ]
+      ]
+    },
+    {
+      "method": "Lcom/playchat/Sonic;->syncSession([B I Z)V",
+      "dex": "classes.dex",
+      "instructions": [
+        [
+          72,
+          "new-instance",
+          "v5, Ljava/lang/String;"
+        ],
+        [
+          76,
+          "sget-object",
+          "v0, Ljava/nio/charset/StandardCharsets;->UTF_8 Ljava/nio/charset/Charset;"
+        ],
+        [
+          80,
+          "invoke-direct",
+          "v5, v3, v0, Ljava/lang/String;-><init>([B Ljava/nio/charset/Charset;)V"
+        ],
+        [
+          86,
+          "goto",
+          "+2h"
+        ],
+        [
+          88,
+          "const/4",
+          "v5, 0"
+        ],
+        [
+          90,
+          "invoke-virtual",
+          "v2, v5, v4, Lcom/playchat/Sonic;->native_syncSession(Ljava/lang/String; I)V"
+        ],
+        [
+          96,
+          "const/4",
+          "v3, 0"
+        ],
+        [
+          98,
+          "iput-boolean",
+          "v3, v2, Lcom/playchat/Sonic;->deserializing Z"
+        ]
+      ]
+    },
+    {
+      "method": "Lcom/playchat/Sonic;->initializeSession(Lorg/json/JSONObject; I)V",
+      "dex": "classes.dex",
+      "instructions": [
+        [
+          0,
+          "iput",
+          "v2, v0, Lcom/playchat/Sonic;->my_seat I"
+        ],
+        [
+          4,
+          "invoke-virtual",
+          "v1, Lorg/json/JSONObject;->toString()Ljava/lang/String;"
+        ],
+        [
+          10,
+          "move-result-object",
+          "v1"
+        ],
+        [
+          12,
+          "invoke-virtual",
+          "v0, v1, v2, Lcom/playchat/Sonic;->native_initializeSession(Ljava/lang/String; I)V"
+        ]
+      ]
+    },
+    {
+      "method": "Lcom/playchat/Sonic;->move(I Ljava/lang/String; I [B)V",
+      "dex": "classes.dex",
+      "instructions": [
+        [
+          0,
+          "invoke-direct",
+          "v0, v4, Lcom/playchat/Sonic;->buildRevealedStringFromBytes([B)Ljava/lang/String;"
+        ],
+        [
+          6,
+          "move-result-object",
+          "v4"
+        ],
+        [
+          8,
+          "invoke-virtual",
+          "v0, v1, v2, v3, v4, Lcom/playchat/Sonic;->native_move(I Ljava/lang/String; I Ljava/lang/String;)V"
+        ]
+      ]
+    },
+    {
+      "method": "Lcom/playchat/Sonic;->onDrawFrame()V",
+      "dex": "classes.dex",
+      "instructions": [
+        [
+          0,
+          "iget-boolean",
+          "v0, v2, Lcom/playchat/Sonic;->dead Z"
+        ],
+        [
+          4,
+          "if-eqz",
+          "v0, +003h"
+        ],
+        [
+          8,
+          "return-void",
+          ""
+        ],
+        [
+          10,
+          "invoke-static",
+          "Landroid/os/SystemClock;->elapsedRealtimeNanos()J"
+        ],
+        [
+          16,
+          "invoke-virtual",
+          "v2, Lcom/playchat/Sonic;->native_onDrawFrame()V"
+        ]
+      ]
+    },
+    {
+      "method": "Lcom/playchat/Sonic;->saveLocalState(Ljava/lang/String;)V",
+      "dex": "classes.dex",
+      "instructions": [
+        [
+          0,
+          "iput-object",
+          "v1, v0, Lcom/playchat/Sonic;->local_data Ljava/lang/String;"
+        ],
+        [
+          4,
+          "return-void",
+          ""
+        ]
+      ]
+    },
+    {
+      "method": "Lcom/playchat/Sonic;->destroy()V",
+      "dex": "classes.dex",
+      "instructions": [
+        [
+          16,
+          "iget",
+          "v0, v6, Lcom/playchat/Sonic;->my_seat I"
+        ],
+        [
+          20,
+          "iget-boolean",
+          "v1, v6, Lcom/playchat/Sonic;->dead Z"
+        ],
+        [
+          24,
+          "invoke-virtual",
+          "v6, v0, v1, Lcom/playchat/Sonic;->native_destroy(I Z)Ljava/lang/String;"
+        ],
+        [
+          30,
+          "move-result-object",
+          "v0"
+        ],
+        [
+          32,
+          "if-eqz",
+          "v0, +014h"
+        ],
+        [
+          36,
+          "iget-object",
+          "v1, v6, Lcom/playchat/Sonic;->game_view Lcom/playchat/ui/customview/gameview/GameView;"
+        ],
+        [
+          40,
+          "if-eqz",
+          "v1, +010h"
+        ],
+        [
+          44,
+          "iget-object",
+          "v2, v6, Lcom/playchat/Sonic;->local_data Ljava/lang/String;"
+        ],
+        [
+          48,
+          "sget-object",
+          "v3, Lfp;->f Landroid/os/Handler;"
+        ],
+        [
+          52,
+          "new-instance",
+          "v4, Ls;"
+        ],
+        [
+          56,
+          "const/16",
+          "v5, 15"
+        ],
+        [
+          60,
+          "invoke-direct",
+          "v4, v1, v0, v2, v5, Ls;-><init>(Ljava/lang/Object; Ljava/lang/Object; Ljava/lang/Object; I)V"
+        ],
+        [
+          66,
+          "invoke-virtual",
+          "v3, v4, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z"
+        ]
+      ]
+    },
+    {
+      "method": "Ls;->run()V",
+      "dex": "classes.dex",
+      "instructions": [
+        [
+          1278,
+          "check-cast",
+          "v3, Lcom/playchat/ui/customview/gameview/GameView;"
+        ],
+        [
+          1282,
+          "iget-object",
+          "v5, v0, Ls;->x Ljava/lang/Object;"
+        ],
+        [
+          1286,
+          "check-cast",
+          "v5, Ljava/lang/String;"
+        ],
+        [
+          1290,
+          "iget-object",
+          "v0, v0, Ls;->y Ljava/lang/Object;"
+        ],
+        [
+          1294,
+          "check-cast",
+          "v0, Ljava/lang/String;"
+        ],
+        [
+          1298,
+          "iget-object",
+          "v3, v3, Lcom/playchat/ui/customview/gameview/GameView;->B Lm96;"
+        ],
+        [
+          1302,
+          "sget-object",
+          "v7, Ljava/nio/charset/StandardCharsets;->UTF_8 Ljava/nio/charset/Charset;"
+        ],
+        [
+          1306,
+          "invoke-virtual",
+          "v5, v7, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B"
+        ],
+        [
+          1312,
+          "move-result-object",
+          "v5"
+        ],
+        [
+          1314,
+          "iput-object",
+          "v5, v3, Lm96;->p [B"
+        ],
+        [
+          1318,
+          "if-eqz",
+          "v0, +004h"
+        ],
+        [
+          1322,
+          "iput-object",
+          "v0, v3, Lm96;->r Ljava/lang/String;"
+        ]
+      ]
+    },
+    {
+      "method": "Lm96;->toString()Ljava/lang/String;",
+      "dex": "classes.dex",
+      "instructions": [
+        [
+          344,
+          "const-string",
+          "v1, \", state (first 100): \""
+        ],
+        [
+          348,
+          "invoke-virtual",
+          "v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;"
+        ],
+        [
+          354,
+          "iget-object",
+          "v1, v9, Lm96;->p [B"
+        ],
+        [
+          358,
+          "if-eqz",
+          "v1, +04fh"
+        ]
+      ]
+    }
+  ]
+}

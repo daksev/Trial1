@@ -1,0 +1,51 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pool | Pocket review</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1060px;background:#101a20;color:#edf4f2;padding:25px;font:15px/1.5 "Segoe UI",sans-serif}h1{font-size:30px;margin:6px 0}h2{font-size:20px}p{color:#bfcdd3}small,a,.yes{color:#76e3c9}.no{color:#ffc184}button,select{background:#20323d;border:1px solid #42535d;color:inherit;padding:9px;border-radius:6px;cursor:pointer}select,input{width:100%;margin-bottom:10px}input{accent-color:#76e3c9}main{display:grid;grid-template-columns:1fr 1fr;gap:26px}canvas{width:100%;border-radius:8px}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid #32414b;padding:9px;text-align:right}th{font-size:13px}strong{color:white}#stamp{margin-left:10px}section{border-top:1px solid #32414b;padding-top:10px;margin-top:24px}@media(max-width:730px){main{grid-template-columns:1fr}td,th{padding:5px}}
+</style>
+<small>POOL &nbsp; / &nbsp; CALIBRATION</small>
+<h1>What happens at the pocket?</h1>
+<p>20 recorded attempts &nbsp; &middot; &nbsp; 4 rebounds &nbsp; &middot; &nbsp; 1 scratch near the opening</p>
+<main><div><select id="clips" aria-label="Pocket event"></select><canvas width="680" height="620" id="view"></canvas>
+<input type="range" id="slide" aria-label="Video frame">
+<button id="prev">Previous</button> <button id="next">Next</button> <button id="reset">Impact</button><span id="stamp"></span></div>
+<div><h2 id="name"></h2><p id="desc"></p>
+<p>The turquoise line follows the bright cue ball through the opening. The hollow guide ring can look like a ball to the detector. Step through the recorded frames to check the track.</p>
+<h2>Local prediction loss</h2><div id="loss"></div>
+<p>Lower is better. The score combines rebound direction and short-range position. A wrong pocket costs 60. Each recording was excluded from its own fit. These scores are in different units from the full-shot errors below.</p>
+<a href="Pool/review/side-01/index.html">First ten new attempts</a> &nbsp; <a href="Pool/review/side-02/index.html">Second ten</a></div></main>
+<section><h2>Seven original shots</h2>
+<p>Mean resting error / mean trajectory error in pixels. Green requires both below 10 and all pockets correct. No experimental model was deployed.</p>
+<table><thead><tr><th>Shot</th><th>Retained</th><th>Pocket width</th><th>Extra full shots</th></tr></thead><tbody id="results"></tbody></table>
+<p><a href="Pool Frame Review.html">Original frame review</a> &nbsp; <a href="Pool/CALIBRATION.md">Methods and sources</a></p></section>
+<script>
+const {clips,scores,folds}=/*DATA*/null;
+const el=id=>document.getElementById(id),sel=el('clips'),bar=el('slide'),ctx=el('view').getContext('2d');
+let w,seq=0;
+clips.forEach((v,i)=>sel.add(new Option(v.batch+' / shot '+v.n+' - '+(v.pot?'Scratch':v.rattle?'Multiple rebounds':'Rebound'),i)));
+function show(k){
+ k=Math.max(+bar.min,Math.min(+bar.max,k));bar.value=k;
+ el('stamp').textContent='Frame '+k+' / '+Math.round(w.times[k]-w.times[w.frame])+' ms';
+ const im=new Image(),ticket=++seq;
+ im.onload=()=>{
+  if(ticket!==seq)return;
+  const x=w.side===264?0:540,y=668;
+  ctx.drawImage(im,x,y,340,310,0,0,680,620);
+  ctx.strokeStyle='#54ffe6';ctx.lineWidth=3;ctx.beginPath();
+  w.track.filter(p=>p[0]<=k).forEach(([i,a,b])=>ctx.lineTo(2*(a-190-x),2*(b-670-y)));ctx.stroke();
+ };
+ im.src=w.folder+String(k).padStart(4,'0')+'.jpg';
+}
+function selectClip(){
+ w=clips[+sel.value];bar.min=w.frame-7;bar.max=Math.min(w.times.length-1,w.frame+(w.pot?31:18));
+ el('name').textContent=(w.side===264?'Left':'Right')+' side pocket';
+ el('desc').textContent=w.rattle?'The cue disappears from the standard track for six frames. It crosses the opening, changes direction twice inside it and returns to the table.':w.pot?'The cue passes behind the cloth. The last visible point inside the pocket is not a resting position.':'The cue changes direction at the edge. The camera samples on either side of impact, so the exact contact time is uncertain.';
+ const z=folds.find(f=>f.id===w.id&&f.frame===w.frame);
+ el('loss').innerHTML=Object.entries({old:'Original',width:'Width only',dynamic:'Delayed contact',clock:'Fixed interval'}).map(([k,v])=>v+' &nbsp; <strong>'+z[k].toFixed(2)+'</strong>').join('<br>');
+ show(w.frame+(w.rattle?4:0));
+}
+sel.onchange=selectClip;bar.oninput=()=>show(+bar.value);
+el('prev').onclick=()=>show(+bar.value-1);el('next').onclick=()=>show(+bar.value+1);el('reset').onclick=()=>show(w.frame);
+el('results').innerHTML=scores.map(([n,...vs])=>'<tr><td>'+n+'</td>'+vs.map(v=>'<td class="'+(v.ok?'yes':'no')+'">'+v.a.toFixed(2)+' / '+v.b.toFixed(2)+'</td>').join('')+'</tr>').join('');
+sel.value=String(Math.max(0,clips.findIndex(v=>v.rattle))); selectClip();
+</script>

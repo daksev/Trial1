@@ -1,0 +1,57 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pool | Geometry and timing</title>
+<style>
+*{box-sizing:border-box}body{max-width:1080px;margin:auto;padding:28px;background:#0d181b;color:#e3eeee;font:15px/1.5 "Segoe UI",sans-serif}h1{font-size:30px;margin:6px 0}h2{font-size:20px;margin-top:8px}p{color:#bbced0}a,small,.ok{color:#66e8bc}a{margin-right:16px}main{display:grid;grid-template-columns:310px minmax(0,1fr);gap:32px}section,aside{border-top:1px solid #335054;margin-top:22px;padding-top:14px}select{color:white;background:#193136;border:1px solid #416568;border-radius:6px;padding:8px;width:100%}svg{display:block;width:100%}#board{max-height:510px;margin:12px auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid #284346;padding:6px;text-align:right}th{font-size:13px;color:#b1ccce}b{color:#fff}.warn{color:#ffbc77}.chart{background:#152529;border-radius:8px;padding:14px;margin-top:10px}#readout{min-height:44px}#board polygon{cursor:pointer}@media(max-width:720px){body{padding:14px}main{grid-template-columns:1fr}#board{max-height:340px}}
+</style>
+<small>POOL &nbsp; / &nbsp; SYSTEM IDENTIFICATION</small>
+<h1>Table geometry and motion timing</h1>
+<a href="Pool Frame Review.html">Replay seven shots</a><a href="Pool Pocket Review.html">Inspect pocket contacts</a>
+<main><div><aside><h2>Six measured openings</h2>
+<select id="hole" aria-label="Pocket"></select><svg id="board" viewBox="175 650 910 1690"></svg>
+<div id="readout"></div><p>Black outlines follow the visible openings in the median of 20 table captures. Gold marks the cushion ends. Dashed arcs show the side contact radius for the centre of a ball.</p>
+<p>The cutouts show the artwork. The collision model keeps the older corner response because the measured bevels increased error on 70 archived approaches.</p></aside></div>
+<div><section><h2>90 Hz is the best estimate</h2>
+<p id="info"></p><select id="flight" aria-label="Motion segment"></select>
+<div class="chart"><small>CUE TRAVEL PER CAPTURED FRAME &nbsp; / &nbsp; PX</small><svg id="bars" viewBox="0 0 640 158"></svg><div id="legend"></div></div>
+<p>The alternating distances show one or two steps between most frames. The fit corrects for gradual slowing and uses the phone's timestamps. It cannot rule out finer internal steps that never appear separately in the video.</p>
+<div class="chart"><small>DEVIATION FROM WHOLE STEPS &nbsp; / &nbsp; LOWER IS BETTER</small><svg id="scan" viewBox="0 0 640 153"></svg></div>
+<p id="rate"></p></section>
+<section><h2>Held-out shots</h2><table><thead><tr><th>Shot</th><th>Old final</th><th>New final</th><th>New path</th><th>Pocket errors</th></tr></thead><tbody id="results"></tbody></table>
+<p id="pass"></p></section></div></main>
+<script>
+const {geometry:g,timing:t,screen:rates,seven,params}=/*DATA*/null;
+const el=s=>document.getElementById(s),fmt=x=>x.toFixed(2);
+const names=['Top left','Top right','Middle left','Middle right','Bottom left','Bottom right'];
+const line=(x,y,u,v)=>'<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+v+'" stroke="#fdc779" stroke-width="8" stroke-linecap="round"/>';
+const label=(x,y,s)=>'<text x="'+x+'" y="'+y+'" fill="#ccdfdf" font-size="15" text-anchor="middle">'+s+'</text>';
+const picker=el('hole');names.forEach((s,i)=>picker.add(new Option(s,i)));
+function board(){
+ const f=g.faces,n=+picker.value;
+ let z='<rect x="190" y="670" width="880" height="1650" rx="26" fill="#163831"/><rect x="244" y="717" width="775" height="1553" fill="#215349"/>';
+ f.forEach(a=>{const e=a.ends;if(a.x){
+ z+=line(a.x,e[0],a.x,e[1])+line(a.x,e[2],a.x,e[3]);
+ for(const y of e.slice(1,3))z+='<circle cx="'+a.x+'" cy="'+y+'" r="'+params.radius+'" stroke="white" fill="none" stroke-width="4" stroke-dasharray="6 4"/>';
+ }else z+=line(e[0],a.y,e[1],a.y)});
+ g.pockets.forEach((a,i)=>z+='<polygon data-id="'+i+'" points="'+a.polygon.map(p=>p.join(',')).join(' ')+'" fill="#071013" stroke="'+(i===n?'#6affe1':'#57726f')+'" stroke-width="6"/>');
+ el('board').innerHTML=z;
+ const p=g.pockets[n];
+ el('readout').innerHTML='<b>Ellipse centre</b> &nbsp; ('+p.center.join(', ')+') px<br><b>Diameters</b> &nbsp; '+p.diameters.join(' &times; ')+' px';
+}
+picker.onchange=board;picker.value='2';board();
+el('board').onclick=e=>{if(e.target.dataset.id!=null){picker.value=e.target.dataset.id;board()}};
+el('info').innerHTML='<b>'+t.intervals+' intervals across five straight runs</b> at a median capture rate of '+fmt(t.fps)+' fps. The pooled motion estimate is '+fmt(t.pooled)+' Hz. A 90 Hz update takes 11.11 ms.';
+const flight=el('flight');
+t.flights.forEach((f,i)=>flight.add(new Option('Frames '+f.first+' to '+f.last+'  /  '+fmt(f.hz)+' Hz',i)));
+function update(){
+ const f=t.flights[+flight.value],w=620/f.steps.length,max=Math.max(...f.displacements);
+ el('bars').innerHTML=f.steps.map((n,i)=>{const a=f.displacements[i],h=120*a/max;
+ return '<rect x="'+(10+i*w)+'" y="'+(130-h)+'" width="'+(w*.82)+'" height="'+h+'" fill="'+(n===1?'#6de6be':n===2?'#7aa9ff':'#ffb666')+'"><title>'+fmt(a)+' px / '+n+' steps</title></rect>'}).join('')+label(34,150,f.first)+label(606,150,f.last);
+ el('legend').innerHTML='<span class="ok">1 step</span> &nbsp; <span style="color:#7aa9ff">2 steps</span> &nbsp; <span class="warn">Other</span>';
+}
+flight.onchange=update;flight.value='2';update();
+const xx=i=>34+(i-30)*2.72;
+el('scan').innerHTML='<polyline stroke="#66e8bc" stroke-width="2.5" fill="none" points="'+Object.keys(t.rates).map(k=>xx(k)+','+(123-t.rates[k]*420)).join(' ')+'"/>'+[30,60,90,120,150,180,210,240].map(n=>label(xx(n),145,n+' Hz')).join('');
+el('rate').textContent='The scan tested 30 to 240 Hz. Median deviation at 90 Hz was '+fmt(t.residual[0])+' ms. A second analysis using a cubic distance curve instead of the drag law also chose '+t.cubicHz+' Hz. On five isolated pocket events the 45 and 90 Hz models scored '+fmt(rates.find(r=>r.hz===45).mean)+' and '+fmt(rates.find(r=>r.hz===90).mean)+' in a mixed contact loss. Those events alone cannot identify the clock.';
+el('results').innerHTML=seven.map(s=>'<tr class="'+(s.passed?'ok':'warn')+'">'+[s.shot,fmt(s.prior),fmt(s.endpoint),fmt(s.path),s.wrong].map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('');
+el('pass').textContent=seven.filter(s=>s.passed).length+' of 7 passed. Resting and trajectory errors are means in native pixels. Each test shot was excluded from its own calibration. The new response applies only near side openings.';
+</script>

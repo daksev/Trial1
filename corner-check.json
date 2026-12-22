@@ -1,0 +1,15 @@
+{
+  "old": {
+    "cases": 70,
+    "returns": 18,
+    "wrong": 2,
+    "cappedMean": 9.88688099013154
+  },
+  "visual": {
+    "cases": 70,
+    "returns": 18,
+    "wrong": 2,
+    "cappedMean": 11.643287198907444
+  },
+  "enable": false
+}

@@ -1,0 +1,177 @@
+2026-12-19T20:56:08.218087 PID 29360
+Traceback (most recent call last):
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Pool\session.py", line 92, in session
+    try:result=play(stop=stop)
+               ^^^^^^^^^^^^^^^
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Pool\player.py", line 138, in play
+    f,im=frame()
+         ^^^^^^^
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Pool\player.py", line 127, in frame
+    f=device.frame(seq,5);seq=f.number
+      ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\AndroidEngine\realtime.py", line 108, in frame
+    if self.error:raise RuntimeError(str(self.error))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: USB video closed
+2026-12-19T20:56:08.259625 PID 29360
+Traceback (most recent call last):
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Pool\runner.py", line 41, in run
+    action()
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Pool\session.py", line 111, in <lambda>
+    sys.exit(run(lambda: session(None if '--calibrate' in sys.argv else 3)))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Pool\session.py", line 98, in session
+    if result!='complete' and not finished(np.asarray(capture('com.plato.android'))):return
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Phone\bridge.py", line 20, in capture
+    if package and focus()!=package:raise ValueError('Open the calibrated game on the phone.')
+                   ^^^^^^^
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Phone\bridge.py", line 15, in focus
+    m=re.search(rb'mCurrentFocus=.*? u\d+ ([\w.]+)/',adb('shell','dumpsys','window','windows'))
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Phone\bridge.py", line 13, in adb
+    return run(['adb',*args])
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Phone\bridge.py", line 10, in run
+    if p.returncode: raise ValueError('Command failed: '+Path(args[0]).name+'. Check the connection and configuration.')
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Command failed: adb. Check the connection and configuration.
+2026-12-19T21:50:08.358149 PID 31064
+Traceback (most recent call last):
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Pool\session.py", line 92, in session
+    try:result=play(stop=stop)
+               ^^^^^^^^^^^^^^^
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Pool\player.py", line 227, in play
+    f,current=frame()
+              ^^^^^^^
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Pool\player.py", line 127, in frame
+    f=device.frame(seq,5);seq=f.number
+      ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\AndroidEngine\realtime.py", line 108, in frame
+    if self.error:raise RuntimeError(str(self.error))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: USB video closed
+2026-12-19T21:50:08.402771 PID 31064
+Traceback (most recent call last):
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Pool\runner.py", line 41, in run
+    action()
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Pool\session.py", line 111, in <lambda>
+    sys.exit(run(lambda: session(None if '--calibrate' in sys.argv else 3)))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Pool\session.py", line 98, in session
+    if result!='complete' and not finished(np.asarray(capture('com.plato.android'))):return
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Phone\bridge.py", line 20, in capture
+    if package and focus()!=package:raise ValueError('Open the calibrated game on the phone.')
+                   ^^^^^^^
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Phone\bridge.py", line 15, in focus
+    m=re.search(rb'mCurrentFocus=.*? u\d+ ([\w.]+)/',adb('shell','dumpsys','window','windows'))
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Phone\bridge.py", line 13, in adb
+    return run(['adb',*args])
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Phone\bridge.py", line 10, in run
+    if p.returncode: raise ValueError('Command failed: '+Path(args[0]).name+'. Check the connection and configuration.')
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Command failed: adb. Check the connection and configuration.
+2026-12-19T22:44:08.706050 PID 21560
+Traceback (most recent call last):
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Pool\session.py", line 92, in session
+    try:result=play(stop=stop)
+               ^^^^^^^^^^^^^^^
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Pool\player.py", line 138, in play
+    f,im=frame()
+         ^^^^^^^
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Pool\player.py", line 127, in frame
+    f=device.frame(seq,5);seq=f.number
+      ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\AndroidEngine\realtime.py", line 108, in frame
+    if self.error:raise RuntimeError(str(self.error))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: USB video closed
+2026-12-19T22:44:08.754225 PID 21560
+Traceback (most recent call last):
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Pool\runner.py", line 41, in run
+    action()
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Pool\session.py", line 111, in <lambda>
+    sys.exit(run(lambda: session(None if '--calibrate' in sys.argv else 3)))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Pool\session.py", line 98, in session
+    if result!='complete' and not finished(np.asarray(capture('com.plato.android'))):return
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Phone\bridge.py", line 20, in capture
+    if package and focus()!=package:raise ValueError('Open the calibrated game on the phone.')
+                   ^^^^^^^
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Phone\bridge.py", line 15, in focus
+    m=re.search(rb'mCurrentFocus=.*? u\d+ ([\w.]+)/',adb('shell','dumpsys','window','windows'))
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Phone\bridge.py", line 13, in adb
+    return run(['adb',*args])
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Phone\bridge.py", line 10, in run
+    if p.returncode: raise ValueError('Command failed: '+Path(args[0]).name+'. Check the connection and configuration.')
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Command failed: adb. Check the connection and configuration.
+2026-12-20T11:15:05.909675 PID 18512
+Traceback (most recent call last):
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Pool\runner.py", line 41, in run
+    action()
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Pool\record_ten.py", line 20, in record
+    p.pulse()
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Pool\awake.py", line 43, in pulse
+    raise OSError('Phone keep-awake not confirmed. Check USB power.')
+OSError: Phone keep-awake not confirmed. Check USB power.
+2026-12-20T11:28:36.625199 PID 10064
+Traceback (most recent call last):
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Pool\runner.py", line 41, in run
+    action()
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Pool\record_ten.py", line 22, in record
+    session(None,batch=b)
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Pool\session.py", line 100, in session
+    if not dismiss_result(stop):
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Phone\auto.py", line 257, in dismiss_result
+    ui_nodes()
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Phone\auto.py", line 162, in ui_nodes
+    run(['adb','shell','uiautomator','dump','/sdcard/connect5-window.xml'],timeout=8)
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Phone\bridge.py", line 10, in run
+    if p.returncode: raise ValueError('Command failed: '+Path(args[0]).name+'. Check the connection and configuration.')
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Command failed: adb. Check the connection and configuration.
+2026-12-20T11:28:56.302557 PID 5648
+Traceback (most recent call last):
+  File "C:\Users\cbsda\AppData\Local\Programs\Python\Python312\Lib\site-packages\PIL\ImageFile.py", line 392, in load
+    s = read(read_bytes)
+        ^^^^^^^^^^^^^^^^
+  File "C:\Users\cbsda\AppData\Local\Programs\Python\Python312\Lib\site-packages\PIL\PngImagePlugin.py", line 1002, in load_read
+    cid, pos, length = self.png.read()
+                       ^^^^^^^^^^^^^^^
+  File "C:\Users\cbsda\AppData\Local\Programs\Python\Python312\Lib\site-packages\PIL\PngImagePlugin.py", line 179, in read
+    length = i32(s)
+             ^^^^^^
+  File "C:\Users\cbsda\AppData\Local\Programs\Python\Python312\Lib\site-packages\PIL\_binary.py", line 96, in i32be
+    return unpack_from(">I", c, o)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^
+struct.error: unpack_from requires a buffer of at least 4 bytes for unpacking 4 bytes at offset 0 (actual buffer size is 0)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Pool\runner.py", line 41, in run
+    action()
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Pool\record_ten.py", line 22, in record
+    session(None,batch=b)
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Pool\session.py", line 89, in session
+    if not queue_game(stop):
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Pool\session.py", line 46, in queue_game
+    im=np.asarray(capture('com.plato.android'))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cbsda\Documents\Codex\2026-12-17\i-think-i-had-an-old\outputs\Phone\bridge.py", line 21, in capture
+    im=Image.open(io.BytesIO(adb('exec-out','screencap','-p'))).convert('RGB')
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cbsda\AppData\Local\Programs\Python\Python312\Lib\site-packages\PIL\Image.py", line 1069, in convert
+    self.load()
+  File "C:\Users\cbsda\AppData\Local\Programs\Python\Python312\Lib\site-packages\PIL\ImageFile.py", line 399, in load
+    raise OSError(msg) from e
+OSError: image file is truncated

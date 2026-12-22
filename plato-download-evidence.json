@@ -1,0 +1,814 @@
+{
+  "build": 1522,
+  "expectedPath": "/data/user/0/com.plato.android/files/g/<revision>/game/main.js",
+  "status": "Inferred from bytecode. Private directory unreadable by ADB. Pool revision and file contents unverified.",
+  "methods": [
+    {
+      "id": "E1",
+      "method": "Lc53;->d()Ljava/lang/String;",
+      "dex": "classes.dex",
+      "instructions": [
+        [
+          0,
+          "iget-object",
+          "v2, v2, Lc53;->a Landroid/content/Context;"
+        ],
+        [
+          4,
+          "invoke-virtual",
+          "v2, Landroid/content/Context;->getFilesDir()Ljava/io/File;"
+        ],
+        [
+          10,
+          "move-result-object",
+          "v2"
+        ],
+        [
+          12,
+          "invoke-virtual",
+          "v2, Ljava/io/File;->toString()Ljava/lang/String;"
+        ],
+        [
+          18,
+          "move-result-object",
+          "v2"
+        ],
+        [
+          20,
+          "invoke-virtual",
+          "v2, Ljava/lang/Object;->getClass()Ljava/lang/Class;"
+        ],
+        [
+          26,
+          "sget-object",
+          "v0, Ljava/io/File;->separator Ljava/lang/String;"
+        ],
+        [
+          30,
+          "const-string",
+          "v1, \"g\""
+        ],
+        [
+          34,
+          "invoke-static",
+          "v2, v0, v1, Lxc1;->p(Ljava/lang/String; Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;"
+        ],
+        [
+          40,
+          "move-result-object",
+          "v2"
+        ],
+        [
+          42,
+          "return-object",
+          "v2"
+        ]
+      ]
+    },
+    {
+      "id": "E2",
+      "method": "Lc53;->c(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;",
+      "dex": "classes.dex",
+      "instructions": [
+        [
+          0,
+          "invoke-virtual",
+          "v3, Ljava/lang/Object;->getClass()Ljava/lang/Class;"
+        ],
+        [
+          6,
+          "invoke-virtual",
+          "v4, Ljava/lang/Object;->getClass()Ljava/lang/Class;"
+        ],
+        [
+          12,
+          "new-instance",
+          "v0, Ljava/io/File;"
+        ],
+        [
+          16,
+          "new-instance",
+          "v1, Ljava/io/File;"
+        ],
+        [
+          20,
+          "iget-object",
+          "v2, v2, Lc53;->a Landroid/content/Context;"
+        ],
+        [
+          24,
+          "invoke-virtual",
+          "v2, Landroid/content/Context;->getFilesDir()Ljava/io/File;"
+        ],
+        [
+          30,
+          "move-result-object",
+          "v2"
+        ],
+        [
+          32,
+          "invoke-virtual",
+          "v2, Ljava/io/File;->toString()Ljava/lang/String;"
+        ],
+        [
+          38,
+          "move-result-object",
+          "v2"
+        ],
+        [
+          40,
+          "invoke-virtual",
+          "v2, Ljava/lang/Object;->getClass()Ljava/lang/Class;"
+        ],
+        [
+          46,
+          "invoke-direct",
+          "v1, v2, v4, Ljava/io/File;-><init>(Ljava/lang/String; Ljava/lang/String;)V"
+        ],
+        [
+          52,
+          "invoke-direct",
+          "v0, v1, v3, Ljava/io/File;-><init>(Ljava/io/File; Ljava/lang/String;)V"
+        ],
+        [
+          58,
+          "invoke-virtual",
+          "v0, Ljava/io/File;->toString()Ljava/lang/String;"
+        ],
+        [
+          64,
+          "move-result-object",
+          "v2"
+        ],
+        [
+          66,
+          "invoke-virtual",
+          "v2, Ljava/lang/Object;->getClass()Ljava/lang/Class;"
+        ],
+        [
+          72,
+          "return-object",
+          "v2"
+        ]
+      ]
+    },
+    {
+      "id": "E3",
+      "method": "Lc53;->b(Ljava/lang/String; Ljava/lang/String;)Z",
+      "dex": "classes.dex",
+      "instructions": [
+        [
+          0,
+          "invoke-virtual",
+          "v5, Ljava/lang/Object;->getClass()Ljava/lang/Class;"
+        ],
+        [
+          6,
+          "invoke-virtual",
+          "v6, Ljava/lang/Object;->getClass()Ljava/lang/Class;"
+        ],
+        [
+          12,
+          "new-instance",
+          "v0, Ljava/io/File;"
+        ],
+        [
+          16,
+          "invoke-virtual",
+          "v4, v5, v6, Lc53;->c(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;"
+        ],
+        [
+          22,
+          "move-result-object",
+          "v1"
+        ],
+        [
+          24,
+          "sget-object",
+          "v2, Ljava/io/File;->separator Ljava/lang/String;"
+        ],
+        [
+          28,
+          "const-string",
+          "v3, \"dictionary.json\""
+        ],
+        [
+          32,
+          "invoke-static",
+          "v1, v2, v3, Lxc1;->p(Ljava/lang/String; Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;"
+        ],
+        [
+          38,
+          "move-result-object",
+          "v1"
+        ],
+        [
+          40,
+          "invoke-direct",
+          "v0, v1, Ljava/io/File;-><init>(Ljava/lang/String;)V"
+        ],
+        [
+          46,
+          "new-instance",
+          "v1, Ljava/io/File;"
+        ],
+        [
+          50,
+          "invoke-virtual",
+          "v4, v5, v6, Lc53;->c(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;"
+        ],
+        [
+          56,
+          "move-result-object",
+          "v4"
+        ],
+        [
+          58,
+          "new-instance",
+          "v5, Ljava/lang/StringBuilder;"
+        ],
+        [
+          62,
+          "invoke-direct",
+          "v5, Ljava/lang/StringBuilder;-><init>()V"
+        ],
+        [
+          68,
+          "invoke-virtual",
+          "v5, v4, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;"
+        ],
+        [
+          74,
+          "invoke-virtual",
+          "v5, v2, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;"
+        ],
+        [
+          80,
+          "const-string",
+          "v4, \"game\""
+        ],
+        [
+          84,
+          "invoke-virtual",
+          "v5, v4, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;"
+        ],
+        [
+          90,
+          "invoke-virtual",
+          "v5, v2, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;"
+        ],
+        [
+          96,
+          "const-string",
+          "v4, \"main.js\""
+        ],
+        [
+          100,
+          "invoke-virtual",
+          "v5, v4, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;"
+        ],
+        [
+          106,
+          "invoke-virtual",
+          "v5, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;"
+        ],
+        [
+          112,
+          "move-result-object",
+          "v4"
+        ],
+        [
+          114,
+          "invoke-direct",
+          "v1, v4, Ljava/io/File;-><init>(Ljava/lang/String;)V"
+        ],
+        [
+          120,
+          "invoke-virtual",
+          "v0, Ljava/io/File;->exists()Z"
+        ],
+        [
+          126,
+          "move-result",
+          "v4"
+        ],
+        [
+          128,
+          "if-eqz",
+          "v4, +01ch"
+        ],
+        [
+          132,
+          "invoke-virtual",
+          "v1, Ljava/io/File;->exists()Z"
+        ],
+        [
+          138,
+          "move-result",
+          "v4"
+        ],
+        [
+          140,
+          "if-eqz",
+          "v4, +016h"
+        ],
+        [
+          144,
+          "invoke-virtual",
+          "v0, Ljava/io/File;->length()J"
+        ],
+        [
+          150,
+          "move-result-wide",
+          "v4"
+        ],
+        [
+          152,
+          "const-wide/16",
+          "v2, 0"
+        ],
+        [
+          156,
+          "cmp-long",
+          "v4, v4, v2"
+        ],
+        [
+          160,
+          "if-lez",
+          "v4, +00ch"
+        ],
+        [
+          164,
+          "invoke-virtual",
+          "v1, Ljava/io/File;->length()J"
+        ],
+        [
+          170,
+          "move-result-wide",
+          "v4"
+        ],
+        [
+          172,
+          "cmp-long",
+          "v4, v4, v2"
+        ],
+        [
+          176,
+          "if-lez",
+          "v4, +004h"
+        ],
+        [
+          180,
+          "const/4",
+          "v4, 1"
+        ],
+        [
+          182,
+          "return",
+          "v4"
+        ],
+        [
+          184,
+          "const/4",
+          "v4, 0"
+        ]
+      ]
+    },
+    {
+      "id": "E4",
+      "method": "Lv52;->f(Ljava/lang/String;)Lk52;",
+      "dex": "classes.dex",
+      "instructions": [
+        [
+          18,
+          "const-string",
+          "v2, \"downloads\""
+        ],
+        [
+          22,
+          "const-string",
+          "v3, \"url\""
+        ],
+        [
+          26,
+          "const-string",
+          "v4, \"eTag\""
+        ],
+        [
+          30,
+          "const-string",
+          "v5, \"revision\""
+        ],
+        [
+          34,
+          "const-string",
+          "v6, \"dateRequest\""
+        ],
+        [
+          38,
+          "const-string",
+          "v7, \"filePath\""
+        ],
+        [
+          42,
+          "const-string",
+          "v8, \"status\""
+        ],
+        [
+          46,
+          "const-string",
+          "v9, \"size\""
+        ],
+        [
+          50,
+          "const-string",
+          "v10, \"type\""
+        ],
+        [
+          54,
+          "filled-new-array/range",
+          "v3 ... v10, [Ljava/lang/String;"
+        ],
+        [
+          60,
+          "move-result-object",
+          "v3"
+        ],
+        [
+          62,
+          "const-string",
+          "v4, \"revision = ?\""
+        ],
+        [
+          66,
+          "filled-new-array",
+          "v12, [Ljava/lang/String;"
+        ],
+        [
+          72,
+          "move-result-object",
+          "v5"
+        ],
+        [
+          74,
+          "const/4",
+          "v7, 0"
+        ],
+        [
+          76,
+          "const/4",
+          "v8, 0"
+        ],
+        [
+          78,
+          "const/4",
+          "v6, 0"
+        ],
+        [
+          80,
+          "invoke-virtual/range",
+          "v1 ... v8, Landroid/database/sqlite/SQLiteDatabase;->query(Ljava/lang/String; [Ljava/lang/String; Ljava/lang/String; [Ljava/lang/String; Ljava/lang/String; Ljava/lang/String; Ljava/lang/String;)Landroid/database/Cursor;"
+        ]
+      ]
+    },
+    {
+      "id": "E5",
+      "method": "Lir1;->A(Ljava/lang/String; Ljava/lang/String; La53;)V",
+      "dex": "classes.dex",
+      "instructions": [
+        [
+          106,
+          "move-object",
+          "v5, v13"
+        ],
+        [
+          108,
+          "invoke-direct/range",
+          "v2 ... v9, Lz43;-><init>(Lv52; Llv4; Ljava/lang/String; Ljava/lang/String; Lij5; Lc53; Ljava/util/concurrent/ExecutorService;)V"
+        ],
+        [
+          114,
+          "move-object",
+          "v0, v9"
+        ],
+        [
+          116,
+          "new-instance",
+          "v12, Lir1;"
+        ],
+        [
+          120,
+          "invoke-direct",
+          "v12, v14, v11, v5, Lir1;-><init>(Ljava/lang/Object; Ljava/lang/Object; Ljava/lang/Object;)V"
+        ],
+        [
+          126,
+          "iput-object",
+          "v12, v2, Lz43;->f Lir1;"
+        ],
+        [
+          130,
+          "iget-object",
+          "v12, v11, Lq31;->B Ljava/lang/Object;"
+        ],
+        [
+          134,
+          "check-cast",
+          "v12, Ljava/util/HashMap;"
+        ],
+        [
+          138,
+          "invoke-virtual",
+          "v12, v5, v2, Ljava/util/HashMap;->put(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;"
+        ],
+        [
+          144,
+          "iget-object",
+          "v12, v11, Lq31;->w Ljava/lang/Object;"
+        ],
+        [
+          148,
+          "check-cast",
+          "v12, Lv52;"
+        ],
+        [
+          152,
+          "monitor-enter",
+          "v12"
+        ],
+        [
+          154,
+          "invoke-virtual",
+          "v12, v5, Lv52;->f(Ljava/lang/String;)Lk52;"
+        ],
+        [
+          160,
+          "move-result-object",
+          "v13"
+        ],
+        [
+          162,
+          "const/4",
+          "v14, 0"
+        ],
+        [
+          164,
+          "const/4",
+          "v1, 1"
+        ],
+        [
+          166,
+          "if-eqz",
+          "v13, +040h"
+        ],
+        [
+          170,
+          "iget",
+          "v13, v13, Lk52;->e I"
+        ],
+        [
+          174,
+          "if-ne",
+          "v13, v1, +004h"
+        ],
+        [
+          178,
+          "move",
+          "v13, v1"
+        ],
+        [
+          180,
+          "goto",
+          "+2h"
+        ],
+        [
+          182,
+          "move",
+          "v13, v14"
+        ],
+        [
+          184,
+          "if-eqz",
+          "v13, +037h"
+        ],
+        [
+          188,
+          "iget-object",
+          "v13, v12, Lv52;->a Lc53;"
+        ],
+        [
+          192,
+          "invoke-virtual",
+          "v13, Ljava/lang/Object;->getClass()Ljava/lang/Class;"
+        ],
+        [
+          198,
+          "const-string",
+          "v9, \"g\""
+        ],
+        [
+          202,
+          "invoke-virtual",
+          "v13, v5, v9, Lc53;->b(Ljava/lang/String; Ljava/lang/String;)Z"
+        ]
+      ]
+    },
+    {
+      "id": "E6",
+      "method": "Lx43;->doInBackground([Ljava/lang/Object;)Ljava/lang/Object;",
+      "dex": "classes.dex",
+      "instructions": [
+        [
+          98,
+          "return-object",
+          "v0"
+        ],
+        [
+          100,
+          "iget-object",
+          "v9, v1, Lx43;->i Lc53;"
+        ],
+        [
+          104,
+          "iget-object",
+          "v10, v1, Lx43;->c Ljava/lang/String;"
+        ],
+        [
+          108,
+          "invoke-virtual",
+          "v9, v8, v10, Lc53;->b(Ljava/lang/String; Ljava/lang/String;)Z"
+        ],
+        [
+          114,
+          "move-result",
+          "v0"
+        ],
+        [
+          116,
+          "iget-object",
+          "v11, v9, Lc53;->a Landroid/content/Context;"
+        ],
+        [
+          120,
+          "sget-object",
+          "v12, Lq52;->x Lq52;"
+        ],
+        [
+          124,
+          "const/4",
+          "v13, 0"
+        ],
+        [
+          126,
+          "if-eqz",
+          "v0, +01eh"
+        ],
+        [
+          130,
+          "check-cast",
+          "v7, Lov4;"
+        ],
+        [
+          134,
+          "iget-object",
+          "v0, v7, Lov4;->d Lu71;"
+        ],
+        [
+          138,
+          "const-string",
+          "v2, \" from local.<br>\""
+        ],
+        [
+          142,
+          "invoke-static",
+          "v5, v8, v2, Li70;->m(Ljava/lang/String; Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;"
+        ],
+        [
+          148,
+          "move-result-object",
+          "v2"
+        ],
+        [
+          150,
+          "check-cast",
+          "v0, Lv71;"
+        ],
+        [
+          154,
+          "invoke-virtual",
+          "v0, Ljava/lang/Object;->getClass()Ljava/lang/Class;"
+        ],
+        [
+          160,
+          "invoke-virtual",
+          "v0, v2, v6, Lv71;->f(Ljava/lang/String; Ljava/lang/String;)V"
+        ],
+        [
+          166,
+          "new-instance",
+          "v0, Lr52;"
+        ],
+        [
+          170,
+          "invoke-direct",
+          "v0, v12, v13, Lr52;-><init>(Lq52; Ljava/lang/Exception;)V"
+        ],
+        [
+          176,
+          "iput-object",
+          "v0, v1, Lx43;->k Lr52;"
+        ],
+        [
+          180,
+          "sget-object",
+          "v0, Ljava/lang/Boolean;->TRUE Ljava/lang/Boolean;"
+        ],
+        [
+          184,
+          "return-object",
+          "v0"
+        ],
+        [
+          186,
+          "invoke-static",
+          "Ljava/lang/System;->currentTimeMillis()J"
+        ],
+        [
+          192,
+          "move-result-wide",
+          "v14"
+        ],
+        [
+          194,
+          "iput-wide",
+          "v14, v1, Lx43;->j J"
+        ],
+        [
+          198,
+          "const/4",
+          "v14, 1"
+        ],
+        [
+          200,
+          "invoke-virtual",
+          "v11, Landroid/content/Context;->getAssets()Landroid/content/res/AssetManager;"
+        ],
+        [
+          206,
+          "move-result-object",
+          "v0"
+        ],
+        [
+          208,
+          "const-string",
+          "v15, \".zip\""
+        ],
+        [
+          212,
+          "const-string",
+          "v5, \"games/\""
+        ],
+        [
+          216,
+          "if-eqz",
+          "v0, +019h"
+        ],
+        [
+          220,
+          "new-instance",
+          "v13, Ljava/lang/StringBuilder;"
+        ],
+        [
+          224,
+          "invoke-direct",
+          "v13, v5, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V"
+        ],
+        [
+          230,
+          "invoke-virtual",
+          "v13, v8, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;"
+        ],
+        [
+          236,
+          "invoke-virtual",
+          "v13, v15, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;"
+        ],
+        [
+          242,
+          "invoke-virtual",
+          "v13, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;"
+        ],
+        [
+          248,
+          "move-result-object",
+          "v13"
+        ],
+        [
+          250,
+          "invoke-virtual",
+          "v0, v13, Landroid/content/res/AssetManager;->open(Ljava/lang/String;)Ljava/io/InputStream;"
+        ]
+      ]
+    }
+  ]
+}

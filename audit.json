@@ -1,0 +1,18 @@
+{
+  "knownTargets": 218,
+  "tracked": 224,
+  "complete": 168,
+  "balls": 2300,
+  "unresolved": 51,
+  "uncertain": 23,
+  "fast": 0,
+  "disagree": 35,
+  "cuePairs": 19963,
+  "cueMismatch": 0,
+  "unstable": 15,
+  "cueMedian": 1,
+  "cueP95": 2,
+  "finalMedian": 1.138463877336432,
+  "finalP95": 3.777088826067004,
+  "endingPairs": 2160
+}

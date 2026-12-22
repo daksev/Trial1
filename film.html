@@ -1,0 +1,100 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pool &middot; Frame review</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;background:#0e151a;color:#ecf0ef;font:15px/1.45 "Segoe UI",sans-serif;max-width:1260px;padding:20px}main{display:grid;grid-template-columns:235px minmax(330px,1fr) 300px;gap:22px}header,.row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}header{margin-bottom:20px;border-bottom:1px solid #29363d;padding-bottom:15px}h1{font-size:23px;margin:0}h2{font-size:18px;margin:6px 0 12px}small,p,label{color:#a7bac3}small{font-size:12px;letter-spacing:.6px}button,select,a{border-radius:8px;border:1px solid #35454e;background:#1a262d;padding:9px 12px;font:inherit;color:#f5f7fb;text-decoration:none;cursor:pointer}button:hover,select:hover,a:hover{border-color:#67edcc}button.sel,#play{background:#153e37;color:#9af7da;border-color:#42bda6}nav button{display:block;width:100%;text-align:left;margin:7px 0}nav small{display:block;margin-top:3px}aside,article{background:#162027;border:1px solid #2d3e48;border-radius:12px;padding:15px;align-self:start}article{padding:10px}canvas{display:block;max-height:calc(100vh - 245px);width:auto;max-width:100%;margin:auto;cursor:crosshair}#seek,select{width:100%;accent-color:#6ce4bd;margin:9px 0}label{display:block;margin:7px 0}input{accent-color:#75e4c4}.mint{color:#7ffbd6}.gold{color:#ffc86d}#readout{font-variant-numeric:tabular-nums}hr{border:0;border-bottom:1px solid #33434b;margin:14px 0}#events{max-height:145px;overflow:auto}#events button{font-size:13px;width:100%;margin-bottom:4px;text-align:left}#prev,#next{min-width:42px}#speed{width:87px}.key{font-size:13px;margin:8px 0 0;text-align:center}#zoom{width:100%;margin:4px 0}#clip{font-size:13px} @media(max-width:900px){main{grid-template-columns:1fr}nav{display:flex;overflow:auto}nav button{min-width:180px}canvas{max-height:72vh}}
+#audit {font-variant-numeric:tabular-nums} #audit table{width:100%;font-size:13px;border-collapse:collapse;text-align:right}#audit td,#audit th{padding:5px 3px;border-bottom:1px solid #29363d}#audit button{padding:3px 6px}#audit p{font-size:13px}
+</style>
+<header><h1>Pool &nbsp; / &nbsp; Frame review</h1><small id="meta"></small><a id="clip">Original MKV</a></header>
+<main><div><small>CAPTURED SHOTS</small><nav id="list"></nav><p>Only reviewed clips enter the offline fit. Scores are heuristic tracking checks. Live training is separate.</p><div id="audit"></div></div>
+<article><div class="row"><small id="position"></small><small id="time"></small></div>
+<canvas id="screen" width="880" height="1650"></canvas>
+<input type="range" id="seek" min="0" value="0" aria-label="Frame">
+<div class="row"><button id="prev" title="Previous frame">&#9664;</button><button id="play">Play</button><button id="next" title="Next frame">&#9654;</button><button id="launch">Launch</button><select id="speed" aria-label="Playback speed"><option value=".1">0.1x</option><option value=".25" selected>0.25x</option><option value=".5">0.5x</option><option value="1">1x</option></select></div>
+<p class="key">Left / right to step &nbsp; &middot; &nbsp; Space to play &nbsp; &middot; &nbsp; Click a ball to follow</p>
+</article>
+<aside><small>TRACKING CHECKS</small><h2 id="quality"></h2><p id="reason"></p>
+<select id="model" aria-label="Simulation model"></select><p id="errors"></p>
+<label class="mint"><input id="seen" type="checkbox" checked> Measured centres</label>
+<label class="gold"><input id="sim" type="checkbox" checked> Predicted centres</label>
+<label><input id="trail" type="checkbox" checked> Recent paths</label>
+<label><input id="zoom" style="width:auto" type="checkbox"> 2x on selected ball</label>
+<hr><small>PER-SHOT TRACK ID</small><select id="ball" aria-label="Ball ID"></select>
+<div id="readout"></div><hr><small>SIMULATED EVENTS</small><div id="events"></div>
+<p>Positions use native phone pixels. Playback uses original frame timestamps. The preview uses JPEG frames. Analysis uses the lossless table recording. IDs are local to one shot.</p></aside></main>
+<script>
+const {batch,films}=/*DATA*/null;
+const base="Pool/review/"+batch+"/";
+const $=id=>document.getElementById(id),canvas=$('screen'),ctx=canvas.getContext('2d');
+let f,k=0,id=0,image,run=false,timeout,offset=[0,0],scale=1,request=0;
+$('meta').textContent=batch+'  /  '+films.length+' clips  /  '+films.reduce((t,v)=>t+v.times.length,0)+' frames';
+const pred=()=>f.predictions[$('model').value];
+function stop(){run=false;clearTimeout(timeout);$('play').textContent='Play'}
+function choose(index){
+ stop();f=films[index];id=f.q;
+ [...$('list').children].forEach((el,i)=>el.classList.toggle('sel',i===index));
+ $('clip').href=base+f.id+'/table.mkv';$('seek').max=f.times.length-1;
+ $('quality').textContent=f.status+'  /  '+f.score+' points';
+ $('reason').textContent=f.note||f.flags.join(' / ')||'Automated checks passed. Awaiting visual confirmation.';
+ $('model').replaceChildren(...Object.keys(f.predictions).map(n=>new Option(n,n)));
+ $('ball').replaceChildren(...f.initial.map((b,i)=>new Option('#'+i+'  '+b[2]+(i===f.target?'  / target':''),i)));
+ $('ball').value=id;events();show(0)
+}
+function events(){
+ const s=pred().stats;
+ $('errors').textContent=(s?s.path.toFixed(2)+' px path / '+s.endpoint.toFixed(2)+' px final. '+s.wrong+' pocket errors. ':'No trusted score. ')+($('model').value.startsWith('Backtrack')?'Uses this shot to fit its own trajectory.':$('model').value.startsWith('Shared')?'Fitted on these reviewed shots.':($('model').value==='Leave one out'||$('model').value.startsWith('90 Hz '))?'This clip was excluded from fitting.':'');
+ $('events').replaceChildren(...pred().events.map(e=>{
+ let button=document.createElement('button');button.textContent=e.t+' ms  '+e.label;
+ button.onclick=()=>{stop();let n=f.times.findIndex(t=>t>=e.t);show(n<0?f.times.length-1:n)};return button
+ }))
+}
+function show(index){
+ k=Math.min(f.times.length-1,Math.max(0,index));$('seek').value=k;
+ const n=++request,im=new Image();
+ im.onload=()=>{if(request!==n)return;image=im;draw();
+ if(run){if(k===f.times.length-1)stop();else timeout=setTimeout(()=>show(k+1),(f.times[k+1]-f.times[k])/Number($('speed').value))}};
+ im.onerror=()=>{stop();$('position').textContent='Missing preview frame'};
+ im.src=base+f.id+'/frames/'+String(k).padStart(4,'0')+'.jpg'
+}
+function draw(){
+ if(!image)return;
+ const obs=f.tracks[k][id],sim=pred().xy[k][id],p=obs||sim||f.initial[id];
+ scale=$('zoom').checked?2:1;
+ offset=[Math.min(880-880/scale,Math.max(0,p[0]-190-440/scale)),Math.min(1650-1650/scale,Math.max(0,p[1]-670-825/scale))];
+ ctx.setTransform(scale,0,0,scale,-offset[0]*scale,-offset[1]*scale);ctx.drawImage(image,0,0);ctx.translate(-190,-670);
+ function mark(seq,color,dash){
+ ctx.lineWidth=2.8/scale;ctx.strokeStyle=color;ctx.fillStyle=color;ctx.setLineDash(dash);
+ for(let i=0;i<f.initial.length;i++){
+ const a=seq[k][i];if(!a)continue;
+ ctx.globalAlpha=i===id?1:.73;
+ if($('trail').checked){
+ ctx.beginPath();let last=null;for(let j=Math.max(0,k-22);j<=k;j++){const v=seq[j][i];if(v){if(last)ctx.lineTo(...v);else ctx.moveTo(...v)}last=v}ctx.stroke()}
+ ctx.beginPath();ctx.arc(...a,i===id?28:22,0,Math.PI*2);ctx.stroke();
+ if(!dash.length){ctx.font='bold 17px Segoe UI';ctx.shadowColor='#000';ctx.shadowBlur=4;ctx.fillText(i,a[0]+16,a[1]-19);ctx.shadowBlur=0;ctx.fillRect(a[0]-2,a[1]-2,4,4)}
+ }ctx.globalAlpha=1}
+ if($('sim').checked)mark(pred().xy,'#ffb74c',[8,4]);
+ if($('seen').checked)mark(f.tracks,'#61ffe4',[]);
+ const coord=v=>v?v.map(n=>n.toFixed(1)).join(', '):'Unavailable';
+ $('readout').innerHTML='<span class="mint">'+coord(obs)+'</span><br><span class="gold">'+coord(sim)+'</span><br>'+(obs&&sim?Math.hypot(obs[0]-sim[0],obs[1]-sim[1]).toFixed(1)+' px apart':'No paired position')+'<br>'+(f.speed[k][id]??'-')+' px/s observed';
+ $('position').textContent='FRAME '+(k+1)+' / '+f.times.length;
+ $('time').textContent=Math.round(f.times[k])+' ms  /  '+(f.launch==null?'No launch':Math.round(f.times[k]-f.launch)+' ms from launch')
+}
+function step(n){stop();show(k+n)}
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
+$('launch').onclick=()=>{stop();show(f.start||0)};
+$('play').onclick=()=>{if(run)return stop();run=true;$('play').textContent='Pause';show(k===f.times.length-1?0:k)};
+$('seek').oninput=e=>{stop();show(+e.target.value)};
+$('model').onchange=()=>{events();draw()};
+$('ball').onchange=e=>{id=+e.target.value;draw()};
+for(const x of ['seen','sim','zoom','trail'])$(x).onchange=draw;
+canvas.onclick=e=>{const r=canvas.getBoundingClientRect(),x=(e.clientX-r.left)*880/r.width/scale+offset[0]+190,y=(e.clientY-r.top)*1650/r.height/scale+offset[1]+670;
+ let d=50;f.tracks[k].forEach((v,i)=>{if(v&&Math.hypot(x-v[0],y-v[1])<d){id=i;d=Math.hypot(x-v[0],y-v[1])}});$('ball').value=id;draw()};
+document.onkeydown=e=>{if(e.target.tagName==='SELECT')return;if(['ArrowLeft','ArrowRight',' '].includes(e.key)){e.preventDefault();if(e.key===' ')$('play').click();else step(e.key==='ArrowRight'?1:-1)}};
+const audit=films.map((v,i)=>({i,s:(v.predictions['90 Hz rebound']||v.predictions['90 Hz ordered']||v.predictions['90 Hz side pockets']||v.predictions['Leave one out'])?.stats})).filter(v=>v.s);
+if(audit.length){
+ const pass=s=>s.path<10&&s.endpoint<10&&!s.wrong;
+ $('audit').innerHTML='<small>'+ (films.some(v=>v.predictions['90 Hz rebound'])?'90 HZ REBOUND / ':films.some(v=>v.predictions['90 Hz ordered'])?'90 HZ ORDERED / ':'')+'LEAVE ONE OUT</small><p>'+audit.filter(x=>pass(x.s)).length+' of '+audit.length+' under 10 px for both means with correct pockets.</p><table><thead><tr><th>Shot</th><th>Final px</th><th>Path px</th></tr></thead><tbody>'+audit.map(({i,s})=>'<tr style="color:'+(pass(s)?'#65daba':'#edae65')+'"><td><button data-index="'+i+'">'+(i+1)+'</button></td><td>'+s.endpoint.toFixed(2)+'</td><td>'+s.path.toFixed(2)+'</td></tr>').join('')+'</tbody></table>';
+ $('audit').onclick=e=>{if(e.target.dataset.index!=null)choose(+e.target.dataset.index)};
+}
+films.forEach((v,i)=>{let b=document.createElement('button');b.innerHTML=String(i+1).padStart(2,'0')+' &nbsp; '+v.kind+'<small>'+v.times.length+' frames &nbsp; / &nbsp; '+v.status+'</small>';b.style.borderLeft='3px solid '+(v.status==='VERIFIED'?'#65daba':'#edae65');b.onclick=()=>choose(i);$('list').append(b)});
+if(films.length)choose(Math.max(0,films.findIndex(x=>x.status==='VERIFIED')));
+</script>
